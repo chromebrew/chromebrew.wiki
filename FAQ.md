@@ -26,6 +26,10 @@ Q: How can I force update my Chromebook to the latest version?
 
 A: See http://www.thegeekstuff.com/2017/08/chrome-os-update-to-latest-version/.
 ***
+Q: How can I force update my Chromebook to the latest version in any channel via the command line?
+
+A: `sudo update_engine_client --channel=<name>-channel --update` where <name> is stable, beta or canary.
+***
 Q: Where can I find information about keyboard shortcuts?
 
 A: See http://www.thegeekstuff.com/2016/04/chromebook-keyboard-shortcuts/.
