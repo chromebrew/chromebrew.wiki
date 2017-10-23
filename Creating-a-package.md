@@ -18,7 +18,7 @@ class Bc < Package                 # The first character of the class name must 
   depends_on 'ed' => :build
 
   def self.build                   # the steps required to build the package
-    system "./configure", "--with-readline", "--prefix=/usr/local"
+    system "./configure", "--with-readline", "--prefix=#{CREW_PREFIX}", "--libdir=#{CREW_LIB_PREFIX}"
     system "make"
   end
 
@@ -35,9 +35,13 @@ end
 
 4. Try your recipe via `crew install pkgname`, e.g. `crew install bc`.
 
-5. Ensure your package was successfully installed.
+5. Ensure your package was successfully installed.  To confirm, execute `crew files pkgname` and make sure there are files listed and they appear to be in the correct location.
 
-6. Create a pull request.
+6. Ensure your package can be uninstalled without leaving file residue behind.  To confirm, execute `crew remove pkgname` and make sure there are no files remaining from the `crew files pkgname` command output.
+
+7. Copy your package from `/usr/local/lib/crew/packages/pkgname.rb` to the repository `/path/to/repo/chromebrew/packages` directory.
+
+8. Commit your changes and create a pull request.  The commit message should be `Add pkgname package`.  Please add a short description in the PR to explain the new package and any helpful links for more information.
 
 ## Adding a pre-compiled binary
 
