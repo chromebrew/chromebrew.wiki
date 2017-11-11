@@ -10,3 +10,4 @@
 * [Customize patches of Chromium OS releases](https://github.com/crosbuilder/CustomBuilds/releases)
 * [Chromium OS by ArnoldTheBat](https://arnoldthebat.co.uk/wordpress/chromium-os/)
 * [Chromium OS Developer Guide](http://www.chromium.org/chromium-os/developer-guide)
+* [CloudReady by neverware](https://www.neverware.com/)
