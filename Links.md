@@ -5,3 +5,4 @@
 * [Chromebooks at Google+](https://plus.google.com/communities/105678482604512626671)
 * [Chromebook Users at Google+](https://plus.google.com/communities/112113270537114386848)
 * [Google Chrome Web Store](https://chrome.google.com/webstore)
+* [Octane Benchmark Test](http://chromium.github.io/octane/)
