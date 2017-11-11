@@ -12,3 +12,5 @@
 * [Chromium OS by ArnoldTheBat](https://arnoldthebat.co.uk/wordpress/chromium-os/)
 * [Chromium OS Developer Guide](http://www.chromium.org/chromium-os/developer-guide)
 * [CloudReady by neverware](https://www.neverware.com/)
+* [Octane 2.0 benchmark tests](http://chromium.github.io/octane/)
+* [Speedometer benchmark tests](http://browserbench.org/Speedometer/)
