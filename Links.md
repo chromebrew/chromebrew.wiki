@@ -14,3 +14,4 @@
 * [CloudReady by neverware](https://www.neverware.com/)
 * [Octane 2.0 benchmark tests](http://chromium.github.io/octane/)
 * [Speedometer benchmark tests](http://browserbench.org/Speedometer/)
+* [Chromium OS dev on Google Groups](https://groups.google.com/a/chromium.org/forum/#!forum/chromium-os-dev)
