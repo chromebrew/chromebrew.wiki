@@ -4,7 +4,7 @@ A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, y
 ***
 Q: How do I find my hardware specs?
 
-A: `crew install lshw` and then enter `sudo lshw`.
+A: `crew install lshw` and then enter `sudo lshw`. Many devices also have information about their hardware on the [Chromium Developer Information for ChromeOS Devices wiki page](https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices).
 ***
 Q: How do I display my architecture?
 
