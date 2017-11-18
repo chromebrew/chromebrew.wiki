@@ -3,6 +3,7 @@
 ### List of wiki pages
 * [How to create a package](https://github.com/skycocker/chromebrew/wiki/Creating-a-package)
 * [Chromebrew FAQ](https://github.com/skycocker/chromebrew/wiki/FAQ)
+* [Useful ChromeOS-related Resources](https://github.com/skycocker/chromebrew/wiki/Links)
 * [Troubleshooting common problems](https://github.com/skycocker/chromebrew/wiki/Troubleshooting-common-problems)
 
 What your Chromebook  becomes after you install crew:
