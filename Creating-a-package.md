@@ -43,41 +43,36 @@ end
 
 8. Commit your changes and create a pull request.  The commit message should be `Add pkgname package`.  Please add a short description in the PR to explain the new package and any helpful links for more information.
 
-## Adding a pre-compiled binary
+## Testing a pre-compiled binary
 
-To add a pre-compiled binary file to your new package or to an existing one, you must first create a source-only package like above if it does not exist. After that:
+To test a pre-compiled binary file of your new package or to an existing one, you must first create a source-only package like above if it does not exist. After that:
 
 1. Use `crew build pkgname`, e.g. `crew build bc`. 
 
-2. If you see `pkgname-version-chromeos-type.tar.xz is built!`, it means everything worked fine and the compressed file has everything you need. It will also create a .sha256 file that has the sha256 of the .tar.xz file.
+2. If you see `<pkgname>-<version>-chromeos-<arch>.tar.xz is built!`, it means everything worked fine and the compressed file has everything you need. It will also create a .sha256 file that has the sha256 of the .tar.xz file.
 
-3. Upload the .tar.xz file to any file sharing site that supports the use of `wget`. For now, the recommended approach is to create a release in your chromebrew fork and upload it in the release files.
-
-4. Modify the package .rb to add the pre-compiled binaries and their checksums.
-
+3. Test your new binary.  Add the following in your pkgname.rb file right below the `source_url` and `source_sha256` lines:
 ```ruby
-require 'package'
-
-class Bc < Package
-  # (...) everything as before
-  depends_on 'readline'
-  depends_on 'flex' => :build
-  depends_on 'ed' => :build
-
-  binary_url({
-    # link to the pre-compiled package
-    x86_64: 'https://github.com/your_github_username/chromebrew/releases/download/release_name/bc-1.07.1-chromeos-x86_64.tar.xz'
+  binary_url ({
+    <arch>: 'file:///path/to/your/pre-compiled/binary/<pkgname>-<version>-chromeos-<arch>.tar.xz'
   })
-
-  binary_sha256({
-    # sha256 of the .tar.xz file
-    x86_64: '1a5ab1f567e35e73388deb50944306a170132ce948163d077d0ddf84b272368b'
+  binary_sha256 ({
+    <arch>: '<sha256 hash here>'
   })
-
-  # (...) more things as before
-end
 ```
-
-5. Make sure to add to the correct architecture. In the example, we used x86_64, but it could also be i686, armv7l or aarch64 (the name will be included in the .tar.xz filename). There may be more than one type of pre-compiled binary; each for a different architecture.
-
-6. Create a pull request to submit the changes.
+4. Make sure to add to the correct architecture. It could be i686, armv7l or aarch64 (the name will be included in the .tar.xz filename). There may be more than one type of pre-compiled binary; each for a different architecture.
+5. Copy pkgname.rb to `/usr/local/lib/crew/packages` and then attempt to install.
+```bash
+$ cp pkgname.rb /usr/local/lib/crew/packages
+$ crew install pkgname
+```
+6. Test the installation:
+```bash
+$ crew files pkgname
+$ pkgcmd --version
+$ pkgcmd --help
+$ pkgcmd ...
+```
+Replace pkgcmd with any binary executable(s) installed from the package, if applicable.
+7. Remove the `binary_url` and `binary_sha256` lines from pkgname.rb if the binary test is successful.
+8. Create a pull request to submit the changes.
