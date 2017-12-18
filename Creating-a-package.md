@@ -61,6 +61,7 @@ To test a pre-compiled binary file of your new package or to an existing one, yo
   })
 ```
 4. Make sure to add to the correct architecture. It could be i686, armv7l or aarch64 (the name will be included in the .tar.xz filename). There may be more than one type of pre-compiled binary; each for a different architecture.
+
 5. Copy pkgname.rb to `/usr/local/lib/crew/packages` and then attempt to install.
 ```bash
 $ cp pkgname.rb /usr/local/lib/crew/packages
@@ -74,5 +75,7 @@ $ pkgcmd --help
 $ pkgcmd ...
 ```
 Replace pkgcmd with any binary executable(s) installed from the package, if applicable.
+
 7. Remove the `binary_url` and `binary_sha256` lines from pkgname.rb if the binary test is successful.
+
 8. Create a pull request to submit the changes.
