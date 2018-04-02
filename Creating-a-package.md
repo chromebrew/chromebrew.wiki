@@ -79,3 +79,22 @@ Replace pkgcmd with any binary executable(s) installed from the package, if appl
 7. Remove the `binary_url` and `binary_sha256` lines from pkgname.rb if the binary test is successful.
 
 8. Create a pull request to submit the changes.
+
+PS. Some useful template for source code build:
+1) Building package from source code using `cmake`
+```ruby
+  def self.build
+    system "mkdir -p build"
+    Dir.chdir("build") do
+      system "cmake",
+             "-DCMAKE_INSTALL_PREFIX:PATH=#{CREW_PREFIX}",
+             "-DCMAKE_LIBRARY_PATH=#{CREW_LIB_PREFIX}",
+             ".."
+      system "make"
+    end
+  end
+
+  def self.install                 # the steps required to install the package
+    system "make", "DESTDIR=#{CREW_DEST_DIR}", "install"
+  end
+```
