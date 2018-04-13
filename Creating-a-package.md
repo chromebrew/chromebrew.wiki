@@ -95,6 +95,8 @@ PS. Some useful template for source code build:
   end
 
   def self.install                 # the steps required to install the package
-    system "make", "DESTDIR=#{CREW_DEST_DIR}", "install"
+    Dir.chdir("build") do
+      system "make", "DESTDIR=#{CREW_DEST_DIR}", "install"
+    end
   end
 ```
