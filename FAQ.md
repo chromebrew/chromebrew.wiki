@@ -1,6 +1,15 @@
+Q: I'm getting segfaults while running commands.  What can I do?
+
+A: If your Chrome OS version is 67 or above, you likely have the `glibc223` package installed.  To fix, type the following:
+```
+$ sudo rm -rf /usr/local
+$ curl -Ls git.io/vddgY | bash
+```
+You may get an error `rm: cannot remove '/usr/local': Read-only file system` but that is fine.  Another elegant, although more nuclear, option is to powerwash and then reinstall crew via `curl -Ls git.io/vddgY | bash`.
+
 Q: How do I display the Chrome OS version from the shell?
 
-A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, you could enter `cat /etc/lsb-release`.
+A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, you could enter `cat /etc/lsb-release`.  If you only want the major release, type `crew const CHROMEOS_RELEASE`.
 ***
 Q: How do I find my hardware specs?
 
@@ -8,15 +17,15 @@ A: `crew install lshw` and then enter `sudo lshw`. Many devices also have inform
 ***
 Q: How do I display my architecture?
 
-A: `uname -m`
+A: `uname -m` or `crew const ARCH`.
 ***
-Q: How do I update all packages without getting prompted for dependencies each time?
+Q: How do I install or update packages without getting prompted for dependencies?
 
-A: `yes | crew upgrade`
+A: `yes | crew install <package>` or `yes | crew upgrade`
 ***
 Q: How do I get man pages working?
 
-A: `crew install mandb` followed by `mandb -c`.  You will also need to set some environment variables as explained in blue text.
+A: `crew install manpages` followed by `mandb -c`.  You will also need to set some environment variables as explained in blue text.
 ***
 Q: What does `configure: error: C preprocessor "/lib/cpp" fails sanity check` mean?
 
