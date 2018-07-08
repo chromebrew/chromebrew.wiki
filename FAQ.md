@@ -6,7 +6,7 @@ $ sudo rm -rf /usr/local
 $ curl -Ls git.io/vddgY | bash
 ```
 You may get an error `rm: cannot remove '/usr/local': Read-only file system` but that is fine.  Another elegant, although more nuclear, option is to powerwash and then reinstall crew via `curl -Ls git.io/vddgY | bash`.
-
+***
 Q: I'm getting segfaults but I don't want to wipe out the entire /usr/local directory because I have a chroot there (eg. Crouton) and I don't want to lose it.  What can I do?
 
 A: Execute the following:
@@ -17,7 +17,7 @@ $ crew remove glibc223
 $ crew update
 $ crew upgrade
 ```
-
+***
 Q: How do I display the Chrome OS version from the shell?
 
 A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, you could enter `cat /etc/lsb-release`.  If you only want the major release, type `crew const CHROMEOS_RELEASE`.
