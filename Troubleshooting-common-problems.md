@@ -11,7 +11,7 @@ One of the easiest ways to fix this is simply to type:
 `crew update`
 
 ## I'm getting `Permission Denied` when working inside my home folder.
-The eCryptFS is a whole-filesystem encryption. It secures files, along with file metadata, for total security. The mount command for adding the ability to execute files from within an eCryptFS is `sudo mount -o remount,rw -io exec $ECRYPTFS_ROOT`
+The eCryptFS is a whole-filesystem encryption solution. It secures files, along with file metadata, for total security. The mount command for adding the ability to execute files from within an eCryptFS is `sudo mount -o remount,rw -io exec $ECRYPTFS_ROOT`
 Here is a sentence explaining the need for the 'i' option:
 ```
 -i, --internal-only
