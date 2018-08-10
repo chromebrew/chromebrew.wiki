@@ -10,6 +10,20 @@ One of the easiest ways to fix this is simply to type:
 
 `crew update`
 
+## I'm getting `Permission Denied` when working inside my home folder.
+The eCryptFS is a whole-filesystem encryption. It secures files, along with file metadata, for total security. The mount command for adding the ability to execute files from within an eCryptFS is `sudo mount -o remount,rw -io exec $ECRYPTFS_ROOT`
+Here is a sentence explaining the need for the 'i' option:
+```
+-i, --internal-only
+Don't call the /sbin/mount.<filesystem> helper even if it exists.
+```
+The reason for this is that `/sbin/mount` cannot mount eCryptFS filesystems, only `/usr/sbin/mount-encrypted` can.
+
+To fix this issue, try this: ```
+# Remount ~/ as exec
+echo 'sudo mount -o remount,rw -io exec ~' >> ~/.bashrc
+```
+
 ## It's not upgrading
 Another common mistake is not understanding the difference between update and upgrade (read that again if you think I typed the same word twice).
 
