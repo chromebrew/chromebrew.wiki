@@ -21,7 +21,7 @@ The reason for this is that `/sbin/mount` cannot mount eCryptFS filesystems, onl
 
 To fix this issue, try this:
 ```
-# Remount ~/ as exec
+echo '# Remount ~/ as exec' >> ~/.bashrc
 echo 'sudo mount -o remount,rw -io exec ~' >> ~/.bashrc
 ```
 
