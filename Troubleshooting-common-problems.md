@@ -19,7 +19,8 @@ Don't call the /sbin/mount.<filesystem> helper even if it exists.
 ```
 The reason for this is that `/sbin/mount` cannot mount eCryptFS filesystems, only `/usr/sbin/mount-encrypted` can.
 
-To fix this issue, try this: ```
+To fix this issue, try this:
+```
 # Remount ~/ as exec
 echo 'sudo mount -o remount,rw -io exec ~' >> ~/.bashrc
 ```
