@@ -18,6 +18,22 @@ $ crew update
 $ crew upgrade
 ```
 ***
+Q: I cannot run a compiled program in my Downloads folder, what is wrong?
+
+A: Since Chrome OS mounts the ~/ folder without the exec permissions, you will have to remount as exec on every boot (or have these lines in your bashrc). Since Chrome OS uses eCryptFS for the filesystem, we have to "map" the folder over the folder. I know, I know, it's weird. 
+
+```
+sudo mount --bind ~/Downloads ~/Downloads
+sudo mount -o remount,rw,exec ~/Downloads
+```
+
+OR you can symlink the Downloads folder over /usr/local/Downloads, which has exec permissions on boot. 
+```
+$ cp -r ~/Downloads /usr/local
+$ rm -rf ~/Downloads
+$ ln -s /usr/local/Downloads ~/Downloads
+```
+***
 Q: How do I display the Chrome OS version from the shell?
 
 A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, you could enter `cat /etc/lsb-release`.  If you only want the major release, type `crew const CHROMEOS_RELEASE`.
