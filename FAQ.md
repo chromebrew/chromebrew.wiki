@@ -33,6 +33,11 @@ $ cp -r ~/Downloads /usr/local
 $ rm -rf ~/Downloads
 $ ln -s /usr/local/Downloads ~/Downloads
 ```
+
+OR you can remount the entire home folder as exec, which covers more area, like ~/bin, ~/usr/bin, etc. Since Chrome OS uses eCryptFS for the filesystem, we have to use the `-i` option to NOT call the mount helper. Odd how this stuff works, isn't it?
+```
+sudo mount -o remount,rw -io exec ~/
+```
 ***
 Q: How do I display the Chrome OS version from the shell?
 
