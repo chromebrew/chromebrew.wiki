@@ -7,6 +7,9 @@ $ curl -Ls git.io/vddgY | bash
 ```
 You may get an error `rm: cannot remove '/usr/local': Read-only file system` but that is fine.  Another elegant, although more nuclear, option is to powerwash and then reinstall crew via `curl -Ls git.io/vddgY | bash`.
 ***
+Q: Crouton fails to install after installing the `dpkg` package. What do I do?
+A: Installing Crouton alongside Chromebrew can cause many bugs. You can remove the `dpkg` package and install
+ Crouton, however doing so is unsupported. Proceed at your own risk.
 Q: I'm getting segfaults but I don't want to wipe out the entire /usr/local directory because I have a chroot there (eg. Crouton) and I don't want to lose it.  What can I do?
 
 A: Execute the following:
