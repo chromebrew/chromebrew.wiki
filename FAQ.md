@@ -26,7 +26,7 @@ $ crew upgrade
 ***
 Q: I cannot run a compiled program in my Downloads folder, what is wrong?
 
-A: Since Chrome OS mounts the ~/ folder without the exec permissions, you will have to remount as exec on every boot (or have these lines in your bashrc). Since Chrome OS uses eCryptFS for the filesystem, we have to "map" the folder over the folder. I know, I know, it's weird. 
+A: Since Chrome OS mounts the ~/ folder without the exec permission, you will have to remount as exec on every boot (or have these lines in your bashrc). Since Chrome OS uses eCryptFS for the filesystem, we have to "map" the folder over the folder. I know, I know, it's weird. 
 
 ```
 sudo mount --bind ~/Downloads ~/Downloads
@@ -67,7 +67,7 @@ A: `crew install manpages` followed by `mandb -c`.  You will also need to set so
 ***
 Q: What does `configure: error: C preprocessor "/lib/cpp" fails sanity check` mean?
 
-A: `crew install make` or `crew install buildessential` will solve your problem.
+A: `crew install buildessential` will solve your problem.
 ***
 Q: How can I force update my Chromebook to the latest version?
 
@@ -85,9 +85,9 @@ Q: A Chromebrew package is not available for the software I need.  What can I do
 
 A: Before you attempt to add a new package, consider there are many apps installable via gem, npm, pip or composer.  A fairly comprehensive list of command-line apps can be found [here](https://stackify.com/top-command-line-tools/).
 ***
-Q: How can I run i386 (32-bit) applications on x86_64 (64-bit) Chrome OS?
+Q: Can I run i386 (32-bit) applications on x86_64 (64-bit) Chrome OS?
 
-A: You can install the 32-bit versions of various libraries & elf loader, using the libc6-i386 Debian package. You can set this up as follows:
+A: Yes. You can install the 32-bit versions of various libraries & elf loader, using the libc6-i386 Debian package. You can set this up as follows:
 
 ```bash
 wget https://deb.debian.org/debian/pool/main/g/glibc/libc6-i386_2.24-11+deb9u3_amd64.deb          # download pkg
