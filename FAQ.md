@@ -90,19 +90,24 @@ Q: How can I run i386 (32-bit) applications on x86_64 (64-bit) Chrome OS?
 A: You can install the 32-bit versions of various libraries & elf loader, using the libc6-i386 Debian package. You can set this up as follows:
 
 ```bash
-crew install dpkg                                                                               # needed for unpacking
-curl -O http://ftp.us.debian.org/debian/pool/main/e/eglibc/libc6-i386_2.11.3-4_amd64.deb        # download pkg
-dpkg -x libc6-i386_2.13-38+deb7u12_amd64.deb libc6-i386                                         # unpack pkg
-cp libc-i386/lib32/* /usr/local/lib                                                             # copy to lib dir
-rm -r libc-i386/ libc6-i386_2.13-38+deb7u12_amd64.deb                                           # clean up
-echo "alias ld32='/usr/local/lib/ld-linux.so.2 --library-path /usr/local/lib'" >> ~/.bashrc     # alias for loading
+wget https://deb.debian.org/debian/pool/main/g/glibc/libc6-i386_2.24-11+deb9u3_amd64.deb          # download pkg
+mkdir libc6-i386
+cd libc6-i386
+ar x ../libc6-i386_2.24-11+deb9u3_i386.deb                                                      # unpack pkg
+tar xpf data.tar.xz
+cp -a lib32/* /usr/local/lib/
+cp -a usr/lib32/* /usr/local/lib/                                                               # copy to lib dir
+cd ..                                                                                          # clean up
+rm -rf libc6-i386
+rm libc6-i386_2.24-11+deb9u3_amd64.deb
+echo "alias linux32='/usr/local/lib/ld-linux.so.2 --library-path /usr/local/lib'" >> ~/.bashrc     # alias for loading
 source ~/.bashrc                                                                                # load alias
 ```
 
-Following this you can run 32-bit binaries with the `ld32` alias e.g.
+Following this you can run 32-bit binaries with the `linux32` alias e.g.
 
 ```bash
-$ ld32 {BINARY}
+$ linux32 {BINARY}
 ```
 ***
 Q: I get `No such file or directory` when trying to run a binary
