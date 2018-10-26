@@ -9,7 +9,7 @@ You may get an error `rm: cannot remove '/usr/local': Read-only file system` but
 ***
 Q: Crouton fails to install after installing the `dpkg` package. What do I do?
 
-A: Installing Crouton alongside Chromebrew can cause many bugs. You can remove the `dpkg` package and install
+A: Installing Crouton alongside Chromebrew can cause many bugs. Crouton will search for `dpkg` as an alternate way do bootstraping. Using the `dpkg` package alongside crouton will cause crouton to search parts of the read-only file system for files that don't exist due to the command `which dpkg` not failing. You can remove the `dpkg` package and install
  Crouton, however doing so is unsupported. Proceed at your own risk.
 ***
 Q: I'm getting segfaults but I don't want to wipe out the entire /usr/local directory because I have a chroot there (eg. Crouton) and I don't want to lose it.  What can I do?
