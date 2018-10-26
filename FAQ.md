@@ -46,7 +46,7 @@ sudo mount -o remount,rw -io exec ~/
 ***
 Q: How do I display the Chrome OS version from the shell?
 
-A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, you could enter `cat /etc/lsb-release`.  If you only want the major release, type `crew const CHROMEOS_RELEASE`.
+A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, you could enter `cat /etc/lsb-release`.  If you only want the major release, type `crew const CHROMEOS_RELEASE`. For more information about the device, the native command `crossystem --all` can be run. This will provide the version along with much more information like firmware status and boot modes.
 ***
 Q: How do I find my hardware specs?
 
