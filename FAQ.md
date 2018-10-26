@@ -26,16 +26,16 @@ $ crew upgrade
 ***
 Q: I cannot run a compiled program in my Downloads folder, what is wrong?
 
-A: Since Chrome OS mounts the ~/ folder without the exec permission, you will have to remount as exec on every boot (or have these lines in your bashrc). Since Chrome OS uses eCryptFS for the filesystem, we have to "map" the folder over the folder. I know, I know, it's weird. 
+A: Since Chrome OS mounts the ~/ folder without the exec permission, you will have to remount as exec on every boot (or have these lines in your ~/.bashrc). Since Chrome OS uses eCryptFS for the filesystem, we have to "map" the folder over the folder. I know, I know, it's weird. 
 
 ```
-sudo mount --bind ~/Downloads ~/Downloads
+sudo mount -o bind ~/Downloads ~/Downloads
 sudo mount -o remount,rw,exec ~/Downloads
 ```
 
 OR you can symlink the Downloads folder over /usr/local/Downloads, which has exec permissions on boot. 
 ```
-$ cp -r ~/Downloads /usr/local
+$ cp -a ~/Downloads /usr/local/
 $ rm -rf ~/Downloads
 $ ln -s /usr/local/Downloads ~/Downloads
 ```
