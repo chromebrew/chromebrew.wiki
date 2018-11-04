@@ -7,6 +7,15 @@ $ curl -Ls git.io/vddgY | bash
 ```
 You may get an error `rm: cannot remove '/usr/local': Read-only file system` but that is fine.  Another elegant, although more nuclear, option is to powerwash and then reinstall crew via `curl -Ls git.io/vddgY | bash`.
 ***
+Q: How do I change my default linker?
+
+A: To change your default linker, run:
+```
+$ crew install ld_default
+```
+and follow the instructions from there.
+
+***
 Q: Crouton fails to install after installing the `dpkg` package. What do I do?
 
 A: Installing Crouton alongside Chromebrew can cause many bugs, including Crouton trying
