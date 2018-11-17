@@ -94,6 +94,10 @@ Q: A Chromebrew package is not available for the software I need.  What can I do
 
 A: Before you attempt to add a new package, consider there are many apps installable via gem, npm, pip or composer.  A fairly comprehensive list of command-line apps can be found [here](https://stackify.com/top-command-line-tools/).
 ***
+Q: I cannot enter Developer Mode on my Samsung Series 5 Chromebook.  What can I do?
+
+A: See https://www.reddit.com/r/chromeos/comments/6imadh/cannot_enter_developer_mode_on_samsung_series_5/dlddr4r/.
+***
 Q: Can I run i386 (32-bit) applications on x86_64 (64-bit) Chrome OS?
 
 A: Yes. You can install the 32-bit versions of various libraries & elf loader, using the libc6-i386 Debian package. You can set this up as follows:
