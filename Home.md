@@ -1,5 +1,5 @@
 ## Welcome to the chromebrew wiki!
-[Join the chat on Slack](https://join.slack.com/t/chromebrew/shared_invite/enQtMzUzMjI3NzU2NzUzLWViMGMzNzY1MDk0YTI5Y2RkMTIxMTY3OGQ0ZDYzMDRjODE0ZWI2NTM5MjBkM2Q4NGNlYzY4MGM1MzM2ZTI4NTQ)
+
 ### List of wiki pages
 * [How to create a package](https://github.com/skycocker/chromebrew/wiki/Creating-a-package)
 * [Chromebrew FAQ](https://github.com/skycocker/chromebrew/wiki/FAQ)
