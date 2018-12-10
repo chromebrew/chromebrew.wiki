@@ -65,7 +65,7 @@ A:
 ```
 echo 'export PAGER=/usr/local/bin/less' >> ~/.bashrc && source ~/.bashrc
 ```
-- OR -
+-- OR --
 ```
 echo 'export PAGER=/usr/local/bin/most' >> ~/.bashrc && source ~/.bashrc
 ```
