@@ -2,6 +2,9 @@ Q: I'm having issues with Chromebrew, and I have Crouton installed. Can you help
 
 A: That is a firm **no**. Installing Crouton alongside Chromebrew/vice versa is unsupported by Chromebrew,
    and therefore will receive ***no support***.
+
+***
+
 Q: How do I change my default linker?
 
 A: To change your default linker, run:
