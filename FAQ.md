@@ -1,28 +1,13 @@
-Q: I'm getting segfaults while running commands.  What can I do?
+Q: I'm having issues with Chromebrew, and I have Crouton installed. Can you help me?
 
-A: If your Chrome OS version is 67 or above, you likely have the `glibc223` package installed.  To fix, type the following:
-```
-$ sudo rm -rf /usr/local
-$ curl -Ls git.io/vddgY | bash
-```
-You may get an error `rm: cannot remove '/usr/local': Read-only file system` but that is fine.  Another elegant, although more nuclear, option is to powerwash and then reinstall crew via `curl -Ls git.io/vddgY | bash`.
-***
-Q: I'm getting segfaults but I don't want to wipe out the entire /usr/local directory because I have a chroot there (eg. Crouton) and I don't want to lose it.  What can I do?
-
-A: Execute the following:
-```
-$ cd /usr/local/lib (cd /usr/local/lib64 if your architecture is x86_64)
-$ rm ld-2.23.so libanl-2.23.so libBrokenLocale-2.23.so libc-2.23.so libcidn-2.23.so libcrypt-2.23.so libdl-2.23.so libm-2.23.so libnsl-2.23.so libnss_compat-2.23.so libnss_db-2.23.so libnss_dns-2.23.so libnss_files-2.23.so libnss_hesiod-2.23.so libnss_nis-2.23.so libnss_nisplus-2.23.so libpthread-2.23.so libresolv-2.23.so librt-2.23.so libutil-2.23.so
-$ crew remove glibc223
-$ crew update
-$ crew upgrade
-```
-***
+A: That is a firm **no**. Installing Crouton alongside Chromebrew/vice versa is unsupported by Chromebrew,
+   and therefore will receive ***no support***.
 Q: How do I change my default linker?
 
 A: To change your default linker, run:
 ```
 $ crew install ld_default
+$ ld_default
 ```
 and follow the instructions from there.
 
