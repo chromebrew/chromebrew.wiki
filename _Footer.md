@@ -1,1 +1,1 @@
-© skycocker 2013-2018
+© 2013-2018 Michal Siwek
