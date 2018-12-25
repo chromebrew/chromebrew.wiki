@@ -1,3 +1,10 @@
+
+Q: I'm having miscellaneous errors when installing packages on the beta, dev, or canary channels. What do I do?
+
+A: Installing Chromebrew on the beta, dev, or canary channels is *NOT* supported. Revert back to the stable channel and try again.
+
+*** 
+
 Q: I'm having issues with Chromebrew, and I have Crouton installed. Can you help me?
 
 A: That is a firm **no**. Installing Crouton alongside Chromebrew/vice versa is unsupported by Chromebrew,
