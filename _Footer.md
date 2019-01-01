@@ -1,1 +1,1 @@
-© 2013-2018 Michal Siwek
+© 2013-2019 Michal Siwek
