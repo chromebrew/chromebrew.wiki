@@ -5,7 +5,7 @@
 * [Chromebrew FAQ](https://github.com/skycocker/chromebrew/wiki/FAQ)
 * [Useful ChromeOS-related Resources](https://github.com/skycocker/chromebrew/wiki/Links)
 * [Troubleshooting common problems](https://github.com/skycocker/chromebrew/wiki/Troubleshooting-common-problems)
-* [How to remove Chromebrew (if needed)](https://github.com/skycocker/chromebrew/wiki/How-to-remove-chromebrew)
+* [How to remove Chromebrew](https://github.com/skycocker/chromebrew/wiki/How-to-remove-chromebrew)
 
 What your Chromebook becomes after you install `crew`:
 
