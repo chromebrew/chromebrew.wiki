@@ -7,6 +7,6 @@
 * [Troubleshooting common problems](https://github.com/skycocker/chromebrew/wiki/Troubleshooting-common-problems)
 * [How to remove Chromebrew (if needed)](https://github.com/skycocker/chromebrew/wiki/How-to-remove-chromebrew)
 
-What your Chromebook  becomes after you install `crew`:
+What your Chromebook becomes after you install `crew`:
 
 ![Chromebook pixel as a node development platform](https://pbs.twimg.com/media/CZNsl0NWEAEE_Jf.jpg:large)
