@@ -129,21 +129,21 @@ A: Yes. You can install the 32-bit versions of various libraries & elf loader, u
  You can set this up as follows:
 
 ```bash
-wget https://deb.debian.org/debian/pool/main/g/glibc/libc6-i386_2.24-11+deb9u3_amd64.deb          # download pkg
+wget https://deb.debian.org/debian/pool/main/g/glibc/libc6-i386_2.24-11+deb9u3_amd64.deb
 mkdir libc6-i386
 cd libc6-i386
-ar x ../libc6-i386_2.24-11+deb9u3_i386.deb                                                      # unpack pkg
+ar x ../libc6-i386_2.24-11+deb9u3_amd64.deb
 tar xpf data.tar.xz
 cp -a lib32/* /usr/local/lib/
-cp -a usr/lib32/* /usr/local/lib/                                                               # copy to lib dir
-cd ..                                                                                          # clean up
+cp -a usr/lib32/* /usr/local/lib/
+cd ..
 rm -rf libc6-i386
 rm libc6-i386_2.24-11+deb9u3_amd64.deb
-echo "alias linux32='/usr/local/lib/ld-linux.so.2 --library-path /usr/local/lib'" >> ~/.bashrc     # alias for loading
-source ~/.bashrc                                                                                # load alias
+echo "alias linux32='/usr/local/lib/ld-linux.so.2 --library-path /usr/local/lib'" >> ~/.bashrc
+source ~/.bashrc
 ```
 
-Following this you can run 32-bit binaries with the `linux32` alias e.g.
+Following this you can run *static* 32-bit binaries with the `linux32` command, e.g.
 
 ```bash
 $ linux32 ${BINARY}
