@@ -15,4 +15,4 @@ Be warned, old entries or spam will be removed promptly.
 
 Entries will only be accepted below this line.
 
-===
+**---**
