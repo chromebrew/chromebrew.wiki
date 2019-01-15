@@ -1,6 +1,6 @@
-As we all would like to see the custom packages you guys are using, as well as the frequency as to which already-included packages are installed, we are creating a package usage survey.
+We are creating a package usage survey to investigate the installed packages of our users.
 
-If a package that is not in Chromebrew is installed by enough users, we may add the package.
+If a package is not in Chromebrew and enough users have it installed, we may add the package.
 
 Please only paste links to the file `installed.txt` file from this command:
 ```
