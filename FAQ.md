@@ -1,3 +1,11 @@
+Q: I'm having miscellaneous errors when installing packages on the beta, dev, or canary channels.
+ What do I do?
+
+A: Installing Chromebrew on the beta, dev, or canary channels is *NOT* supported.
+ Revert back to the stable channel and try again.
+
+*** 
+
 Q: I'm having trouble upgrading to the new `gcc8` package. What do I do?
 
 A: It's a complex procedure, but this should work:
@@ -10,19 +18,11 @@ crew install gcc8
 
 ***
 
-Q: I'm having miscellaneous errors when installing packages on the beta, dev, or canary channels.
- What do I do?
-
-A: Installing Chromebrew on the beta, dev, or canary channels is *NOT* supported.
- Revert back to the stable channel and try again.
-
-*** 
-
 Q: I'm having issues with Chromebrew, and I have Crouton installed. Can you help me?
 
 A: We will try to help, but we may not be able to. We will not give any extreme
  effort to provide support for Crouton
- (e.g. Removing or modifying packages in Chromebrew)
+ (e.g. *Removing or modifying packages in Chromebrew*)
 
 ***
 
@@ -36,13 +36,7 @@ $ ld_default
 and follow the instructions from there.
 
 ***
-Q: Crouton fails to install after installing the `dpkg` package. What do I do?
 
-A: Installing Crouton alongside Chromebrew can induce an issue where Crouton tries
- to use the Chromebrew-provided `dpkg`, which will not work. You can remove the `dpkg`
- package and continue to install Crouton. Proceed at your own risk. For more information,
- please see #2794.
-***
 Q: I cannot run a compiled program in my Downloads folder, what is wrong?
 
 A: Since Chrome OS mounts the ~/ folder without the exec permission, you will have to
@@ -67,7 +61,9 @@ OR you can remount the entire home folder as exec, which covers more area, like 
 ```
 sudo mount -o remount,rw -io exec ~/
 ```
+
 ***
+
 Q: I cannot execute man commands and receive an error as follows:
 ```
 $ man gzip
@@ -77,62 +73,85 @@ How can I fix this issue?
 
 A:
 ```
-echo 'export PAGER=/usr/local/bin/less' >> ~/.bashrc && source ~/.bashrc
+echo 'export PAGER=less' >> ~/.bashrc && source ~/.bashrc
 ```
 -- OR --
 ```
-echo 'export PAGER=/usr/local/bin/most' >> ~/.bashrc && source ~/.bashrc
+echo 'export PAGER=most' >> ~/.bashrc && source ~/.bashrc
 ```
+
 ***
+
 Q: How do I display the Chrome OS version from the shell?
 
 A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, you could enter `cat /etc/lsb-release`.  
  If you only want the major release, type `crew const CHROMEOS_RELEASE`. For more information about the device, the 
  native command `crossystem --all` can be run. This will provide the version along with much more information like 
  firmware status and boot modes.
+
 ***
+
 Q: How do I find my hardware specs?
 
 A: `crew install lshw` and then enter `sudo lshw`. Many devices also have information about their hardware on the 
  [Chromium Developer Information for ChromeOS Devices wiki page](https://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices).
+
 ***
+
 Q: How do I display my architecture?
 
 A: `uname -m` or `crew const ARCH`.
+
 ***
+
 Q: How do I install or update packages without getting prompted for dependencies?
 
 A: `yes | crew install <package>` or `yes | crew upgrade`
+
 ***
+
 Q: How do I get man pages working?
 
 A: `crew install manpages` followed by `mandb -c`.  You will also need to set some environment variables
  as explained in blue text.
+
 ***
+
 Q: What does `configure: error: C preprocessor "/lib/cpp" fails sanity check` mean?
 
 A: `crew install buildessential` will solve your problem.
+
 ***
+
 Q: How can I force update my Chromebook to the latest version?
 
 A: See http://www.thegeekstuff.com/2017/08/chrome-os-update-to-latest-version/.
+
 ***
+
 Q: How can I force update my Chromebook to the latest version in the stable channel via the command line?
 
 A: `sudo update_engine_client --channel=stable-channel --update`
+
 ***
+
 Q: Where can I find information about keyboard shortcuts?
 
 A: See http://www.thegeekstuff.com/2016/04/chromebook-keyboard-shortcuts/.
+
 ***
+
 Q: A Chromebrew package is not available for the software I need.  What can I do?
 
 A: Before you attempt to add a new package, consider there are many apps installable via gem, npm, pip or composer. 
  A fairly comprehensive list of command-line apps can be found [here](https://stackify.com/top-command-line-tools/).
+
 ***
+
 Q: I cannot enter Developer Mode on my Samsung Series 5 Chromebook.  What can I do?
 
 A: See https://www.reddit.com/r/chromeos/comments/6imadh/cannot_enter_developer_mode_on_samsung_series_5/dlddr4r/.
+
 ***
 Q: Can I run i386 (32-bit) applications on x86_64 (64-bit) Chrome OS?
 
@@ -154,12 +173,16 @@ echo "alias linux32='/usr/local/lib/ld-linux.so.2 --library-path /usr/local/lib'
 source ~/.bashrc
 ```
 
-Following this you can run *static* 32-bit binaries with the `linux32` command, e.g.
+Following this you can run 32-bit binaries with the `linux32` command, e.g.
 
 ```bash
 $ linux32 ${BINARY}
 ```
+
+You may need to install other libraries to get more complex applications to work.
+
 ***
+
 Q: I get `No such file or directory` when trying to run a binary
 
 A: One possibility is the binary is incorrect architecture, e.g. 32-bit on 64-bit OS. See above question.
