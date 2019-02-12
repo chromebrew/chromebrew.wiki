@@ -4,7 +4,17 @@ Q: I'm having miscellaneous errors when installing packages on the beta, dev, or
 A: Installing Chromebrew on the beta, dev, or canary channels is *NOT* supported.
  Revert back to the stable channel and try again.
 
-*** 
+***
+
+Q: I'm having troubles with font size in apps depending on GTK2. What do I do?
+
+A: Packages like `gimp` and `sublime_text` still depend on GTK2. This leads to huge font size that cannot be solved by setting the `SCALE` environment variable. The solution is to create a `~/.gtkrc-2.0` file containing a default fixed font size. To do that, run this:
+
+```
+echo 'gtk-font-name="sans-serif 6"' > ~/.gtkrc-2.0
+```
+
+***
 
 Q: I'm having trouble upgrading to the new `gcc8` package. What do I do?
 
