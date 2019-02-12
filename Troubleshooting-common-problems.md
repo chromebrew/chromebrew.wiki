@@ -1,10 +1,3 @@
-## Troubles with font size in apps depending on GTK2
-
-Packages like Gimp or Sublime_text still depend on GTK2. This leads to huge font size that cannot be solved by SCALE variable. A solution is to create a `.gtkrc-2.0` file containing a default fixed font size such as :
-
-```echo 'gtk-font-name="sans-serif 6"' > ~/.gtkrc-2.0```
-
-
 ## Checksum mismatch. :/ Try again.
 
 One of the most common errors is when your "package" or "formulas" that tell crew where to find what you're trying to install is not up to date.
