@@ -22,9 +22,11 @@ A: It's a complex procedure, but this should work:
 
 ```
 crew remove gcc8 gcc7
-wget -O- https://dl.bintray.com/chromebrew/chromebrew/gcc8-8.2.0-chromeos-$(uname -m).tar.xz | tar xpJ -C /
+wget -O- https://dl.bintray.com/chromebrew/chromebrew/gcc8-8.2.0-chromeos-$(uname -m | sed 's,aarch64,armv7l,').tar.xz | tar xpJ -C /
 crew install gcc8
 ```
+
+It's inefficient, but it should work.
 
 ***
 
