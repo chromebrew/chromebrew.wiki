@@ -1,9 +1,14 @@
 Q: I don't see any extension in Code's Marketplace.
  What do I do?
 
-A: Marketplace must be activated by hand by adding the following infos to  
+A: Marketplace must be activated by hand by adding the following infos to `/usr/local/share/code/resources/app/product.json`
 ```
-
+"extensionsGallery": {
+    "serviceUrl": "https://marketplace.visualstudio.com/_apis/public/gallery",
+    "cacheUrl": "https://vscode.blob.core.windows.net/gallery/index",
+    "itemUrl": "https://marketplace.visualstudio.com/items"
+}
+```
 ***
 
 Q: I'm having miscellaneous errors when installing packages on the beta, dev, or canary channels.
