@@ -16,3 +16,4 @@
 * [Chromium OS dev on Google Groups](https://groups.google.com/a/chromium.org/forum/#!forum/chromium-os-dev)
 * [Un-Official CloudReady Virtual Machine Image](http://go.neverware.com/freeVMWare)
 * [Youtube Playlist for Chromebooks](https://www.youtube.com/playlist?list=PL7s5DxOdh7PTi1TSJS_-ukfkL_25hpdM1)
+* [Auto Update policy for Google approved Chrome devices](https://support.google.com/chrome/a/answer/6220366?hl=en)
