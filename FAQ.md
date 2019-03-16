@@ -1,3 +1,9 @@
+Q: Code crashes when I try to open a folder through the dialog button displaying ```GLib-GIO-ERROR **: 12:42:01.495: Settings schema 'org.gtk.Settings.FileChooser'``` is not installed.
+ What do I do?
+
+A: GSettings schemas have to be compiled and installed using ```glib-compile-schemas /usr/local/share/glib-2.0/schemas```
+***
+
 Q: I have troubles generating diagrams with plantuml or graphviz.
  What do I do?
 
