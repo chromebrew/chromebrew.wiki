@@ -1,3 +1,9 @@
+Q: I have troubles generating diagrams with plantuml or graphviz
+ What do I do?
+
+A: dot's plugins shall be configured using ```dot -c```
+***
+
 Q: I don't see any extension in Code's Marketplace.
  What do I do?
 
@@ -9,6 +15,7 @@ A: Marketplace must be activated by hand by adding the following infos to `/usr/
     "itemUrl": "https://marketplace.visualstudio.com/items"
 }
 ```
+
 ***
 
 Q: I'm having miscellaneous errors when installing packages on the beta, dev, or canary channels.
