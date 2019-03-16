@@ -2,7 +2,7 @@ Q: TexLive command tlmgr throws tlmgr: Remote repository is newer than local (20
  What do I do?
 
 A: You have to update texLive to a newer version.
-Run`sudo mount -o remount,rw -io exec /tmp` and follow https://www.tug.org/texlive/upgrade.html
+Run `export TMPDIR=/usr/local/tmp` or `sudo mount -o remount,rw -io exec /tmp`, and then follow https://www.tug.org/texlive/upgrade.html
 ***
 
 Q: Code crashes when I try to open a folder through the dialog button displaying ```GLib-GIO-ERROR **: 12:42:01.495: Settings schema 'org.gtk.Settings.FileChooser'``` is not installed.
