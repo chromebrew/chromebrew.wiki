@@ -1,4 +1,4 @@
-Q: I have troubles generating diagrams with plantuml or graphviz
+Q: I have troubles generating diagrams with plantuml or graphviz.
  What do I do?
 
 A: dot's plugins shall be configured using ```dot -c```
