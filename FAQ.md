@@ -1,26 +1,37 @@
-Q: TexLive command tlmgr throws tlmgr: Remote repository is newer than local (2017 < 2018).
+Q: `tlmgr` gives this error:
+```
+tlmgr: Remote repository is newer than local (2017 < 2018).
+```
  What do I do?
 
-A: You have to update texLive to a newer version.
-Run `export TMPDIR=/usr/local/tmp` or `sudo mount -o remount,rw -io exec /tmp`, and then follow https://www.tug.org/texlive/upgrade.html
+A: You have to update Texlive to a newer version.
+Run `sudo mount -o remount,rw,exec /tmp`, and then follow the instructions from this link:
+
+https://www.tug.org/texlive/upgrade.html
 ***
 
-Q: Code crashes when I try to open a folder through the dialog button displaying ```GLib-GIO-ERROR **: 12:42:01.495: Settings schema 'org.gtk.Settings.FileChooser'``` is not installed.
+Q: Code crashes when I try to open a folder through the dialog button.
  What do I do?
 
-A: GSettings schemas have to be compiled and installed using ```glib-compile-schemas /usr/local/share/glib-2.0/schemas```
+A: GSettings schemas have to be compiled and installed.
+Run this command to do so:
+
+```
+glib-compile-schemas /usr/local/share/glib-2.0/schemas
+```
 ***
 
-Q: I have troubles generating diagrams with plantuml or graphviz.
+Q: I'm having issues generating diagrams with `plantuml` and `graphviz`.
  What do I do?
 
-A: dot's plugins shall be configured using ```dot -c```
+A: `dot`'s plugins need to be configured using `dot -c` before using these programs.
 ***
 
-Q: I don't see any extension in Code's Marketplace.
+Q: I don't see any extension in `code`'s Marketplace.
  What do I do?
 
-A: Marketplace must be activated by hand by adding the following infos to `/usr/local/share/code/resources/app/product.json`
+A: The Marketplace must be activated by hand by adding the following information to `/usr/local/share/code/resources/app/product.json`:
+
 ```
 "extensionsGallery": {
     "serviceUrl": "https://marketplace.visualstudio.com/_apis/public/gallery",
