@@ -1,3 +1,11 @@
+Q: What can I do to fix the following error?
+```
+gtk3 failed to install: `update-mime-database /usr/local/share/mime` exited with 127
+```
+
+A: `crew install shared_mime_info`
+***
+
 Q: `tlmgr` gives this error:
 ```
 tlmgr: Remote repository is newer than local (2017 < 2018).
