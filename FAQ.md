@@ -1,3 +1,13 @@
+Q: What can I do about missing icons in gimp?
+
+A:
+- Launch gimp
+- From the main menu, select Edit > Preferences (you may need to scroll past the bottom to see using the arrow button)
+- Under Interface, click Icon Theme
+- From the Icon Theme selections on the right, click Legacy
+- Click OK
+***
+
 Q: How can I fix the following error?
 ```
 curl: error while loading shared libraries: libmetalink.so.3: cannot open shared object file: No such file or directory
