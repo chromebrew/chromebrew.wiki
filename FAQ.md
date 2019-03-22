@@ -1,4 +1,12 @@
-Q: What can I do to fix the following error?
+Q: How can I fix the following error?
+```
+curl: error while loading shared libraries: libmetalink.so.3: cannot open shared object file: No such file or directory
+```
+
+A: `crew remove curl && crew install curl`
+***
+
+Q: How can I fix the following error?
 ```
 gtk3 failed to install: `update-mime-database /usr/local/share/mime` exited with 127
 ```
