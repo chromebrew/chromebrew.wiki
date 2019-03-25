@@ -1,11 +1,11 @@
 Q: What can I do about missing icons in gimp?
 
 A:
-- Launch gimp
-- From the main menu, select Edit > Preferences (you may need to scroll past the bottom to see using the arrow button)
-- Under Interface, click Icon Theme
-- From the Icon Theme selections on the right, click Legacy
-- Click OK
+1. Launch gimp
+2. From the main menu, select Edit > Preferences (you may need to scroll past the bottom to see using the arrow button)
+3. Under Interface, click Icon Theme
+4. From the Icon Theme selections on the right, click Legacy
+5. Click OK
 ***
 
 Q: How can I fix the following error?
@@ -22,6 +22,7 @@ gtk3 failed to install: `update-mime-database /usr/local/share/mime` exited with
 ```
 
 A: `crew install shared_mime_info`
+  Another option is to create a pull request adding the `shared_mime_info` dependency to `gtk3`.
 ***
 
 Q: `tlmgr` gives this error:
