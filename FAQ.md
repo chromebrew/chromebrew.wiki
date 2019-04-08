@@ -1,3 +1,7 @@
+Q: How can I fix `<package> could be updated from 7.0p5-1 to <version>`?
+
+A: `crew remove readline7`
+***
 Q: What can I do about missing icons in gimp?
 
 A:
