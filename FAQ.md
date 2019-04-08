@@ -22,7 +22,6 @@ gtk3 failed to install: `update-mime-database /usr/local/share/mime` exited with
 ```
 
 A: `crew install shared_mime_info`
-  Another option is to create a pull request adding the `shared_mime_info` dependency to `gtk3`.
 ***
 
 Q: `tlmgr` gives this error:
