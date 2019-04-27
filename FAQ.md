@@ -1,6 +1,10 @@
+Q: How can I clean my system and free up disk space from the command line?
+
+A: `crew install bleachbit && bleachbit -c $(bleachbit -l | xargs)`
+***
 Q: How can I fix `<package> could be updated from 7.0p5-1 to <version>`?
 
-A: `crew remove readline7`
+A: `crew remove readline7 && crew remove readline && crew install readline`
 ***
 Q: What can I do about missing icons in gimp?
 
