@@ -1,3 +1,13 @@
+Q: How do I display the current Git branch I'm working on in my command prompt?
+
+A: Put these lines in your `~/.bashrc`:
+```
+if [ -f /usr/local/share/git-completion/git-prompt.sh ]; then
+  source /usr/local/share/git-completion/git-prompt.sh
+  export PROMPT_COMMAND='__git_ps1 "\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[01;31m\]" "\[\033[01;34m\] \\\$\[\033[00m\] "'
+fi
+```
+***
 Q: How can I clean my system and free up disk space from the command line?
 
 A: `crew install bleachbit && bleachbit -c $(bleachbit -l | xargs)`
