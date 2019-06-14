@@ -6,7 +6,7 @@
 * [Chromebook Help Center](https://support.google.com/chromebook/?p=help&ctx=menu#topic=3399709)
 * [Chromium OS](https://www.chromium.org/chromium-os)
 * [Chromium OS by ArnoldTheBat](https://arnoldthebat.co.uk/wordpress/chromium-os/)
-* [Chromium OS Developer Guide](http://www.chromium.org/chromium-os/developer-guide)
+* [Chromium OS Developer Guide](https://chromium.googlesource.com/chromiumos/docs/+/master/developer_guide.md)
 * [CloudReady by neverware](https://www.neverware.com/)
 * [Speedometer benchmark tests](http://browserbench.org/Speedometer/)
 * [Chromium OS dev on Google Groups](https://groups.google.com/a/chromium.org/forum/#!forum/chromium-os-dev)
