@@ -2,8 +2,6 @@
 
 * [Chromebook specs & performance comparison chart (2017)](https://zipso.net/chromebook-specs-comparison-table/)
 * [r/ChromeOS](https://www.reddit.com/r/chromeos/)
-* [Chromebooks at Google+](https://plus.google.com/communities/105678482604512626671)
-* [Chromebook Users at Google+](https://plus.google.com/communities/112113270537114386848)
 * [Google Chrome Web Store](https://chrome.google.com/webstore)
 * [Chromebook Help Center](https://support.google.com/chromebook/?p=help&ctx=menu#topic=3399709)
 * [Customize patches of Chromium OS releases](https://github.com/crosbuilder/CustomBuilds/releases)
