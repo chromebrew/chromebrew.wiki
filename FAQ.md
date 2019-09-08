@@ -118,14 +118,6 @@ It's inefficient, but it should work.
 
 ***
 
-Q: I'm having issues with Chromebrew, and I have Crouton installed. Can you help me?
-
-A: We will try to help, but we may not be able to. We will not give any extreme
- effort to provide support for Crouton
- (e.g. *Removing or modifying packages in Chromebrew*)
-
-***
-
 Q: How do I change my default linker?
 
 A: To change your default linker, run:
