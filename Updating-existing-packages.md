@@ -2,6 +2,7 @@
 
 Packages updates as of 2020-01-21:
 
+```
 [ ] aspell | http://alpha.gnu.org/gnu/aspell/aspell-0.61 | 0.60.8 | 0.61
 [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_1.tar.gz | 2.26.1 | 2.34.1
 [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_34_0.tar.gz | 2.26.1 | 2.34.0
@@ -221,3 +222,4 @@ Packages updates as of 2020-01-21:
 [ ] youtubedl | https://github.com/rg3/youtube-dl/archive/2020.01.15.tar.gz | 2019.10.29 | 2020.01.15
 [ ] zeromq | https://github.com/zeromq/libzmq/archive/v4.3.2.tar.gz | 4.2.2 | 4.3.2
 [ ] zstd | https://github.com/facebook/zstd/archive/v1.4.4.tar.gz | 1.3.4 | 1.4.4
+```
