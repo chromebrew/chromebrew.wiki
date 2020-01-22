@@ -2,7 +2,7 @@
 
 Package updates needed as of 2020-01-21:
 
-- [] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_1.tar.gz | 2.26.1 | 2.34.1
+- [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_1.tar.gz | 2.26.1 | 2.34.1
 - [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_34_0.tar.gz | 2.26.1 | 2.34.0
 - [ ] avocado | https://github.com/avocado-framework/avocado/archive/75.1.tar.gz | 67.0 | 75.1
 - [ ] aws | https://github.com/aws/aws-cli/archive/1.17.6.tar.gz | 1.16.268 | 1.17.6
@@ -20,7 +20,7 @@ Package updates needed as of 2020-01-21:
 - [ ] cronie | https://github.com/cronie-crond/cronie/archive/cronie-1.5.5.tar.gz | 1.5.2 | 1.5.5
 - [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | 2.3.1
 - [ ] datamash | https://ftpmirror.gnu.org/datamash/datamash-1.5.tar.gz | 1.3 | 1.5
-- [ ] doxygen | https://github.com/doxygen/doxygen/archive/Release_1_8_17.tar.gz | 1.8.16 | 1.8.17
+- [x] doxygen | https://github.com/doxygen/doxygen/archive/Release_1_8_17.tar.gz | 1.8.16 | 1.8.17
 - [ ] dstat | https://github.com/dagwieers/dstat/archive/v0.7.4.tar.gz | 0.7.3 | 0.7.4
 - [ ] dub | https://github.com/dlang/dub/archive/v1.19.0.tar.gz | 1.7.1 | 1.19.0
 - [ ] elixir | https://github.com/elixir-lang/elixir/archive/v1.10.0-rc.0.tar.gz | 1.9.1-1 | 1.9.4
@@ -38,9 +38,9 @@ Package updates needed as of 2020-01-21:
 - [ ] fzf | https://github.com/junegunn/fzf/archive/0.20.0.tar.gz | 0.19.0 | 0.20.0
 - [ ] gengetopt | https://ftpmirror.gnu.org/gengetopt//gengetopt-2.23.tar.xz | 2.22.6 | 2.23
 - [ ] get_iplayer | https://github.com/get-iplayer/get_iplayer/archive/v3.24.tar.gz | 3.01 | 3.24
-- [ ] gettext | https://ftp.gnu.org/gnu/gettext//gettext-0.20.tar.xz | 0.19.8.1 | 0.20
+- [x] gettext | https://ftp.gnu.org/gnu/gettext//gettext-0.20.tar.xz | 0.19.8.1 | 0.20
 - [ ] gifsicle | https://github.com/kohler/gifsicle/archive/v1.92.tar.gz | 1.89 | 1.92
-- [ ] git | https://github.com/git/git/archive/v2.25.0.tar.gz | 2.24.0 | 2.25.0
+- [x] git | https://github.com/git/git/archive/v2.25.0.tar.gz | 2.24.0 | 2.25.0
 - [ ] git_lfs | https://github.com/git-lfs/git-lfs/archive/v2.9.2.tar.gz | 2.2.1 | 2.9.2
 - [ ] glfw | https://github.com/glfw/glfw/archive/3.3.2.tar.gz | 3.2.1-1 | 3.3.2
 - [ ] glib_networking | https://github.com/GNOME/glib-networking/archive/2.63.1.tar.gz | 2.57.3 | 2.63.1
@@ -116,11 +116,11 @@ Package updates needed as of 2020-01-21:
 - [ ] libxi | https://github.com/mirror/libXi/archive/libXi-1.7.10.tar.gz | 1.7.9-0 | 1.7.10
 - [ ] libzip | https://github.com/nih-at/libzip/archive/rel-1-5-2.tar.gz | 1.5.1 | 1.5.2
 - [ ] lynis | https://github.com/CISOfy/lynis/archive/2.7.5.tar.gz | 2.5.7 | 2.7.5
-- [ ] make | https://ftp.gnu.org/gnu/make/make-4.3.tar.lz | 4.2.1 | 4.3
+- [x] make | https://ftp.gnu.org/gnu/make/make-4.3.tar.lz | 4.2.1 | 4.3
 - [ ] masscan | https://github.com/robertdavidgraham/masscan/archive/1.0.5.tar.gz | 1.0.4 | 1.0.5
 - [ ] mc | https://github.com/MidnightCommander/mc/archive/4.8.24.tar.gz | 4.8.20 | 4.8.24
 - [ ] mdp | https://github.com/visit1985/mdp/archive/1.0.15.tar.gz | 1.0.10 | 1.0.15
-- [ ] meson | https://github.com/mesonbuild/meson/archive/0.53.0.tar.gz | 0.52.0 | 0.53.0
+- [x] meson | https://github.com/mesonbuild/meson/archive/0.53.0.tar.gz | 0.52.0 | 0.53.0
 - [ ] metasploit | https://github.com/rapid7/metasploit-framework/archive/5.0.70.tar.gz | 4.16.19 | 5.0.70
 - [ ] miniconda3 | https://github.com/Anaconda-Platform/anaconda-project/archive/v0.8.4.tar.gz | 4.5.11 | 0.8.4
 - [ ] mm_common | https://github.com/GNOME/mm-common/archive/0.9.12.tar.gz | 0.9.11 | 0.9.12
@@ -130,7 +130,7 @@ Package updates needed as of 2020-01-21:
 - [ ] mypaint | https://github.com/mypaint/mypaint/archive//v2.0.0-beta.0.tar.gz | 1.2.1 | 2.0.0-beta.0
 - [ ] neofetch | https://github.com/dylanaraps/neofetch/archive/6.1.0.tar.gz | 6.0.0 | 6.1.0
 - [ ] nethack | https://github.com/NetHack/NetHack/archive/NetHack-3.6.4_Released.tar.gz | 3.6.0 | 3.6.4
-- [ ] nettle | https://ftp.gnu.org/gnu/nettle/nettle-3.5.tar.gz | 3.4 | 3.5
+- [x] nettle | https://ftp.gnu.org/gnu/nettle/nettle-3.5.tar.gz | 3.4 | 3.5
 - [ ] nvm | https://github.com/creationix/nvm/archive/v0.35.2.tar.gz | 0.33.8 | 0.35.2
 - [ ] oc | https://github.com/openshift/origin/archive/v4.1.0.tar.gz | 3.11.0 | 4.1.0
 - [ ] oci | https://github.com/oracle/oci-cli/archive//v2.8.1.tar.gz | 2.4.23 | 2.8.1
@@ -140,7 +140,7 @@ Package updates needed as of 2020-01-21:
 - [ ] openexr | https://github.com/openexr/openexr/archive//v2.4.0.tar.gz | 2.3.0 | 2.4.0
 - [ ] openssh | https://github.com/openssh/openssh-portable/archive/V_8_1_P1.tar.gz | 7.6 | 8.1.P1
 - [ ] owl | https://github.com/aoh/owl-lisp/archive/v0.1.16.tar.gz | 0.1.14 | 0.1.16
-- [ ] p11kit | https://github.com/p11-glue/p11-kit/archive/0.23.18.1.tar.gz | 0.23.14 | 0.23.18.1
+- [x] p11kit | https://github.com/p11-glue/p11-kit/archive/0.23.18.1.tar.gz | 0.23.14 | 0.23.18.1
 - [ ] packer_completion | https://github.com/mrolli/packer-bash-completion/archive//1.4.3.tar.gz | 1.0.0 | 1.4.3
 - [ ] pandoc | https://github.com/jgm/pandoc/archive//2.9.1.1.tar.gz | 2.7.3 | 2.9.1.1
 - [ ] parted | https://ftpmirror.gnu.org/parted//parted-3.3.tar.xz | 3.2 | 3.3
@@ -171,7 +171,7 @@ Package updates needed as of 2020-01-21:
 - [ ] sbt | https://github.com/sbt/sbt/archive/v1.3.7.tar.gz | 0.13.15 | 1.3.7
 - [ ] screen | https://ftp.gnu.org/gnu/screen/screen-4.7.0.tar.gz | 4.6.2 | 4.7.0
 - [ ] screenfetch | https://github.com/KittyKatt/screenFetch/archive/v3.9.1.tar.gz | 3.9.0 | 3.9.1
-- [ ] sed | https://ftpmirror.gnu.org/sed//sed-4.8.tar.xz | 4.7 | 4.8
+- [x] sed | https://ftpmirror.gnu.org/sed//sed-4.8.tar.xz | 4.7 | 4.8
 - [ ] sejda_console | https://github.com/torakiki/sejda/archive/v4.0.0.tar.gz | 3.2.46 | 4.0.0
 - [ ] selenium_server_standalone | https://github.com/SeleniumHQ/selenium/archive/selenium-4.0.0-alpha-4.tar.gz | 3.11.0 | 4.0.0-alpha-4
 - [ ] setuptools | https://github.com/pypa/setuptools/archive/v45.1.0.tar.gz | 41.6.0 | 45.1.0
