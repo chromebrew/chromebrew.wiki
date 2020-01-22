@@ -8,19 +8,19 @@ Package updates needed as of 2020-01-21:
 - [ ] aws | https://github.com/aws/aws-cli/archive/1.17.6.tar.gz | 1.16.268 | 1.17.6
 - [ ] az | https://github.com/Azure/azure-cli/archive/azure-cli-2.0.80.tar.gz | 2.0.46 | 2.0.80
 - [ ] bash_completion | https://github.com/scop/bash-completion/archive/2.10.tar.gz | 2.9 | 2.10
-- [x] bison | https://ftp.gnu.org/gnu/bison//bison-3.5.tar.xz | 3.4.2 | 3.5
+- [x] bison* | https://ftp.gnu.org/gnu/bison//bison-3.5.tar.xz | 3.4.2 | 3.5
 - [ ] bitpocket | https://github.com/sickill/bitpocket/archive/v0.3.tar.gz | 0.2 | 0.3
 - [ ] cf | https://github.com/cloudfoundry/cli/archive/v6.49.0.tar.gz | 6.36.1 | 6.49.0
 - [ ] clib | https://github.com/clibs/clib/archive/2.0.0-next.12.tar.gz | 1.8.1 | 2.0.0
 - [ ] cmatrix | https://github.com/abishekvashok/cmatrix/archive/v2.0.tar.gz | 1.2 | 2.0
 - [ ] cmus | https://github.com/cmus/cmus/archive/v2.8.0.tar.gz | 2.7.1 | 2.8.0
 - [ ] commacd | https://github.com/shyiko/commacd/archive/v1.0.0.tar.gz | 0.4.0 | 1.0.0
-- [ ] coreutils | https://ftp.gnu.org/gnu/coreutils/coreutils-1.12.tar.gz | 8.29 | 8.31
+- [ ] coreutils | https://ftp.gnu.org/gnu/coreutils/coreutils-8.31.tar.xz | 8.29 | 8.31
 - [ ] cpio | https://ftp.gnu.org/gnu/cpio//cpio-2.13.tar.gz | 2.12 | 2.13
 - [ ] cronie | https://github.com/cronie-crond/cronie/archive/cronie-1.5.5.tar.gz | 1.5.2 | 1.5.5
 - [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | 2.3.1
 - [ ] datamash | https://ftpmirror.gnu.org/datamash/datamash-1.5.tar.gz | 1.3 | 1.5
-- [x] doxygen | https://github.com/doxygen/doxygen/archive/Release_1_8_17.tar.gz | 1.8.16 | 1.8.17
+- [x] doxygen* | https://github.com/doxygen/doxygen/archive/Release_1_8_17.tar.gz | 1.8.16 | 1.8.17
 - [ ] dstat | https://github.com/dagwieers/dstat/archive/v0.7.4.tar.gz | 0.7.3 | 0.7.4
 - [ ] dub | https://github.com/dlang/dub/archive/v1.19.0.tar.gz | 1.7.1 | 1.19.0
 - [ ] elixir | https://github.com/elixir-lang/elixir/archive/v1.10.0-rc.0.tar.gz | 1.9.1-1 | 1.9.4
@@ -36,11 +36,12 @@ Package updates needed as of 2020-01-21:
 - [ ] fswatch | https://github.com/emcrisostomo/fswatch/archive//1.14.0.tar.gz | 1.11.2 | 1.14.0
 - [ ] fuse | https://github.com/libfuse/libfuse/archive/fuse-3.9.0.tar.gz | 2.8.6 | 3.9.0
 - [ ] fzf | https://github.com/junegunn/fzf/archive/0.20.0.tar.gz | 0.19.0 | 0.20.0
+- [x] gawk* | https://ftpmirror.gnu.org/gawk/gawk-5.0.1.tar.xz | 4.2.1 | 5.0.1
 - [ ] gengetopt | https://ftpmirror.gnu.org/gengetopt//gengetopt-2.23.tar.xz | 2.22.6 | 2.23
 - [ ] get_iplayer | https://github.com/get-iplayer/get_iplayer/archive/v3.24.tar.gz | 3.01 | 3.24
-- [x] gettext | https://ftp.gnu.org/gnu/gettext//gettext-0.20.tar.xz | 0.19.8.1 | 0.20
+- [x] gettext* | https://ftp.gnu.org/gnu/gettext//gettext-0.20.tar.xz | 0.19.8.1 | 0.20
 - [ ] gifsicle | https://github.com/kohler/gifsicle/archive/v1.92.tar.gz | 1.89 | 1.92
-- [x] git | https://github.com/git/git/archive/v2.25.0.tar.gz | 2.24.0 | 2.25.0
+- [x] git* | https://github.com/git/git/archive/v2.25.0.tar.gz | 2.24.0 | 2.25.0
 - [ ] git_lfs | https://github.com/git-lfs/git-lfs/archive/v2.9.2.tar.gz | 2.2.1 | 2.9.2
 - [ ] glfw | https://github.com/glfw/glfw/archive/3.3.2.tar.gz | 3.2.1-1 | 3.3.2
 - [ ] glib_networking | https://github.com/GNOME/glib-networking/archive/2.63.1.tar.gz | 2.57.3 | 2.63.1
@@ -95,20 +96,20 @@ Package updates needed as of 2020-01-21:
 - [ ] libfrei0r | https://github.com/dyne/frei0r/archive/v1.7.0.tar.gz | 1.6.1 | 1.7.0
 - [ ] libgit2 | https://github.com/libgit2/libgit2/archive/v0.28.4.tar.gz | 0.28.2 | 0.28.4
 - [ ] libheif | https://github.com/strukturag/libheif/archive/v1.6.1.tar.gz | 1.3.2 | 1.6.1
-- [ ] libiconv | https://ftpmirror.gnu.org/libiconv//libiconv-1.16.tar.gz | 1.15-1 | 1.16
-- [ ] libidn2 | https://ftpmirror.gnu.org/libidn//libidn2-2.3.0.tar.lz | 2.0.5 | 2.3.0
+- [ ] libiconv* | https://ftpmirror.gnu.org/libiconv//libiconv-1.16.tar.gz | 1.15-1 | 1.16
+- [ ] libidn2* | https://ftpmirror.gnu.org/libidn//libidn2-2.3.0.tar.lz | 2.0.5 | 2.3.0
 - [ ] libmicrohttpd | https://ftpmirror.gnu.org/libmicrohttpd//libmicrohttpd-0.9.69.tar.gz | 0.9.58 | 0.9.69
 - [ ] libmypaint | https://github.com/mypaint/libmypaint/archive/v2.0.0-beta.1.tar.gz | 1.3.0 | 2.0.0-beta.1
 - [ ] libnghttp2 | https://github.com/nghttp2/nghttp2/archive//v1.40.0.tar.gz | 1.38.0 | 1.40.0
 - [ ] libnotify | https://github.com/GNOME/libnotify/archive//0.7.8.tar.gz | 0.7.7 | 0.7.8
-- [ ] libpipeline | https://download.savannah.gnu.org/releases/libpipeline/libpipeline-1.5.2.tar.gz | 1.5.0 | 1.5.2
+- [ ] libpipeline* | https://download.savannah.gnu.org/releases/libpipeline/libpipeline-1.5.2.tar.gz | 1.5.0 | 1.5.2
 - [ ] libpsl | https://github.com/rockdaboot/libpsl/archive/libpsl-0.21.0.tar.gz | 0.20.2 | libpsl-0.21.0
 - [ ] librhash | https://github.com/rhash/RHash/archive/v1.3.9.tar.gz | 1.3.6 | 1.3.9
 - [ ] librsync | https://github.com/librsync/librsync/archive/v2.2.1.tar.gz | 2.0.1-1 | 2.2.1
 - [ ] libseccomp | https://github.com/seccomp/libseccomp/archive/v2.4.2.tar.gz | 2.4.1 | 2.4.2
 - [ ] libsecret | https://github.com/GNOME/libsecret/archive/0.19.1.tar.gz | 0.18.6 | 0.19.1
 - [ ] libstrophe | https://github.com/strophe/libstrophe/archive/0.9.3.tar.gz | 0.9.2 | 0.9.3
-- [ ] libtasn1 | https://ftpmirror.gnu.org/libtasn1/libtasn1-4.15.0.tar.gz | 4.13 | 4.15.0
+- [ ] libtasn1* | https://ftpmirror.gnu.org/libtasn1/libtasn1-4.15.0.tar.gz | 4.13 | 4.15.0
 - [ ] libudev_stub | https://github.com/therealkenc/libudev-stub/archive/v1.0.4.tar.gz | 0.9.0 | 1.0.4
 - [ ] libunwind | http://download.savannah.gnu.org/releases/libunwind/libunwind-1.4 | 1.3.1 | 1.4
 - [ ] libva | https://github.com/intel/libva/archive/2.6.1.tar.gz | 2.3.0 | 2.6.1
@@ -116,11 +117,11 @@ Package updates needed as of 2020-01-21:
 - [ ] libxi | https://github.com/mirror/libXi/archive/libXi-1.7.10.tar.gz | 1.7.9-0 | 1.7.10
 - [ ] libzip | https://github.com/nih-at/libzip/archive/rel-1-5-2.tar.gz | 1.5.1 | 1.5.2
 - [ ] lynis | https://github.com/CISOfy/lynis/archive/2.7.5.tar.gz | 2.5.7 | 2.7.5
-- [x] make | https://ftp.gnu.org/gnu/make/make-4.3.tar.lz | 4.2.1 | 4.3
+- [x] make* | https://ftp.gnu.org/gnu/make/make-4.3.tar.lz | 4.2.1 | 4.3
 - [ ] masscan | https://github.com/robertdavidgraham/masscan/archive/1.0.5.tar.gz | 1.0.4 | 1.0.5
 - [ ] mc | https://github.com/MidnightCommander/mc/archive/4.8.24.tar.gz | 4.8.20 | 4.8.24
 - [ ] mdp | https://github.com/visit1985/mdp/archive/1.0.15.tar.gz | 1.0.10 | 1.0.15
-- [x] meson | https://github.com/mesonbuild/meson/archive/0.53.0.tar.gz | 0.52.0 | 0.53.0
+- [x] meson* | https://github.com/mesonbuild/meson/archive/0.53.0.tar.gz | 0.52.0 | 0.53.0
 - [ ] metasploit | https://github.com/rapid7/metasploit-framework/archive/5.0.70.tar.gz | 4.16.19 | 5.0.70
 - [ ] miniconda3 | https://github.com/Anaconda-Platform/anaconda-project/archive/v0.8.4.tar.gz | 4.5.11 | 0.8.4
 - [ ] mm_common | https://github.com/GNOME/mm-common/archive/0.9.12.tar.gz | 0.9.11 | 0.9.12
@@ -130,7 +131,7 @@ Package updates needed as of 2020-01-21:
 - [ ] mypaint | https://github.com/mypaint/mypaint/archive//v2.0.0-beta.0.tar.gz | 1.2.1 | 2.0.0-beta.0
 - [ ] neofetch | https://github.com/dylanaraps/neofetch/archive/6.1.0.tar.gz | 6.0.0 | 6.1.0
 - [ ] nethack | https://github.com/NetHack/NetHack/archive/NetHack-3.6.4_Released.tar.gz | 3.6.0 | 3.6.4
-- [x] nettle | https://ftp.gnu.org/gnu/nettle/nettle-3.5.tar.gz | 3.4 | 3.5
+- [x] nettle* | https://ftp.gnu.org/gnu/nettle/nettle-3.5.tar.gz | 3.4 | 3.5
 - [ ] nvm | https://github.com/creationix/nvm/archive/v0.35.2.tar.gz | 0.33.8 | 0.35.2
 - [ ] oc | https://github.com/openshift/origin/archive/v4.1.0.tar.gz | 3.11.0 | 4.1.0
 - [ ] oci | https://github.com/oracle/oci-cli/archive//v2.8.1.tar.gz | 2.4.23 | 2.8.1
@@ -140,7 +141,7 @@ Package updates needed as of 2020-01-21:
 - [ ] openexr | https://github.com/openexr/openexr/archive//v2.4.0.tar.gz | 2.3.0 | 2.4.0
 - [ ] openssh | https://github.com/openssh/openssh-portable/archive/V_8_1_P1.tar.gz | 7.6 | 8.1.P1
 - [ ] owl | https://github.com/aoh/owl-lisp/archive/v0.1.16.tar.gz | 0.1.14 | 0.1.16
-- [x] p11kit | https://github.com/p11-glue/p11-kit/archive/0.23.18.1.tar.gz | 0.23.14 | 0.23.18.1
+- [x] p11kit* | https://github.com/p11-glue/p11-kit/archive/0.23.18.1.tar.gz | 0.23.14 | 0.23.18.1
 - [ ] packer_completion | https://github.com/mrolli/packer-bash-completion/archive//1.4.3.tar.gz | 1.0.0 | 1.4.3
 - [ ] pandoc | https://github.com/jgm/pandoc/archive//2.9.1.1.tar.gz | 2.7.3 | 2.9.1.1
 - [ ] parted | https://ftpmirror.gnu.org/parted//parted-3.3.tar.xz | 3.2 | 3.3
@@ -161,7 +162,7 @@ Package updates needed as of 2020-01-21:
 - [ ] qtfm | https://github.com/rodlie/qtfm/archive/6.2.0.tar.gz | 6.1.9 | 6.2.0
 - [ ] radare2 | https://github.com/radare/radare2/archive/4.2.0.tar.gz | 2.4.0 | 4.2.0
 - [ ] ranger | https://github.com/ranger/ranger/archive/v1.9.3.tar.gz | 1.8.1 | 1.9.3
-- [ ] re2c | https://github.com/skvadrik/re2c/archive//1.3.tar.gz | 1.1.1 | 1.3
+- [ ] re2c* | https://github.com/skvadrik/re2c/archive//1.3.tar.gz | 1.1.1 | 1.3
 - [ ] rhino | https://github.com/mozilla/rhino/archive/Rhino1_7_12_Release.tar.gz | 1.7.10 | 1.7.12
 - [ ] ripgrep | https://github.com/BurntSushi/ripgrep/archive/11.0.2.tar.gz | 0.8.1 | 11.0.2
 - [ ] rng_tools | https://github.com/nhorman/rng-tools/archive/v6.9.tar.gz | 6.5 | 6.9
@@ -171,7 +172,7 @@ Package updates needed as of 2020-01-21:
 - [ ] sbt | https://github.com/sbt/sbt/archive/v1.3.7.tar.gz | 0.13.15 | 1.3.7
 - [ ] screen | https://ftp.gnu.org/gnu/screen/screen-4.7.0.tar.gz | 4.6.2 | 4.7.0
 - [ ] screenfetch | https://github.com/KittyKatt/screenFetch/archive/v3.9.1.tar.gz | 3.9.0 | 3.9.1
-- [x] sed | https://ftpmirror.gnu.org/sed//sed-4.8.tar.xz | 4.7 | 4.8
+- [x] sed* | https://ftpmirror.gnu.org/sed//sed-4.8.tar.xz | 4.7 | 4.8
 - [ ] sejda_console | https://github.com/torakiki/sejda/archive/v4.0.0.tar.gz | 3.2.46 | 4.0.0
 - [ ] selenium_server_standalone | https://github.com/SeleniumHQ/selenium/archive/selenium-4.0.0-alpha-4.tar.gz | 3.11.0 | 4.0.0-alpha-4
 - [ ] setuptools | https://github.com/pypa/setuptools/archive/v45.1.0.tar.gz | 41.6.0 | 45.1.0
@@ -191,7 +192,7 @@ Package updates needed as of 2020-01-21:
 - [ ] sysstat | https://github.com/sysstat/sysstat/archive/v12.3.1.tar.gz | 12.1.5 | 12.3.1
 - [ ] tcpflow | https://github.com/simsong/tcpflow/archive//tcpflow-1.5.2.tar.gz | 1.5.0 | 1.5.2
 - [ ] terraform | https://github.com/hashicorp/terraform/archive/v0.12.19.tar.gz | 0.11.1 | 0.12.19
-- [ ] texinfo | http://ftpmirror.gnu.org/texinfo/texinfo-6.7.tar.xz | 6.5-0 | 6.7
+- [ ] texinfo* | http://ftpmirror.gnu.org/texinfo/texinfo-6.7.tar.xz | 6.5-0 | 6.7
 - [ ] textract | https://github.com/deanmalmgren/textract/archive/v1.6.3.tar.gz | 1.6.1 | 1.6.3
 - [ ] thefuck | https://github.com/nvbn/thefuck/archive/3.29.tar.gz | 3.26 | 3.29
 - [ ] tidy | https://github.com/htacg/tidy-html5/archive/5.7.28.tar.gz | 5.6.0 | 5.7.28
