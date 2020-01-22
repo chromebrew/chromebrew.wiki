@@ -2,13 +2,13 @@
 
 Package updates needed as of 2020-01-21:
 
-- [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_1.tar.gz | 2.26.1 | 2.34.1
+- [] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_1.tar.gz | 2.26.1 | 2.34.1
 - [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_34_0.tar.gz | 2.26.1 | 2.34.0
 - [ ] avocado | https://github.com/avocado-framework/avocado/archive/75.1.tar.gz | 67.0 | 75.1
 - [ ] aws | https://github.com/aws/aws-cli/archive/1.17.6.tar.gz | 1.16.268 | 1.17.6
 - [ ] az | https://github.com/Azure/azure-cli/archive/azure-cli-2.0.80.tar.gz | 2.0.46 | 2.0.80
 - [ ] bash_completion | https://github.com/scop/bash-completion/archive/2.10.tar.gz | 2.9 | 2.10
-- [ ] bison | https://ftp.gnu.org/gnu/bison//bison-3.5.tar.xz | 3.4.2 | 3.5
+- [x] bison | https://ftp.gnu.org/gnu/bison//bison-3.5.tar.xz | 3.4.2 | 3.5
 - [ ] bitpocket | https://github.com/sickill/bitpocket/archive/v0.3.tar.gz | 0.2 | 0.3
 - [ ] cf | https://github.com/cloudfoundry/cli/archive/v6.49.0.tar.gz | 6.36.1 | 6.49.0
 - [ ] clib | https://github.com/clibs/clib/archive/2.0.0-next.12.tar.gz | 1.8.1 | 2.0.0
