@@ -5,7 +5,7 @@ Package updates needed as of 2020-01-21:
 - [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_1.tar.gz | 2.26.1 | 2.34.1
 - [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_34_0.tar.gz | 2.26.1 | 2.34.0
 - [ ] avocado | https://github.com/avocado-framework/avocado/archive/75.1.tar.gz | 67.0 | 75.1
-- [ ] aws | https://github.com/aws/aws-cli/archive/1.17.6.tar.gz | 1.16.268 | 1.17.6
+- [x] aws | https://github.com/aws/aws-cli/archive/1.17.6.tar.gz | 1.16.268 | 1.17.6
 - [ ] az | https://github.com/Azure/azure-cli/archive/azure-cli-2.0.80.tar.gz | 2.0.46 | 2.0.80
 - [ ] bash_completion | https://github.com/scop/bash-completion/archive/2.10.tar.gz | 2.9 | 2.10
 - [x] bison* | https://ftp.gnu.org/gnu/bison//bison-3.5.tar.xz | 3.4.2 | 3.5
@@ -74,7 +74,7 @@ Package updates needed as of 2020-01-21:
 - [ ] jfrog | https://github.com/JFrogDev/jfrog-cli-go/archive/1.33.1.tar.gz | 1.23.1 | 1.33.1
 - [ ] json2xml | https://github.com/vinitkumar/json2xml/archive/v3.0.0.tar.gz | 2.1.0-1 | 3.0.0
 - [ ] jsoncpp | https://github.com/open-source-parsers/jsoncpp/archive/1.9.2.tar.gz | 1.8.4 | 1.9.2
-- [ ] julia | https://github.com/JuliaLang/julia/archive/v1.3.1.tar.gz | 1.0.4 | 1.3.1
+- [x] julia | https://github.com/JuliaLang/julia/archive/v1.3.1.tar.gz | 1.0.4 | 1.3.1
 - [ ] kakoune | https://github.com/mawww/kakoune/archive//v2020.01.16.tar.gz | 2018.09.04 | 2020.01.16
 - [ ] kbd | https://github.com/legionus/kbd/archive/v2.2.0.tar.gz | 2.0.4 | 2.2.0
 - [ ] kbfsfuse | https://github.com/keybase/kbfs/archive/v2.11.0.tar.gz | 1.0.40 | 2.11.0
@@ -150,7 +150,7 @@ Package updates needed as of 2020-01-21:
 - [ ] perl_read_key | https://github.com/jonathanstowe/TermReadKey/archive/2.38.tar.gz | 2.37 | 2.38
 - [ ] perl_term_ansicolor | https://github.com/rra/ansicolor/archive/release/5.01.tar.gz | 4.06 | 5.01
 - [ ] phive | https://github.com/phar-io/phive/archive/0.13.2.tar.gz | 0.9.0 | 0.13.2
-- [ ] platformsh | https://github.com/platformsh/platformsh-cli/archive/v3.51.3.tar.gz | 3.26.0 | 3.51.3
+- [x] platformsh | https://github.com/platformsh/platformsh-cli/archive/v3.51.3.tar.gz | 3.26.0 | 3.51.3
 - [ ] pmd | https://github.com/pmd/pmd/archive/pmd_releases/6.20.0.tar.gz | 5.8.1 | 6.20.0
 - [ ] profanity | https://github.com/profanity-im/profanity/archive/0.7.1.tar.gz | 0.6.0 | 0.7.1
 - [ ] progress | https://github.com/Xfennec/progress/archive/v0.14.tar.gz | 0.13.1 | 0.14
