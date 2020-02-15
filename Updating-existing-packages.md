@@ -177,7 +177,7 @@ Package updates needed as of 2020-01-21:
 - [ ] selenium_server_standalone | https://github.com/SeleniumHQ/selenium/archive/selenium-4.0.0-alpha-4.tar.gz | 3.11.0 | 4.0.0-alpha-4
 - [ ] setuptools | https://github.com/pypa/setuptools/archive/v45.1.0.tar.gz | 41.6.0 | 45.1.0
 - [ ] shmux | https://github.com/shmux/shmux/archive/v1.0.3.tar.gz | 1.0.2 | 1.0.3
-- [ ] six | https://github.com/benjaminp/six/archive/1.14.0.tar.gz | 1.12.0 | 1.14.0
+- [x] six | https://github.com/benjaminp/six/archive/1.14.0.tar.gz | 1.12.0 | 1.14.0
 - [ ] sleuthkit | https://github.com/sleuthkit/sleuthkit/archive/sleuthkit-4.7.0.tar.gz | 4.6.0 | 4.7.0
 - [ ] snooze | https://github.com/chneukirchen/snooze/archive/v0.3.tar.gz | 0.2 | 0.3
 - [ ] spark | https://github.com/holman/spark/archive/v1.0.1.tar.gz | ab88ac | 1.0.1
