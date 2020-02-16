@@ -1,6 +1,6 @@
 [package version checker script](https://gist.github.com/cstrouse/e1660f256e2a22700687ac743e136a71)
 
-Package updates needed as of 2020-01-21:
+Package updates needed as of 2020-02-15:
 
 - [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_1.tar.gz | 2.26.1 | 2.34.1
 - [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_34_0.tar.gz | 2.26.1 | 2.34.0
