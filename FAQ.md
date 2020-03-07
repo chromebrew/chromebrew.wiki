@@ -27,6 +27,7 @@ A:
 ***
 
 Q: How can I test packages?
+
 A: See [Testing procecure](https://github.com/skycocker/chromebrew/wiki/Testing-procedure).
 ***
 
