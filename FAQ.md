@@ -26,6 +26,10 @@ A:
 5. Click OK
 ***
 
+Q: How can I test packages?
+A: See [Testing procecure](https://github.com/skycocker/chromebrew/wiki/Testing-procedure).
+***
+
 Q: How can I fix the following error?
 ```
 curl: error while loading shared libraries: libmetalink.so.3: cannot open shared object file: No such file or directory
