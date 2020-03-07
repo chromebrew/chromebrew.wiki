@@ -1,3 +1,7 @@
+Q: A message from a package I just installed scrolled past the screen.  What can I do?
+
+A: Run `crew postinstall <package>` to see the message.
+***
 Q: How do I display the current Git branch I'm working on in my command prompt?
 
 A: Put these lines in your `~/.bashrc`:
@@ -14,7 +18,7 @@ A: `crew install bleachbit && bleachbit -c $(bleachbit -l | xargs)`
 ***
 Q: How can I fix `<package> could be updated from 7.0p5-1 to <version>`?
 
-A: `crew remove readline7 && crew remove readline && crew install readline`
+A: `crew remove readline7 && crew reinstall readline`
 ***
 Q: What can I do about missing icons in gimp?
 
@@ -36,7 +40,7 @@ Q: How can I fix the following error?
 curl: error while loading shared libraries: libmetalink.so.3: cannot open shared object file: No such file or directory
 ```
 
-A: `crew remove curl && crew install curl`
+A: `crew reinstall curl`
 ***
 
 Q: How can I fix the following error?
@@ -51,7 +55,7 @@ Q: `tlmgr` gives this error:
 ```
 tlmgr: Remote repository is newer than local (2017 < 2018).
 ```
- What do I do?
+ What can I do?
 
 A: You have to update Texlive to a newer version.
 Run `sudo mount -o remount,rw,exec /tmp`, and then follow the instructions from this link:
@@ -60,7 +64,7 @@ https://www.tug.org/texlive/upgrade.html
 ***
 
 Q: Code crashes when I try to open a folder through the dialog button.
- What do I do?
+ What can I do?
 
 A: GSettings schemas have to be compiled and installed.
 Run this command to do so:
@@ -71,13 +75,13 @@ glib-compile-schemas /usr/local/share/glib-2.0/schemas
 ***
 
 Q: I'm having issues generating diagrams with `plantuml` and `graphviz`.
- What do I do?
+ What can I do?
 
 A: `dot`'s plugins need to be configured using `dot -c` before using these programs.
 ***
 
 Q: I don't see any extension in `code`'s Marketplace.
- What do I do?
+ What can I do?
 
 A: The Marketplace must be activated by hand by adding the following information to `/usr/local/share/code/resources/app/product.json`:
 
@@ -91,25 +95,27 @@ A: The Marketplace must be activated by hand by adding the following information
 
 ***
 
-Q: I'm having miscellaneous errors when installing packages on the beta, dev, or canary channels.
- What do I do?
+Q: I'm having miscellaneous errors when installing packages on the beta, dev, or canary channels. What can I do?
 
 A: Installing Chromebrew on the beta, dev, or canary channels is *NOT* supported.
  Revert back to the stable channel and try again.
 
 ***
 
-Q: I'm having troubles with font size in apps depending on GTK2. What do I do?
+Q: I'm having troubles with font size in apps depending on GTK2. What can I do?
 
 A: Packages like `gimp` and `sublime_text` still depend on GTK2. This leads to huge font size that cannot be solved by setting the `SCALE` environment variable. The solution is to create a `~/.gtkrc-2.0` file containing a default fixed font size. To do that, run this:
 
 ```
 echo 'gtk-font-name="sans-serif 6"' > ~/.gtkrc-2.0
 ```
+***
+Q: Where can I find more information about configuring GTK?
 
+A: More info can be found [here](https://wiki.archlinux.org/index.php/GTK#Configuration).
 ***
 
-Q: I'm having trouble upgrading to the new `gcc8` package. What do I do?
+Q: I'm having trouble upgrading to the new `gcc8` package. What can I do?
 
 A: It's a complex procedure, but this should work:
 
@@ -118,9 +124,6 @@ crew remove gcc8 gcc7
 wget -O- https://dl.bintray.com/chromebrew/chromebrew/gcc8-8.2.0-chromeos-$(uname -m | sed 's,aarch64,armv7l,').tar.xz | tar xpJ -C /
 crew install gcc8
 ```
-
-It's inefficient, but it should work.
-
 ***
 
 Q: How do I change my default linker?
@@ -134,7 +137,7 @@ and follow the instructions from there.
 
 ***
 
-Q: I cannot run a compiled program in my Downloads folder, what is wrong?
+Q: I cannot run a compiled program in my Downloads folder. What is wrong?
 
 A: Since Chrome OS mounts the ~/ folder without the exec permission, you will have to
  remount as exec on every boot (or have these lines in your ~/.bashrc). Since Chrome OS uses
@@ -172,7 +175,7 @@ A:
 ```
 echo 'export PAGER=less' >> ~/.bashrc && source ~/.bashrc
 ```
--- OR --
+OR
 ```
 echo 'export PAGER=most' >> ~/.bashrc && source ~/.bashrc
 ```
@@ -197,7 +200,7 @@ A: `crew install lshw` and then enter `sudo lshw`. Many devices also have inform
 
 Q: How do I display my architecture?
 
-A: `uname -m` or `crew const ARCH`.
+A: `arch` or `uname -m` or `crew const ARCH`.
 
 ***
 
