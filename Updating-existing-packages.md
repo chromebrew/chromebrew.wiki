@@ -1,222 +1,346 @@
 [package version checker script](https://gist.github.com/cstrouse/e1660f256e2a22700687ac743e136a71)
 
-Package updates needed as of 2020-02-15:
+Package updates needed as of 2020-04-07:
 
-- [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_1.tar.gz | 2.26.1 | 2.34.1
-- [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_34_0.tar.gz | 2.26.1 | 2.34.0
-- [ ] avocado | https://github.com/avocado-framework/avocado/archive/75.1.tar.gz | 67.0 | 75.1
-- [x] aws | https://github.com/aws/aws-cli/archive/1.17.6.tar.gz | 1.16.268 | 1.17.6
-- [ ] az | https://github.com/Azure/azure-cli/archive/azure-cli-2.0.80.tar.gz | 2.0.46 | 2.0.80
+- [x] ag | https://github.com/ggreer/the_silver_searcher/archive/2.2.0.tar.gz | 2.2.0 | 2.2.0
+- [x] alsa_lib | https://github.com/alsa-project/alsa-lib/archive/v1.2.2.tar.gz | 1.2.2 | v1.2.2
+- [x] alsa_tools | https://github.com/alsa-project/alsa-tools/archive/v1.2.2.tar.gz | 1.2.2 | v1.2.2
+- [x] alsa_utils | https://github.com/alsa-project/alsa-utils/archive/v1.2.2.tar.gz | 1.2.2 | v1.2.2
+- [x] apulse | https://github.com/i-rinat/apulse/archive/v0.1.12.tar.gz | 0.1.12 | v0.1.12
+- [ ] arduino_ide | https://github.com/arduino/Arduino/archive/1.8.12.tar.gz | 1.8.10 | 1.8.12
+- [x] argon2 | https://github.com/P-H-C/phc-winner-argon2/archive/20190702.tar.gz | 20190702 | 20190702
+- [x] aria2 | https://github.com/aria2/aria2/archive/release-1.35.0.tar.gz | 1.35.0 | release-1.35.0
+- [x] arpack_ng | https://github.com/opencollab/arpack-ng/archive/3.7.0.tar.gz | 3.7.0 | 3.7.0
+- [x] asciidoctor | https://github.com/asciidoctor/asciidoctor/archive/v2.0.10.tar.gz | 2.0.10 | v2.0.10
+- [x] asciinema | https://github.com/asciinema/asciinema/archive/v2.0.2.tar.gz | 2.0.2 | v2.0.2
+- [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_2.tar.gz | 2.26.1 | AT_SPI2_ATK_2_34_2
+- [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_36_0.tar.gz | 2.26.1 | AT_SPI2_CORE_2_36_0
+- [ ] atom | https://github.com/atom/atom/archive//v1.46.0-beta0.tar.gz | 1.43.0 | v1.46.0-beta0
+- [x] autosetup | https://github.com/msteveb/autosetup/archive/v0.6.9.tar.gz | 0.6.9 | v0.6.9
+- [ ] avocado | https://github.com/avocado-framework/avocado/archive/77.0.tar.gz | 67.0 | 77.0
+- [ ] aws | https://github.com/aws/aws-cli/archive/2.0.7.tar.gz | 1.17.13 | 2.0.7
+- [x] aws_shell | https://github.com/awslabs/aws-shell/archive/0.2.1.tar.gz | 0.2.1 | 0.2.1
+- [ ] axel | https://github.com/axel-download-accelerator/axel/archive/v2.17.8.tar.gz | 2.17.6 | v2.17.8
+- [ ] az | https://github.com/Azure/azure-cli/archive/azure-cli-2.3.1.tar.gz | 2.0.46 | azure-cli-2.3.1
 - [ ] bash_completion | https://github.com/scop/bash-completion/archive/2.10.tar.gz | 2.9 | 2.10
-- [x] bison* | https://ftp.gnu.org/gnu/bison//bison-3.5.tar.xz | 3.4.2 | 3.5
-- [ ] bitpocket | https://github.com/sickill/bitpocket/archive/v0.3.tar.gz | 0.2 | 0.3
-- [ ] cf | https://github.com/cloudfoundry/cli/archive/v6.49.0.tar.gz | 6.36.1 | 6.49.0
-- [ ] clib | https://github.com/clibs/clib/archive/2.0.0-next.12.tar.gz | 1.8.1 | 2.0.0
-- [ ] cmatrix | https://github.com/abishekvashok/cmatrix/archive/v2.0.tar.gz | 1.2 | 2.0
-- [ ] cmus | https://github.com/cmus/cmus/archive/v2.8.0.tar.gz | 2.7.1 | 2.8.0
-- [ ] commacd | https://github.com/shyiko/commacd/archive/v1.0.0.tar.gz | 0.4.0 | 1.0.0
-- [ ] coreutils | https://ftp.gnu.org/gnu/coreutils/coreutils-8.31.tar.xz | 8.29 | 8.31
-- [ ] cpio | https://ftp.gnu.org/gnu/cpio//cpio-2.13.tar.gz | 2.12 | 2.13
-- [ ] cronie | https://github.com/cronie-crond/cronie/archive/cronie-1.5.5.tar.gz | 1.5.2 | 1.5.5
-- [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | 2.3.1
-- [ ] datamash | https://ftpmirror.gnu.org/datamash/datamash-1.5.tar.gz | 1.3 | 1.5
-- [x] doxygen* | https://github.com/doxygen/doxygen/archive/Release_1_8_17.tar.gz | 1.8.16 | 1.8.17
-- [ ] dstat | https://github.com/dagwieers/dstat/archive/v0.7.4.tar.gz | 0.7.3 | 0.7.4
-- [ ] dub | https://github.com/dlang/dub/archive/v1.19.0.tar.gz | 1.7.1 | 1.19.0
-- [ ] elixir | https://github.com/elixir-lang/elixir/archive/v1.10.0-rc.0.tar.gz | 1.9.1-1 | 1.9.4
-- [ ] enchant | https://github.com/AbiWord/enchant/archive//v2.2.7.tar.gz | 2.2.3 | 2.2.7
-- [ ] f3 | https://github.com/AltraMayor/f3/archive/v7.2.tar.gz | 7.1 | 7.2
-- [ ] fetch | https://github.com/gruntwork-io/fetch/archive/v0.3.7.tar.gz | 0.1.1 | 0.3.7
-- [ ] ffcall | https://ftp.gnu.org/gnu/libffcall//ffcall-2.2.tar.gz | 2.0 | 2.2
+- [x] bats | https://github.com/sstephenson/bats/archive/v0.4.0.tar.gz | 0.4.0 | v0.4.0
+- [x] bdwgc | https://github.com/ivmai/bdwgc/archive/v8.0.4.tar.gz | 8.0.4 | v8.0.4
+- [ ] bitpocket | https://github.com/sickill/bitpocket/archive/v0.3.tar.gz | 0.2 | v0.3
+- [x] bmon | https://github.com/tgraf/bmon/archive//v4.0.tar.gz | 4.0 | v4.0
+- [x] box | https://github.com/box-project/box2/archive/2.7.5.tar.gz | 2.7.5 | 2.7.5
+- [ ] brackets | https://github.com/adobe/brackets/archive//release-1.14.2.tar.gz | 1.14.1 | release-1.14.2
+- [x] brotli | https://github.com/google/brotli/archive/v1.0.7.tar.gz | 1.0.7 | v1.0.7
+- [ ] c_ares | https://github.com/c-ares/c-ares/archive/cares-1_16_0.tar.gz | 1.15.0 | cares-1_16_0
+- [ ] cf | https://github.com/cloudfoundry/cli/archive/v6.50.0.tar.gz | 6.36.1 | v6.50.0
+- [x] cgroupfs_mount | https://github.com/tianon/cgroupfs-mount/archive/1.4.tar.gz | 1.4 | 1.4
+- [x] chibi_scheme | https://github.com/ashinn/chibi-scheme/archive/0.8.tar.gz | 0.8 | 0.8
+- [x] choose | https://github.com/geier/choose/archive/v0.1.0.tar.gz | 0.1.0 | v0.1.0
+- [x] chromaprint | https://github.com/acoustid/chromaprint/archive//v1.4.3.tar.gz | 1.4.3 | v1.4.3
+- [x] chromebrew_scripts | https://github.com/uberhacker/chromebrew-scripts/archive/1.1.0.tar.gz | 1.1.0 | 1.1.0
+- [x] chruby | https://github.com/postmodern/chruby/archive/v0.3.9.tar.gz | 0.3.9 | v0.3.9
+- [ ] clib | https://github.com/clibs/clib/archive/2.0.0-next.12.tar.gz | 1.8.1 | 2.0.0-next.12
+- [ ] clojure | https://github.com/clojure/clojure/archive/clojure-1.10.2-alpha1.tar.gz | 1.10.1.469 | clojure-1.10.2-alpha1
+- [ ] cmatrix | https://github.com/abishekvashok/cmatrix/archive/v2.0.tar.gz | 1.2 | v2.0
+- [ ] cmus | https://github.com/cmus/cmus/archive/v2.8.0.tar.gz | 2.7.1 | v2.8.0
+- [ ] codelite | https://github.com/eranif/codelite/archive//14.0.tar.gz | 13.0 | 14.0
+- [ ] codium | https://github.com/VSCodium/vscodium/archive/1.43.2.tar.gz | 1.43.1-1 | 1.43.2
+- [ ] commacd | https://github.com/shyiko/commacd/archive/v1.0.0.tar.gz | 0.4.0 | v1.0.0
+- [x] composer | https://github.com/composer/composer/archive/1.10.1.tar.gz | 1.10.1 | 1.10.1
+- [ ] compressdoc | https://github.com/ojab/BLFS/archive/9.0.tar.gz | 20080421.1623 | 9.0
+- [x] cowsay | https://github.com/tnalpgge/rank-amateur-cowsay/archive/cowsay-3.04.tar.gz | 3.04 | cowsay-3.04
+- [x] cpputest | https://github.com/cpputest/cpputest/archive/v3.8.tar.gz | 3.8 | v3.8
+- [x] cracklib | https://github.com/cracklib/cracklib/archive//v2.9.7.tar.gz | 2.9.7 | v2.9.7
+- [ ] cronie | https://github.com/cronie-crond/cronie/archive/cronie-1.5.5.tar.gz | 1.5.2 | cronie-1.5.5
+- [ ] csvkit | https://github.com/wireservice/csvkit/archive/1.0.5.tar.gz | 1.0.4 | 1.0.5
+- [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | v2.3.1
+- [ ] dart | https://github.com/dart-lang/sdk/archive/2.8.0-dev.20.0.tar.gz | 2.7.0 | 2.8.0-dev.20.0
+- [x] dia | https://github.com/GNOME/dia/archive/DIA_0_97_2.tar.gz | 0.97.2-1 | DIA_0_97_2
+- [x] diskscan | https://github.com/baruch/diskscan/archive/0.20.tar.gz | 0.20 | 0.20
+- [ ] docbook_xsl | https://github.com/docbook/xslt10-stylesheets/archive//snapshot/2019-10-28.tar.gz | 1.79.2 | snapshot/2019-10-28
+- [x] doxygen | https://github.com/doxygen/doxygen/archive/Release_1_8_17.tar.gz | 1.8.17 | Release_1_8_17
+- [x] dr | https://github.com/Ewpratten/dr/archive/2.0-nix.tar.gz | 2.0 | 2.0-nix
+- [x] dropbox_uploader | https://github.com/andreafabrizi/Dropbox-Uploader/archive/1.0.tar.gz | 1.0 | 1.0
+- [ ] dstat | https://github.com/dagwieers/dstat/archive/v0.7.4.tar.gz | 0.7.3 | v0.7.4
+- [ ] dub | https://github.com/dlang/dub/archive/v1.20.0.tar.gz | 1.7.1 | v1.20.0
+- [ ] elixir | https://github.com/elixir-lang/elixir/archive/v1.10.2.tar.gz | 1.9.1-1 | v1.10.2
+- [ ] enchant | https://github.com/AbiWord/enchant/archive//v2.2.8.tar.gz | 2.2.3 | v2.2.8
+- [x] eudev | https://github.com/gentoo/eudev/archive/v3.2.9.tar.gz | 3.2.9 | v3.2.9
+- [x] exa | https://github.com/ogham/exa/archive/v0.9.0.tar.gz | 0.9.0 | v0.9.0
+- [ ] exif | https://github.com/libexif/exif/archive/cvs-migration.tar.gz | 0.6.21 | cvs-migration
+- [ ] f3 | https://github.com/AltraMayor/f3/archive/v7.2.tar.gz | 7.1 | v7.2
+- [x] fasd | https://github.com/clvv/fasd/archive/1.0.1.tar.gz | 1.0.1 | 1.0.1
+- [ ] fetch | https://github.com/gruntwork-io/fetch/archive/v0.3.7.tar.gz | 0.1.1 | v0.3.7
 - [ ] ffmpegthumbnailer | https://github.com/dirkvdb/ffmpegthumbnailer/archive//2.2.2.tar.gz | 2.2.0-1 | 2.2.2
-- [ ] fish | https://github.com/fish-shell/fish-shell/archive/3.0.2.tar.gz | 2.7.1-1 | 3.0.2
-- [ ] fontforge | https://github.com/fontforge/fontforge/archive//20190801.tar.gz | 20170731 | 20190801
-- [ ] freetype | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.gz | 2.9.1 | 2.10.1
-- [ ] fribidi | https://github.com/fribidi/fribidi/archive/v1.0.8.tar.gz | 1.0.1 | 1.0.8
+- [ ] fish | https://github.com/fish-shell/fish-shell/archive/3.1.0.tar.gz | 2.7.1-1 | 3.1.0
+- [x] flex | https://github.com/westes/flex/archive/v2.6.4.tar.gz | 2.6.4 | v2.6.4
+- [x] flif | https://github.com/FLIF-hub/FLIF/archive/v0.3.tar.gz | 0.3 | v0.3
+- [ ] fltk | https://github.com/fltk/fltk/archive/release-1.3.4-2.tar.gz | 1.3.5 | release-1.3.4-2
+- [ ] fontforge | https://github.com/fontforge/fontforge/archive//20200314.tar.gz | 20170731 | 20200314
+- [x] freerdp | https://github.com/FreeRDP/FreeRDP/archive/2.0.0-rc4.tar.gz | 2.0.0-rc4-1 | 2.0.0-rc4
+- [x] fribidi | https://github.com/fribidi/fribidi/archive/v1.0.9.tar.gz | 1.0.9 | v1.0.9
+- [x] fslint | https://github.com/pixelb/fslint/archive/2.46.tar.gz | 2.46 | 2.46
 - [ ] fswatch | https://github.com/emcrisostomo/fswatch/archive//1.14.0.tar.gz | 1.11.2 | 1.14.0
-- [ ] fuse | https://github.com/libfuse/libfuse/archive/fuse-3.9.0.tar.gz | 2.8.6 | 3.9.0
-- [ ] fzf | https://github.com/junegunn/fzf/archive/0.20.0.tar.gz | 0.19.0 | 0.20.0
-- [x] gawk* | https://ftpmirror.gnu.org/gawk/gawk-5.0.1.tar.xz | 4.2.1 | 5.0.1
-- [ ] gengetopt | https://ftpmirror.gnu.org/gengetopt//gengetopt-2.23.tar.xz | 2.22.6 | 2.23
-- [ ] get_iplayer | https://github.com/get-iplayer/get_iplayer/archive/v3.24.tar.gz | 3.01 | 3.24
-- [x] gettext* | https://ftp.gnu.org/gnu/gettext//gettext-0.20.tar.xz | 0.19.8.1 | 0.20
-- [ ] gifsicle | https://github.com/kohler/gifsicle/archive/v1.92.tar.gz | 1.89 | 1.92
-- [x] git* | https://github.com/git/git/archive/v2.25.0.tar.gz | 2.24.0 | 2.25.0
-- [ ] git_lfs | https://github.com/git-lfs/git-lfs/archive/v2.9.2.tar.gz | 2.2.1 | 2.9.2
+- [ ] fuse | https://github.com/libfuse/libfuse/archive/fuse-3.9.1.tar.gz | 2.8.6 | fuse-3.9.1
+- [ ] fzf | https://github.com/junegunn/fzf/archive/0.21.1.tar.gz | 0.19.0 | 0.21.1
+- [x] gambit | https://github.com/gambit/gambit/archive//v4.9.3.tar.gz | 4.9.3 | v4.9.3
+- [x] gb | https://github.com/constabulary/gb/archive/v0.4.4.tar.gz | 0.4.4 | v0.4.4
+- [ ] gcc | https://github.com/gcc-mirror/gcc/archive/releases/gcc-9.3.0.tar.gz |  | releases/gcc-9.3.0
+- [x] gdrive | https://github.com/prasmussen/gdrive/archive/2.1.0.tar.gz | 2.1.0 | 2.1.0
+- [x] geoip | https://github.com/maxmind/geoip-api-c/archive/v1.6.12.tar.gz | 1.6.12 | v1.6.12
+- [ ] get_iplayer | https://github.com/get-iplayer/get_iplayer/archive/v3.25.tar.gz | 3.01 | v3.25
+- [x] gifgen | https://github.com/lukechilds/gifgen/archive/1.1.2.tar.gz | 1.1.2 | 1.1.2
+- [ ] gifsicle | https://github.com/kohler/gifsicle/archive/v1.92.tar.gz | 1.89 | v1.92
+- [ ] git | https://github.com/git/git/archive/v2.26.0.tar.gz | 2.25.0 | v2.26.0
+- [ ] git_lfs | https://github.com/git-lfs/git-lfs/archive/v2.10.0.tar.gz | 2.2.1 | v2.10.0
+- [x] github_release | https://github.com/aktau/github-release/archive/v0.7.2.tar.gz | 0.7.2 | v0.7.2
+- [x] glew | https://github.com/nigels-com/glew/archive//glew-2.1.0.tar.gz | 2.1.0 | glew-2.1.0
 - [ ] glfw | https://github.com/glfw/glfw/archive/3.3.2.tar.gz | 3.2.1-1 | 3.3.2
-- [ ] glib_networking | https://github.com/GNOME/glib-networking/archive/2.63.1.tar.gz | 2.57.3 | 2.63.1
-- [ ] glide | https://github.com/Masterminds/glide/archive/v0.13.3.tar.gz | 0.12.3 | 0.13.3
+- [ ] glib_networking | https://github.com/GNOME/glib-networking/archive/2.64.1.tar.gz | 2.57.3 | 2.64.1
+- [ ] glide | https://github.com/Masterminds/glide/archive/v0.13.3.tar.gz | 0.12.3 | v0.13.3
 - [ ] glm | https://github.com/g-truc/glm/archive//0.9.9.7.tar.gz | 0.9.9.3 | 0.9.9.7
-- [ ] glog | https://github.com/google/glog/archive/v0.4.0.tar.gz | 0.3.5 | 0.4.0
-- [ ] gmime | https://github.com/jstedfast/gmime/archive//3.2.4.tar.gz | 3.2.3 | 3.2.4
-- [ ] gnome_docking_library | https://github.com/GNOME/gdl/archive/GDL_3_34_0.tar.gz | 3.28.0-0 | 3.34.0
+- [ ] glog | https://github.com/google/glog/archive/v0.4.0.tar.gz | 0.3.5 | v0.4.0
+- [x] glproto | https://github.com/freedesktop/glproto/archive/glproto-1.4.17.tar.gz | 1.4.17 | glproto-1.4.17
+- [x] glyr | https://github.com/sahib/glyr/archive/1.0.10.tar.gz | 1.0.10 | 1.0.10
+- [ ] gmime | https://github.com/jstedfast/gmime/archive//3.2.7.tar.gz | 3.2.3 | 3.2.7
+- [x] gnome_common | https://github.com/GNOME/gnome-common/archive//3.18.0.tar.gz | 3.18.0 | 3.18.0
+- [ ] gnome_docking_library | https://github.com/GNOME/gdl/archive/GDL_3_34_0.tar.gz | 3.28.0-0 | GDL_3_34_0
 - [ ] gnome_themes_standard | https://github.com/GNOME/gnome-themes-extra/archive//3.28.tar.gz | 3.27.92-0 | 3.28
-- [ ] gox | https://github.com/mitchellh/gox/archive/v1.0.1.tar.gz | 0.4.0 | 1.0.1
+- [ ] gox | https://github.com/mitchellh/gox/archive/v1.0.1.tar.gz | 0.4.0 | v1.0.1
+- [x] gpart | https://github.com/baruch/gpart/archive/0.3.tar.gz | 0.3 | 0.3
+- [x] gphoto | https://github.com/gphoto/gphoto2/archive/gphoto2-2_5_23-release.tar.gz | 2.5.23 | gphoto2-2_5_23-release
 - [ ] graphene | https://github.com/ebassi/graphene/archive/1.10.0.tar.gz | 1.8.0 | 1.10.0
-- [ ] grive | https://github.com/vitalif/grive2/archive/v0.5.1.tar.gz | 0.5.0-1 | 0.5.1
-- [ ] gsettings_desktop_schemas | https://github.com/GNOME/gsettings-desktop-schemas/archive//3.34.0.tar.gz | 3.28.0 | 3.34.0
-- [ ] gsl | https://ftpmirror.gnu.org/gsl//gsl-2.6.tar.gz | 2.4 | 2.6
-- [ ] gtk_doc | https://github.com/GNOME/gtk-doc/archive/GTK_DOC_1_32.tar.gz | 1.29 | 1.32
+- [ ] grive | https://github.com/vitalif/grive2/archive/v0.5.1.tar.gz | 0.5.0-1 | v0.5.1
+- [ ] gsettings_desktop_schemas | https://github.com/GNOME/gsettings-desktop-schemas/archive//3.36.0.tar.gz | 3.28.0 | 3.36.0
+- [ ] gtk_doc | https://github.com/GNOME/gtk-doc/archive/GTK_DOC_1_32.tar.gz | 1.29 | GTK_DOC_1_32
 - [ ] gtk_engines_adwaita | https://github.com/GNOME/gnome-themes-extra/archive//3.28.tar.gz | 3.27.92 | 3.28
-- [ ] guile | https://ftp.gnu.org/gnu/guile/guile-3.0.0.tar.xz | 2.2.3-1 | 3.0.0
-- [ ] gusb | https://github.com/hughsie/libgusb/archive/0.3.2.tar.gz | 0.2.11-0 | 0.3.2
+- [ ] gusb | https://github.com/hughsie/libgusb/archive/0.3.4.tar.gz | 0.2.11-0 | 0.3.4
 - [ ] gzsize | https://github.com/bfontaine/gzsize/archive/0.1.4.tar.gz | 0.1.1 | 0.1.4
-- [ ] harfbuzz | https://github.com/behdad/harfbuzz/archive/2.6.4.tar.gz | 1.7.6-0 | 2.6.4
-- [ ] has | https://github.com/kdabir/has/archive/v1.4.0.tar.gz | 1.1.0 | 1.4.0
-- [ ] healthcheck | https://github.com/SimplyLinuxFAQ/health-check-script/archive/v2.0.tar.gz | 1cace5 | 2.0
-- [ ] help2info | http://download.savannah.nongnu.org/releases/help2info/help2info- | 0.1.1 | 
-- [ ] heroku | https://github.com/heroku/cli/archive/v7.36.2.tar.gz | 7.33.3 | 7.36.2
-- [ ] hub | https://github.com/github/hub/archive/v2.13.0.tar.gz | 2.4.0 | 2.13.0
-- [ ] hugo | https://github.com/gohugoio/hugo/archive//v0.62.2.tar.gz | 0.62.1 | 0.62.2
-- [ ] ilmbase | https://github.com/openexr/openexr/archive/v2.4.0.tar.gz | 2.3.0 | 2.4.0
-- [ ] inxi | https://github.com/smxi/inxi/archive/3.0.37-1.tar.gz | 811a19 | 3.0.37-1
-- [ ] ipfs | https://github.com/ipfs/go-ipfs/archive/v0.4.23-rc1.tar.gz | 0.4.13 | 0.4.23-rc1
-- [ ] jfrog | https://github.com/JFrogDev/jfrog-cli-go/archive/1.33.1.tar.gz | 1.23.1 | 1.33.1
-- [ ] json2xml | https://github.com/vinitkumar/json2xml/archive/v3.0.0.tar.gz | 2.1.0-1 | 3.0.0
+- [x] harfbuzz | https://github.com/behdad/harfbuzz/archive/2.6.4.tar.gz | 2.6.4 | 2.6.4
+- [ ] has | https://github.com/kdabir/has/archive/v1.4.0.tar.gz | 1.1.0 | v1.4.0
+- [ ] healthcheck | https://github.com/SimplyLinuxFAQ/health-check-script/archive/v2.0.tar.gz | 1cace5 | v2.0
+- [ ] heroku | https://github.com/heroku/cli/archive/v7.39.2.tar.gz | 7.33.3 | v7.39.2
+- [ ] hub | https://github.com/github/hub/archive/v2.14.2.tar.gz | 2.4.0 | v2.14.2
+- [ ] hugo | https://github.com/gohugoio/hugo/archive//v0.68.3.tar.gz | 0.68.1 | v0.68.3
+- [x] hunspell_base | https://github.com/hunspell/hunspell/archive/v1.7.0.tar.gz | 1.7.0-1 | v1.7.0
+- [x] hunspell_en_us | https://github.com/hunspell/hunspell/archive/v1.7.0.tar.gz | 1.7.0 | v1.7.0
+- [x] hunspell_es_any | https://github.com/hunspell/hunspell/archive/v1.7.0.tar.gz | 1.7.0 | v1.7.0
+- [x] hunspell_fr_fr | https://github.com/hunspell/hunspell/archive/v1.7.0.tar.gz | 1.7.0 | v1.7.0
+- [ ] ilmbase | https://github.com/openexr/openexr/archive/v2.4.1.tar.gz | 2.3.0 | v2.4.1
+- [x] imgur | https://github.com/tremby/imgur.sh/archive/v9.tar.gz | v9 | v9
+- [x] iniparser | https://github.com/ndevilla/iniparser/archive/v4.1.tar.gz | 4.1 | v4.1
+- [ ] inxi | https://github.com/smxi/inxi/archive/3.0.38-1.tar.gz | 811a19 | 3.0.38-1
+- [x] iperf3 | https://github.com/esnet/iperf/archive/3.7.tar.gz | 3.7 | 3.7
+- [ ] ipfs | https://github.com/ipfs/go-ipfs/archive/v0.4.23.tar.gz | 0.4.13 | v0.4.23
+- [x] irssi | https://github.com/irssi/irssi/archive/1.2.2.tar.gz | 1.2.2 | 1.2.2
+- [x] itstool | https://github.com/itstool/itstool/archive/2.0.6.tar.gz | 2.0.6 | 2.0.6
+- [x] jack | https://github.com/jackaudio/jack2/archive//v1.9.14.tar.gz | 1.9.14 | v1.9.14
+- [ ] janet | https://github.com/janet-lang/janet/archive/v1.8.1.tar.gz | 1.7.0 | v1.8.1
+- [x] jansson | https://github.com/akheron/jansson/archive/v2.12.tar.gz | 2.12 | v2.12
+- [x] jasper | https://github.com/mdadams/jasper/archive/version-2.0.16.tar.gz | 2.0.16 | version-2.0.16
+- [x] jemalloc | https://github.com/jemalloc/jemalloc/archive/5.2.1.tar.gz | 5.2.1 | 5.2.1
+- [ ] jfrog | https://github.com/JFrogDev/jfrog-cli-go/archive/1.35.3.tar.gz | 1.23.1 | 1.35.3
+- [x] jq | https://github.com/stedolan/jq/archive/jq-1.6.tar.gz | 1.6 | jq-1.6
+- [ ] json2xml | https://github.com/vinitkumar/json2xml/archive/v3.3.2.tar.gz | 2.1.0-1 | v3.3.2
+- [x] jsonc | https://github.com/json-c/json-c/archive/json-c-0.13.1-20180305.tar.gz | 0.13.1-20180305-1 | json-c-0.13.1-20180305
 - [ ] jsoncpp | https://github.com/open-source-parsers/jsoncpp/archive/1.9.2.tar.gz | 1.8.4 | 1.9.2
-- [x] julia | https://github.com/JuliaLang/julia/archive/v1.3.1.tar.gz | 1.0.4 | 1.3.1
-- [ ] kakoune | https://github.com/mawww/kakoune/archive//v2020.01.16.tar.gz | 2018.09.04 | 2020.01.16
-- [ ] kbd | https://github.com/legionus/kbd/archive/v2.2.0.tar.gz | 2.0.4 | 2.2.0
-- [ ] kbfsfuse | https://github.com/keybase/kbfs/archive/v2.11.0.tar.gz | 1.0.40 | 2.11.0
-- [ ] kbfsgit | https://github.com/keybase/kbfs/archive/v2.11.0.tar.gz | 1.0.40 | 2.11.0
-- [ ] kcov | https://github.com/SimonKagstrom/kcov/archive/38.tar.gz | 36 | 38
-- [ ] keybase | https://github.com/keybase/client/archive/v5.1.1.tar.gz | 1.0.40 | 5.1.1
-- [ ] kore | https://github.com/jorisvink/kore/archive/3.3.1-release.tar.gz | 2.0.0 | 3.3.1
-- [ ] kotlin | https://github.com/JetBrains/kotlin/archive/build-1.4.0-dev-1231.tar.gz | 1.2.21 | build-1.4.0-dev-1231
+- [ ] julia | https://github.com/JuliaLang/julia/archive/v1.4.0.tar.gz | 1.3.1 | v1.4.0
+- [ ] kakoune | https://github.com/mawww/kakoune/archive//v2020.01.16.tar.gz | v2018.09.04 | v2020.01.16
+- [ ] kbd | https://github.com/legionus/kbd/archive/v2.2.0.tar.gz | 2.0.4 | v2.2.0
+- [ ] kbfsfuse | https://github.com/keybase/kbfs/archive/v2.11.0.tar.gz | 1.0.40 | v2.11.0
+- [ ] kbfsgit | https://github.com/keybase/kbfs/archive/v2.11.0.tar.gz | 1.0.40 | v2.11.0
+- [ ] kcov | https://github.com/SimonKagstrom/kcov/archive/38.tar.gz | v36 | 38
+- [ ] keybase | https://github.com/keybase/client/archive/v5.3.1.tar.gz | 1.0.40 | v5.3.1
+- [x] keychain | https://github.com/funtoo/keychain/archive//2.8.5.tar.gz | 2.8.5 | 2.8.5
+- [ ] kore | https://github.com/jorisvink/kore/archive/3.3.1-release.tar.gz | 2.0.0 | 3.3.1-release
+- [ ] kotlin | https://github.com/JetBrains/kotlin/archive/build-1.4.0-dev-5551.tar.gz | 1.2.21 | build-1.4.0-dev-5551
 - [ ] kr | https://github.com/kryptco/kr/archive/2.4.15.tar.gz | 2.4.4 | 2.4.15
-- [ ] kubectl | https://github.com/kubernetes/kubernetes/archive/v1.16.6-beta.0.tar.gz | 1.7.0 | 1.16.6-beta.0
-- [ ] ldc | https://github.com/ldc-developers/ldc/archive/v1.20.0-beta1.tar.gz | 1.7.0 | 1.20.0-beta1
-- [ ] libcdio | https://ftpmirror.gnu.org/libcdio//libcdio-2.1.0.tar.gz | 2.0.0 | 2.1.0
-- [ ] libconfuse | https://github.com/martinh/libconfuse/archive/v3.2.2.tar.gz | 3.2.1 | 3.2.2
-- [ ] libde265 | https://github.com/strukturag/libde265/archive//v1.0.5.tar.gz | 1.0.3 | 1.0.5
-- [ ] libdsm | https://github.com/videolabs/libdsm/archive//v0.3.1.tar.gz | 0.3.0 | 0.3.1
+- [ ] kubectl | https://github.com/kubernetes/kubernetes/archive/v1.19.0-alpha.1.tar.gz | 1.7.0 | v1.19.0-alpha.1
+- [ ] ldc | https://github.com/ldc-developers/ldc/archive/v1.21.0-beta1.tar.gz | 1.7.0 | v1.21.0-beta1
+- [x] ledger | https://github.com/ledger/ledger/archive/v3.1.3.tar.gz | 3.1.3 | v3.1.3
+- [ ] leiningen | https://github.com/technomancy/leiningen/archive/2.9.3.tar.gz | 2.9.1 | 2.9.3
+- [x] leveldb | https://github.com/google/leveldb/archive/1.22.tar.gz | 1.22 | 1.22
+- [x] libass | https://github.com/libass/libass/archive/0.14.0.tar.gz | 0.14.0 | 0.14.0
+- [x] libatomic_ops | https://github.com/ivmai/libatomic_ops/archive/v7.6.10.tar.gz | 7.6.10 | v7.6.10
+- [ ] libaudiofile | https://github.com/mpruett/audiofile/archive/audiofile-0.3.6.tar.gz | b62c90 | audiofile-0.3.6
+- [ ] libcheck | https://github.com/libcheck/check/archive/0.14.0.tar.gz | 0.13.0 | 0.14.0
+- [x] libconfig | https://github.com/hyperrealm/libconfig/archive/v1.7.2.tar.gz | 1.7.2 | v1.7.2
+- [ ] libconfuse | https://github.com/martinh/libconfuse/archive/v3.2.2.tar.gz | 3.2.1 | v3.2.2
+- [ ] libde265 | https://github.com/strukturag/libde265/archive//v1.0.5.tar.gz | 1.0.3 | v1.0.5
+- [x] libdnet | https://github.com/dugsong/libdnet/archive/libdnet-1.12.tar.gz | 1.12 | libdnet-1.12
+- [ ] libdsm | https://github.com/videolabs/libdsm/archive//v0.3.2.tar.gz | 0.3.0 | v0.3.2
 - [ ] libepoxy | https://github.com/anholt/libepoxy/archive/1.5.4.tar.gz | 1.4.3 | 1.5.4
-- [ ] libevent | https://github.com/libevent/libevent/archive/release-2.1.11-stable.tar.gz | 2.1.8-0 | 2.1.11
+- [ ] libevent | https://github.com/libevent/libevent/archive/release-2.1.11-stable.tar.gz | 2.1.8-0 | release-2.1.11-stable
+- [x] libewf | https://github.com/libyal/libewf/archive/20171104.tar.gz | 20171104 | 20171104
 - [ ] libexif | https://github.com/libexif/libexif/archive/cvs-migration.tar.gz | 0.6.21 | cvs-migration
-- [ ] libfrei0r | https://github.com/dyne/frei0r/archive/v1.7.0.tar.gz | 1.6.1 | 1.7.0
-- [ ] libgit2 | https://github.com/libgit2/libgit2/archive/v0.28.4.tar.gz | 0.28.2 | 0.28.4
-- [ ] libheif | https://github.com/strukturag/libheif/archive/v1.6.1.tar.gz | 1.3.2 | 1.6.1
-- [ ] libiconv* | https://ftpmirror.gnu.org/libiconv//libiconv-1.16.tar.gz | 1.15-1 | 1.16
-- [ ] libidn2* | https://ftpmirror.gnu.org/libidn//libidn2-2.3.0.tar.lz | 2.0.5 | 2.3.0
-- [ ] libmicrohttpd | https://ftpmirror.gnu.org/libmicrohttpd//libmicrohttpd-0.9.69.tar.gz | 0.9.58 | 0.9.69
-- [ ] libmypaint | https://github.com/mypaint/libmypaint/archive/v2.0.0-beta.1.tar.gz | 1.3.0 | 2.0.0-beta.1
-- [ ] libnghttp2 | https://github.com/nghttp2/nghttp2/archive//v1.40.0.tar.gz | 1.38.0 | 1.40.0
-- [ ] libnotify | https://github.com/GNOME/libnotify/archive//0.7.8.tar.gz | 0.7.7 | 0.7.8
-- [ ] libpipeline* | https://download.savannah.gnu.org/releases/libpipeline/libpipeline-1.5.2.tar.gz | 1.5.0 | 1.5.2
+- [ ] libfrei0r | https://github.com/dyne/frei0r/archive/v1.7.0.tar.gz | 1.6.1 | v1.7.0
+- [x] libgd | https://github.com/libgd/libgd/archive/gd-2.3.0.tar.gz | 2.3.0 | gd-2.3.0
+- [ ] libgit2 | https://github.com/libgit2/libgit2/archive/v1.0.0.tar.gz | 0.28.2 | v1.0.0
+- [ ] libgphoto | https://github.com/gphoto/libgphoto2/archive/v2.5.24.tar.gz | 2.5.23 | v2.5.24
+- [ ] libheif | https://github.com/strukturag/libheif/archive/v1.6.2.tar.gz | 1.3.2 | v1.6.2
+- [ ] libmypaint | https://github.com/mypaint/libmypaint/archive/v1.5.1.tar.gz | 1.3.0 | v1.5.1
+- [ ] libnghttp2 | https://github.com/nghttp2/nghttp2/archive//v1.40.0.tar.gz | 1.38.0 | v1.40.0
+- [ ] libnotify | https://github.com/GNOME/libnotify/archive//0.7.9.tar.gz | 0.7.7 | 0.7.9
+- [x] libproxy | https://github.com/libproxy/libproxy/archive/0.4.15.tar.gz | 0.4.15 | 0.4.15
 - [ ] libpsl | https://github.com/rockdaboot/libpsl/archive/libpsl-0.21.0.tar.gz | 0.20.2 | libpsl-0.21.0
-- [ ] librhash | https://github.com/rhash/RHash/archive/v1.3.9.tar.gz | 1.3.6 | 1.3.9
-- [ ] librsync | https://github.com/librsync/librsync/archive/v2.2.1.tar.gz | 2.0.1-1 | 2.2.1
-- [ ] libseccomp | https://github.com/seccomp/libseccomp/archive/v2.4.2.tar.gz | 2.4.1 | 2.4.2
-- [ ] libsecret | https://github.com/GNOME/libsecret/archive/0.19.1.tar.gz | 0.18.6 | 0.19.1
+- [ ] librhash | https://github.com/rhash/RHash/archive/v1.3.9.tar.gz | 1.3.6 | v1.3.9
+- [ ] librsync | https://github.com/librsync/librsync/archive/v2.2.1.tar.gz | 2.0.1-1 | v2.2.1
+- [x] libsass | https://github.com/sass/libsass/archive/3.6.3.tar.gz | 3.6.3 | 3.6.3
+- [ ] libseccomp | https://github.com/seccomp/libseccomp/archive/v2.4.3.tar.gz | 2.4.1 | v2.4.3
+- [ ] libsecret | https://github.com/GNOME/libsecret/archive/0.20.2.tar.gz | 0.18.6 | 0.20.2
+- [x] libsodium | https://github.com/jedisct1/libsodium/archive/1.0.18.tar.gz | 1.0.18 | 1.0.18
 - [ ] libstrophe | https://github.com/strophe/libstrophe/archive/0.9.3.tar.gz | 0.9.2 | 0.9.3
-- [ ] libtasn1* | https://ftpmirror.gnu.org/libtasn1/libtasn1-4.15.0.tar.gz | 4.13 | 4.15.0
-- [ ] libudev_stub | https://github.com/therealkenc/libudev-stub/archive/v1.0.4.tar.gz | 0.9.0 | 1.0.4
-- [ ] libunwind | http://download.savannah.gnu.org/releases/libunwind/libunwind-1.4 | 1.3.1 | 1.4
-- [ ] libva | https://github.com/intel/libva/archive/2.6.1.tar.gz | 2.3.0 | 2.6.1
-- [ ] libvpx | https://github.com/webmproject/libvpx/archive/v1.8.2.tar.gz | 1.8.0 | 1.8.2
-- [ ] libxi | https://github.com/mirror/libXi/archive/libXi-1.7.10.tar.gz | 1.7.9-0 | 1.7.10
-- [ ] libzip | https://github.com/nih-at/libzip/archive/rel-1-5-2.tar.gz | 1.5.1 | 1.5.2
+- [ ] libudev_stub | https://github.com/therealkenc/libudev-stub/archive/v1.0.4.tar.gz | 0.9.0 | v1.0.4
+- [ ] libva | https://github.com/intel/libva/archive/2.7.0.tar.gz | 2.6.1 | 2.7.0
+- [x] libvisual | https://github.com/Libvisual/libvisual/archive/libvisual-plugins-0.4.0.tar.gz | 0.4.0 | libvisual-plugins-0.4.0
+- [x] libvisual_plugins | https://github.com/Libvisual/libvisual/archive/libvisual-plugins-0.4.0.tar.gz | 0.4.0 | libvisual-plugins-0.4.0
+- [x] libvncserver | https://github.com/LibVNC/libvncserver/archive/LibVNCServer-0.9.12.tar.gz | 0.9.12 | LibVNCServer-0.9.12
+- [ ] libvpx | https://github.com/webmproject/libvpx/archive/v1.8.2.tar.gz | 1.8.0 | v1.8.2
+- [ ] libxi | https://github.com/mirror/libXi/archive/libXi-1.7.10.tar.gz | 1.7.9-0 | libXi-1.7.10
+- [ ] libzip | https://github.com/nih-at/libzip/archive/rel-1-6-1.tar.gz | 1.5.1 | rel-1-6-1
+- [x] linux_pam | https://github.com/linux-pam/linux-pam/archive//v1.3.1.tar.gz | 1.3.1 | v1.3.1
+- [x] lsscsi | https://github.com/hreinecke/lsscsi/archive/v0.28.tar.gz | 0.28 | v0.28
 - [ ] lynis | https://github.com/CISOfy/lynis/archive/2.7.5.tar.gz | 2.5.7 | 2.7.5
-- [x] make* | https://ftp.gnu.org/gnu/make/make-4.3.tar.lz | 4.2.1 | 4.3
+- [x] lz4 | https://github.com/lz4/lz4/archive/v1.9.2.tar.gz | 1.9.2 | v1.9.2
 - [ ] masscan | https://github.com/robertdavidgraham/masscan/archive/1.0.5.tar.gz | 1.0.4 | 1.0.5
 - [ ] mc | https://github.com/MidnightCommander/mc/archive/4.8.24.tar.gz | 4.8.20 | 4.8.24
 - [ ] mdp | https://github.com/visit1985/mdp/archive/1.0.15.tar.gz | 1.0.10 | 1.0.15
-- [x] meson* | https://github.com/mesonbuild/meson/archive/0.53.0.tar.gz | 0.52.0 | 0.53.0
-- [ ] metasploit | https://github.com/rapid7/metasploit-framework/archive/5.0.70.tar.gz | 4.16.19 | 5.0.70
-- [ ] miniconda3 | https://github.com/Anaconda-Platform/anaconda-project/archive/v0.8.4.tar.gz | 4.5.11 | 0.8.4
-- [ ] mm_common | https://github.com/GNOME/mm-common/archive/0.9.12.tar.gz | 0.9.11 | 0.9.12
-- [ ] mongodb | https://github.com/mongodb/mongo/archive/r4.2.3-rc1.tar.gz | 3.2.16-1 | r4.2.3-rc1
-- [ ] mtools | https://ftp.gnu.org/gnu/mtools/mtools-4.0.23.tar.lz | 4.0.18 | 4.0.23
+- [ ] meson | https://github.com/mesonbuild/meson/archive/0.54.0.tar.gz | 0.53.0 | 0.54.0
+- [ ] metasploit | https://github.com/rapid7/metasploit-framework/archive/5.0.83.tar.gz | 4.16.19 | 5.0.83
+- [ ] micro | https://github.com/zyedidia/micro/archive/v2.0.2.tar.gz | 1.4.1 | v2.0.2
+- [x] minerd | https://github.com/pooler/cpuminer/archive//v2.5.0.tar.gz | 2.5.0 | v2.5.0
+- [ ] miniconda3 | https://github.com/Anaconda-Platform/anaconda-project/archive/v0.8.4.tar.gz | 4.5.11 | v0.8.4
+- [ ] mm_common | https://github.com/GNOME/mm-common/archive/1.0.0.tar.gz | 0.9.11 | 1.0.0
+- [ ] mongodb | https://github.com/mongodb/mongo/archive/r4.0.18-rc0.tar.gz | 3.2.16-1 | r4.0.18-rc0
+- [x] mosh | https://github.com/mobile-shell/mosh/archive/mosh-1.3.2.tar.gz | 1.3.2-3 | mosh-1.3.2
+- [ ] mpv | https://github.com/mpv-player/mpv/archive/v0.32.0.tar.gz | 0.30.0 | v0.32.0
 - [ ] multitail | https://github.com/flok99/multitail/archive/6.5.tar.gz | 6.4.2-1 | 6.5
-- [ ] mypaint | https://github.com/mypaint/mypaint/archive//v2.0.0-beta.0.tar.gz | 1.2.1 | 2.0.0-beta.0
-- [ ] neofetch | https://github.com/dylanaraps/neofetch/archive/6.1.0.tar.gz | 6.0.0 | 6.1.0
-- [ ] nethack | https://github.com/NetHack/NetHack/archive/NetHack-3.6.4_Released.tar.gz | 3.6.0 | 3.6.4
-- [x] nettle* | https://ftp.gnu.org/gnu/nettle/nettle-3.5.tar.gz | 3.4 | 3.5
-- [ ] nvm | https://github.com/creationix/nvm/archive/v0.35.2.tar.gz | 0.33.8 | 0.35.2
-- [ ] oc | https://github.com/openshift/origin/archive/v4.1.0.tar.gz | 3.11.0 | 4.1.0
-- [ ] oci | https://github.com/oracle/oci-cli/archive//v2.8.1.tar.gz | 2.4.23 | 2.8.1
-- [ ] od1n | https://github.com/CoolerVoid/0d1n/archive/OdinV2.6.tar.gz | 2.3 | 2.6
-- [ ] oniguruma | https://github.com/kkos/oniguruma/archive/v6.9.4.tar.gz | 6.9.3 | 6.9.4
-- [ ] openblas | https://github.com/xianyi/OpenBLAS/archive/v0.3.7.tar.gz | 0.2.20 | 0.3.7
-- [ ] openexr | https://github.com/openexr/openexr/archive//v2.4.0.tar.gz | 2.3.0 | 2.4.0
-- [ ] openssh | https://github.com/openssh/openssh-portable/archive/V_8_1_P1.tar.gz | 7.6 | 8.1.P1
-- [ ] owl | https://github.com/aoh/owl-lisp/archive/v0.1.16.tar.gz | 0.1.14 | 0.1.16
-- [x] p11kit* | https://github.com/p11-glue/p11-kit/archive/0.23.18.1.tar.gz | 0.23.14 | 0.23.18.1
+- [ ] muparser | https://github.com/beltoforion/muparser/archive/v2.2.6.1.tar.gz | 2.6.1 | v2.2.6.1
+- [ ] mypaint | https://github.com/mypaint/mypaint/archive//v2.0.1-alpha.tar.gz | 1.2.1 | v2.0.1-alpha
+- [x] mypaint_brushes | https://github.com/Jehan/mypaint-brushes/archive/v1.3.0.tar.gz | 1.3.0 | v1.3.0
+- [x] nanomsg | https://github.com/nanomsg/nanomsg/archive/1.1.5.tar.gz | 1.1.5 | 1.1.5
+- [ ] neofetch | https://github.com/dylanaraps/neofetch/archive/7.0.0.tar.gz | 6.0.0 | 7.0.0
+- [ ] neovim | https://github.com/neovim/neovim/archive/nightly.tar.gz | 0.4.3 | nightly
+- [ ] nethack | https://github.com/NetHack/NetHack/archive/NetHack-3.6.6_Released.tar.gz | 3.6.0 | NetHack-3.6.6_Released
+- [x] newlisp | https://github.com/kosh04/newlisp/archive/10.7.5.tar.gz | 10.7.5 | 10.7.5
+- [ ] ninja | https://github.com/ninja-build/ninja/archive/v1.10.0.tar.gz | 1.9.0 | v1.10.0
+- [x] nodebrew | https://github.com/hokaccha/nodebrew/archive/v1.0.1.tar.gz | 1.0.1 | v1.0.1
+- [x] numactl | https://github.com/numactl/numactl/archive//v2.0.13.tar.gz | 2.0.13 | v2.0.13
+- [ ] nvm | https://github.com/creationix/nvm/archive/v0.35.3.tar.gz | 0.33.8 | v0.35.3
+- [ ] oc | https://github.com/openshift/origin/archive/v4.1.0.tar.gz | 3.11.0 | v4.1.0
+- [ ] oci | https://github.com/oracle/oci-cli/archive//v2.9.9.tar.gz | 2.4.23 | v2.9.9
+- [ ] octane | https://github.com/chromium/octane/archive/v1.tar.gz | 2.0 | v1
+- [ ] od1n | https://github.com/CoolerVoid/0d1n/archive/OdinV2.6.tar.gz | 2.3 | OdinV2.6
+- [ ] oniguruma | https://github.com/kkos/oniguruma/archive/v6.9.5_rc1.tar.gz | 6.9.3 | v6.9.5_rc1
+- [ ] openal | https://github.com/kcat/openal-soft/archive/openal-soft-1.20.1.tar.gz | 1.20.0 | openal-soft-1.20.1
+- [ ] openblas | https://github.com/xianyi/OpenBLAS/archive/v0.3.9.tar.gz | 0.2.20 | v0.3.9
+- [ ] openexr | https://github.com/openexr/openexr/archive//v2.4.1.tar.gz | 2.3.0 | v2.4.1
+- [x] openjpeg | https://github.com/uclouvain/openjpeg/archive/v2.3.1.tar.gz | 2.3.1 | v2.3.1
+- [ ] openssh | https://github.com/openssh/openssh-portable/archive/V_8_2_P1.tar.gz | 7.6 | V_8_2_P1
+- [x] osl | https://github.com/periscop/openscop/archive//0.9.2.tar.gz | 0.9.2 | 0.9.2
+- [ ] owl | https://github.com/aoh/owl-lisp/archive/v0.1.16.tar.gz | 0.1.14 | v0.1.16
+- [ ] p11kit | https://github.com/p11-glue/p11-kit/archive/0.23.20.tar.gz | 0.23.18.1 | 0.23.20
 - [ ] packer_completion | https://github.com/mrolli/packer-bash-completion/archive//1.4.3.tar.gz | 1.0.0 | 1.4.3
-- [ ] pandoc | https://github.com/jgm/pandoc/archive//2.9.1.1.tar.gz | 2.7.3 | 2.9.1.1
-- [ ] parted | https://ftpmirror.gnu.org/parted//parted-3.3.tar.xz | 3.2 | 3.3
-- [ ] peek | https://github.com/phw/peek/archive/1.4.0.tar.gz | 1.3.1 | 1.4.0
-- [ ] perl_gcstring_linebreak | https://github.com/hatukanezumi/Unicode-LineBreak/archive/Unicode-LineBreak-2019.001.tar.gz | 2018.003 | 2019.001
+- [x] pacparser | https://github.com/pacparser/pacparser/archive/1.3.7rc6.tar.gz | 1.3.7-1 | 1.3.7rc6
+- [ ] pandoc | https://github.com/jgm/pandoc/archive//2.9.2.1.tar.gz | 2.7.3 | 2.9.2.1
+- [ ] peek | https://github.com/phw/peek/archive/1.5.1.tar.gz | 1.3.1 | 1.5.1
+- [ ] perl_gcstring_linebreak | https://github.com/hatukanezumi/Unicode-LineBreak/archive/Unicode-LineBreak-2019.001.tar.gz | 2018.003 | Unicode-LineBreak-2019.001
 - [ ] perl_read_key | https://github.com/jonathanstowe/TermReadKey/archive/2.38.tar.gz | 2.37 | 2.38
-- [ ] perl_term_ansicolor | https://github.com/rra/ansicolor/archive/release/5.01.tar.gz | 4.06 | 5.01
+- [ ] perl_term_ansicolor | https://github.com/rra/ansicolor/archive/release/5.01.tar.gz | 4.06 | release/5.01
 - [ ] phive | https://github.com/phar-io/phive/archive/0.13.2.tar.gz | 0.9.0 | 0.13.2
-- [x] platformsh | https://github.com/platformsh/platformsh-cli/archive/v3.51.3.tar.gz | 3.26.0 | 3.51.3
-- [ ] pmd | https://github.com/pmd/pmd/archive/pmd_releases/6.20.0.tar.gz | 5.8.1 | 6.20.0
-- [ ] profanity | https://github.com/profanity-im/profanity/archive/0.7.1.tar.gz | 0.6.0 | 0.7.1
-- [ ] progress | https://github.com/Xfennec/progress/archive/v0.14.tar.gz | 0.13.1 | 0.14
-- [ ] protobuf | https://github.com/google/protobuf/archive/v3.11.2.tar.gz | 3.9.2 | 3.11.2
+- [x] pipes_sh | https://github.com/pipeseroni/pipes.sh/archive/v1.3.0.tar.gz | 1.3.0 | v1.3.0
+- [x] pipesx_sh | https://github.com/pipeseroni/pipesX.sh/archive/v1.1.0.tar.gz | 1.1.0 | v1.1.0
+- [ ] platformsh | https://github.com/platformsh/platformsh-cli/archive/v3.52.3.tar.gz | 3.52.2 | v3.52.3
+- [x] plowshare | https://github.com/mcrapet/plowshare/archive/v2.1.7.tar.gz | 2.1.7 | v2.1.7
+- [ ] pmd | https://github.com/pmd/pmd/archive/pmd_releases/6.22.0.tar.gz | 5.8.1 | pmd_releases/6.22.0
+- [x] powerline_fonts | https://github.com/powerline/fonts/archive/2015-12-04.tar.gz | 2015-12-04 | 2015-12-04
+- [ ] profanity | https://github.com/profanity-im/profanity/archive/0.8.1.tar.gz | 0.6.0 | 0.8.1
+- [ ] progress | https://github.com/Xfennec/progress/archive/v0.14.tar.gz | 0.13.1 | v0.14
+- [ ] protobuf | https://github.com/google/protobuf/archive/v3.11.4.tar.gz | 3.9.2 | v3.11.4
 - [ ] proxychains | https://github.com/haad/proxychains/archive/4.3.0.tar.gz | 4.2.0 | 4.3.0
-- [ ] q | https://github.com/harelba/q/archive/2.0.9.tar.gz | 1.7.1 | 2.0.9
-- [ ] qb64 | https://github.com/Galleondragon/qb64/archive/v1.3.tar.gz | 1.2 | 1.3
-- [ ] qpdf | https://github.com/qpdf/qpdf/archive/release-qpdf-9.1.0.tar.gz | 7.1.1 | 9.1.0
+- [x] pugixml | https://github.com/zeux/pugixml/archive/v1.10.tar.gz | 1.10 | v1.10
+- [ ] q | https://github.com/harelba/q/archive/2.0.10.tar.gz | 1.7.1 | 2.0.10
+- [ ] qb64 | https://github.com/Galleondragon/qb64/archive/v1.3.tar.gz | 1.2 | v1.3
+- [ ] qpdf | https://github.com/qpdf/qpdf/archive/release-qpdf-10.0.0.tar.gz | 7.1.1 | release-qpdf-10.0.0
+- [x] qrencode | https://github.com/fukuchi/libqrencode/archive/v4.0.2.tar.gz | 4.0.2 | v4.0.2
 - [ ] qtfm | https://github.com/rodlie/qtfm/archive/6.2.0.tar.gz | 6.1.9 | 6.2.0
-- [ ] radare2 | https://github.com/radare/radare2/archive/4.2.0.tar.gz | 2.4.0 | 4.2.0
-- [ ] ranger | https://github.com/ranger/ranger/archive/v1.9.3.tar.gz | 1.8.1 | 1.9.3
-- [ ] re2c* | https://github.com/skvadrik/re2c/archive//1.3.tar.gz | 1.1.1 | 1.3
-- [ ] rhino | https://github.com/mozilla/rhino/archive/Rhino1_7_12_Release.tar.gz | 1.7.10 | 1.7.12
-- [ ] ripgrep | https://github.com/BurntSushi/ripgrep/archive/11.0.2.tar.gz | 0.8.1 | 11.0.2
-- [ ] rng_tools | https://github.com/nhorman/rng-tools/archive/v6.9.tar.gz | 6.5 | 6.9
-- [ ] rust | https://github.com/rust-lang/rust/archive/1.40.0.tar.gz | 1.36.0 | 1.40.0
-- [ ] s | https://github.com/zquestz/s/archive/v0.5.14.tar.gz | 0.5.10 | 0.5.14
-- [ ] s3cmd | https://github.com/s3tools/s3cmd/archive/v2.0.2.tar.gz | 2.0.1 | 2.0.2
-- [ ] sbt | https://github.com/sbt/sbt/archive/v1.3.7.tar.gz | 0.13.15 | 1.3.7
-- [ ] screen | https://ftp.gnu.org/gnu/screen/screen-4.7.0.tar.gz | 4.6.2 | 4.7.0
-- [ ] screenfetch | https://github.com/KittyKatt/screenFetch/archive/v3.9.1.tar.gz | 3.9.0 | 3.9.1
-- [x] sed* | https://ftpmirror.gnu.org/sed//sed-4.8.tar.xz | 4.7 | 4.8
-- [ ] sejda_console | https://github.com/torakiki/sejda/archive/v4.0.0.tar.gz | 3.2.46 | 4.0.0
-- [ ] selenium_server_standalone | https://github.com/SeleniumHQ/selenium/archive/selenium-4.0.0-alpha-4.tar.gz | 3.11.0 | 4.0.0-alpha-4
-- [ ] setuptools | https://github.com/pypa/setuptools/archive/v45.1.0.tar.gz | 41.6.0 | 45.1.0
-- [ ] shmux | https://github.com/shmux/shmux/archive/v1.0.3.tar.gz | 1.0.2 | 1.0.3
-- [x] six | https://github.com/benjaminp/six/archive/1.14.0.tar.gz | 1.12.0 | 1.14.0
-- [ ] sleuthkit | https://github.com/sleuthkit/sleuthkit/archive/sleuthkit-4.7.0.tar.gz | 4.6.0 | 4.7.0
-- [ ] snooze | https://github.com/chneukirchen/snooze/archive/v0.3.tar.gz | 0.2 | 0.3
-- [ ] spark | https://github.com/holman/spark/archive/v1.0.1.tar.gz | ab88ac | 1.0.1
-- [ ] speedtest | https://github.com/sivel/speedtest-cli/archive/v2.1.2.tar.gz | 2.0.2 | 2.1.2
-- [ ] sphinx | https://github.com/sphinx-doc/sphinx/archive/v2.3.1.tar.gz | 1.8.1 | 2.3.1
-- [ ] sqlmap | https://github.com/sqlmapproject/sqlmap/archive/1.4.tar.gz | 1.2 | 1.4
-- [ ] sshcode | https://github.com/cdr/sshcode/archive/v0.9.0.tar.gz | 0.8.0 | 0.9.0
-- [ ] sshfs | https://github.com/libfuse/sshfs/archive/sshfs-3.7.0.tar.gz | 2.10 | 3.7.0
-- [ ] sshuttle | https://github.com/sshuttle/sshuttle/archive/v0.78.5.tar.gz | 0.78.3 | 0.78.5
-- [ ] stow | https://ftp.gnu.org/gnu/stow/stow-2.3.1.tar.gz | 2.2.2 | 2.3.1
-- [ ] syncthing | https://github.com/syncthing/syncthing/archive/v1.3.4-rc.1.tar.gz | 0.14.41 | 1.3.4-rc.1
-- [ ] sysstat | https://github.com/sysstat/sysstat/archive/v12.3.1.tar.gz | 12.1.5 | 12.3.1
-- [ ] tcpflow | https://github.com/simsong/tcpflow/archive//tcpflow-1.5.2.tar.gz | 1.5.0 | 1.5.2
-- [ ] terraform | https://github.com/hashicorp/terraform/archive/v0.12.19.tar.gz | 0.11.1 | 0.12.19
-- [ ] texinfo* | http://ftpmirror.gnu.org/texinfo/texinfo-6.7.tar.xz | 6.5-0 | 6.7
-- [ ] textract | https://github.com/deanmalmgren/textract/archive/v1.6.3.tar.gz | 1.6.1 | 1.6.3
-- [ ] thefuck | https://github.com/nvbn/thefuck/archive/3.29.tar.gz | 3.26 | 3.29
+- [x] rack | https://github.com/rackspace/rack/archive/1.2.tar.gz | 1.2 | 1.2
+- [ ] radare2 | https://github.com/radare/radare2/archive/continuous.tar.gz | 2.4.0 | continuous
+- [ ] ranger | https://github.com/ranger/ranger/archive/v1.9.3.tar.gz | 1.8.1 | v1.9.3
+- [x] re2c | https://github.com/skvadrik/re2c/archive//1.3.tar.gz | 1.3 | 1.3
+- [ ] recode | https://github.com/pinard/Recode/archive/v3.7-beta2.tar.gz | 2d7092a | v3.7-beta2
+- [ ] rhino | https://github.com/mozilla/rhino/archive/Rhino1_7_12_Release.tar.gz | 1.7.10 | Rhino1_7_12_Release
+- [ ] ripgrep | https://github.com/BurntSushi/ripgrep/archive/12.0.1.tar.gz | 0.8.1 | 12.0.1
+- [x] rlwrap | https://github.com/hanslub42/rlwrap/archive/v0.43.tar.gz | 0.43 | v0.43
+- [ ] rng_tools | https://github.com/nhorman/rng-tools/archive/v6.10.tar.gz | 6.5 | v6.10
+- [x] rsu_client | https://github.com/rsu-client/rsu-client/archive/v4.3.8.tar.gz | 4.3.8 | v4.3.8
+- [ ] rust | https://github.com/rust-lang/rust/archive/1.42.0.tar.gz | 1.36.0 | 1.42.0
+- [ ] s | https://github.com/zquestz/s/archive/v0.5.14.tar.gz | 0.5.10 | v0.5.14
+- [ ] s3cmd | https://github.com/s3tools/s3cmd/archive/v2.0.2.tar.gz | 2.0.1 | v2.0.2
+- [ ] sbt | https://github.com/sbt/sbt/archive/v1.3.9.tar.gz | 0.13.15 | v1.3.9
+- [ ] screenfetch | https://github.com/KittyKatt/screenFetch/archive/v3.9.1.tar.gz | 3.9.0 | v3.9.1
+- [x] scrot | https://github.com/resurrecting-open-source-projects/scrot/archive/1.2.tar.gz | 1.2 | 1.2
+- [ ] sejda_console | https://github.com/torakiki/sejda/archive/v4.0.7.tar.gz | 3.2.46 | v4.0.7
+- [ ] selenium_server_standalone | https://github.com/SeleniumHQ/selenium/archive/selenium-4.0.0-alpha-5.tar.gz | 3.11.0 | selenium-4.0.0-alpha-5
+- [x] setuptools | https://github.com/pypa/setuptools/archive/v46.1.3.tar.gz | 46.1.3 | v46.1.3
+- [ ] shmux | https://github.com/shmux/shmux/archive/v1.0.3.tar.gz | 1.0.2 | v1.0.3
+- [x] six | https://github.com/benjaminp/six/archive/1.14.0.tar.gz | 1.14.0 | 1.14.0
+- [x] sl | https://github.com/mtoyoda/sl/archive/5.02.tar.gz | 5.02 | 5.02
+- [ ] sleuthkit | https://github.com/sleuthkit/sleuthkit/archive/sleuthkit-4.8.0-fixed.tar.gz | 4.6.0 | sleuthkit-4.8.0-fixed
+- [ ] snappy | https://github.com/google/snappy/archive/1.1.8.tar.gz | 1.1.7 | 1.1.8
+- [x] sngrep | https://github.com/irontec/sngrep/archive/v1.4.6.tar.gz | 1.4.6-1 | v1.4.6
+- [ ] snooze | https://github.com/chneukirchen/snooze/archive/v0.4.tar.gz | 0.2 | v0.4
+- [x] spacefm | https://github.com/IgnorantGuru/spacefm/archive/1.0.6.tar.gz | 1.0.6 | 1.0.6
+- [ ] spark | https://github.com/holman/spark/archive/v1.0.1.tar.gz | ab88ac | v1.0.1
+- [ ] speedtest | https://github.com/sivel/speedtest-cli/archive/v2.1.2.tar.gz | 2.0.2 | v2.1.2
+- [ ] sphinx | https://github.com/sphinx-doc/sphinx/archive/2.x.tar.gz | 2.4.4 | 2.x
+- [ ] sqlmap | https://github.com/sqlmapproject/sqlmap/archive/1.4.4.tar.gz | 1.4.2 | 1.4.4
+- [ ] sshcode | https://github.com/cdr/sshcode/archive/v0.10.0.tar.gz | 0.8.0 | v0.10.0
+- [ ] sshfs | https://github.com/libfuse/sshfs/archive/sshfs-3.7.0.tar.gz | 2.10 | sshfs-3.7.0
+- [ ] sshrc | https://github.com/Russell91/sshrc/archive/Not Found.tar.gz | 0.6.1 | Not Found
+- [ ] sshuttle | https://github.com/sshuttle/sshuttle/archive/v0.78.5.tar.gz | 0.78.3 | v0.78.5
+- [ ] stack | https://github.com/commercialhaskell/stack/archive/v2.3.0.1.tar.gz | 2.1.3 | v2.3.0.1
+- [x] superlu | https://github.com/xiaoyeli/superlu/archive//v5.2.1.tar.gz | 5.2.1 | v5.2.1
+- [ ] syncthing | https://github.com/syncthing/syncthing/archive/v1.4.1.tar.gz | 0.14.41 | v1.4.1
+- [ ] sysstat | https://github.com/sysstat/sysstat/archive/v12.3.1.tar.gz | 12.1.5 | v12.3.1
+- [ ] tcpflow | https://github.com/simsong/tcpflow/archive//tcpflow-1.5.2.tar.gz | 1.5.0 | tcpflow-1.5.2
+- [x] terminus | https://github.com/pantheon-systems/terminus/archive/2.3.0.tar.gz | 2.3.0 | 2.3.0
+- [ ] terraform | https://github.com/hashicorp/terraform/archive/v0.12.24.tar.gz | 0.11.1 | v0.12.24
+- [ ] textract | https://github.com/deanmalmgren/textract/archive/v1.6.3.tar.gz | 1.6.1 | v1.6.3
+- [ ] thefuck | https://github.com/nvbn/thefuck/archive/3.30.tar.gz | 3.26 | 3.30
 - [ ] tidy | https://github.com/htacg/tidy-html5/archive/5.7.28.tar.gz | 5.6.0 | 5.7.28
-- [ ] tig | https://github.com/jonas/tig/archive/tig-2.5.0.tar.gz | 2.4.1 | 2.5.0
-- [ ] tmux | https://github.com/tmux/tmux/archive/3.0a.tar.gz | 2.9 | 3.0a
-- [ ] tox | https://github.com/tox-dev/tox/archive/3.14.3.tar.gz | 3.4.0 | 3.14.3
-- [ ] umockdev | https://github.com/martinpitt/umockdev/archive/0.13.2.tar.gz | 0.9.4 | 0.13.2
-- [ ] unrtf | https://ftp.gnu.org/gnu/unrtf/unrtf-0.21.10.tar.gz | 0.21.9 | 0.21.10
+- [ ] tig | https://github.com/jonas/tig/archive/tig-2.5.0.tar.gz | 2.4.1 | tig-2.5.0
+- [ ] tmux | https://github.com/tmux/tmux/archive/3.1.tar.gz | 2.9 | 3.1
+- [ ] tox | https://github.com/tox-dev/tox/archive/4.0.0a1.tar.gz | 3.4.0 | 4.0.0a1
+- [x] txt2regex | https://github.com/aureliojargas/txt2regex/archive/v0.8.tar.gz | 0.8 | v0.8
+- [ ] umockdev | https://github.com/martinpitt/umockdev/archive/0.14.1.tar.gz | 0.9.4 | 0.14.1
 - [ ] unshield | https://github.com/twogood/unshield/archive/1.4.3.tar.gz | 1.4.2 | 1.4.3
 - [ ] urlwatch | https://github.com/thp/urlwatch/archive/2.17.tar.gz | 2.7-1 | 2.17
-- [ ] utf8proc | https://github.com/JuliaLang/utf8proc/archive/v2.4.0.tar.gz | 2.1.0-1 | 2.4.0
+- [ ] utf8proc | https://github.com/JuliaLang/utf8proc/archive/v2.5.0.tar.gz | 2.1.0-1 | v2.5.0
 - [ ] uwsgi | https://github.com/unbit/uwsgi/archive/2.0.18.tar.gz | 2.0.17 | 2.0.18
-- [ ] vagrant | https://github.com/hashicorp/vagrant/archive/v2.2.6.tar.gz | 2.0.1 | 2.2.6
-- [ ] vim | https://github.com/vim/vim/archive/v8.2.0139.tar.gz | 8.2.0014 | 8.2.0139
-- [ ] vim_runtime | https://github.com/vim/vim/archive/v8.2.0139.tar.gz | 8.2.0014 | 8.2.0139
-- [ ] virtualenv | https://github.com/pypa/virtualenv/archive/16.7.9.tar.gz | 16.0.0 | 16.7.9
-- [ ] waf | https://github.com/waf-project/waf/archive/waf-2.0.8.tar.gz | 1.9.13 | 2.0.8
+- [ ] v2ray | https://github.com/v2ray/v2ray-core/archive//v4.23.1.tar.gz | v4.22.1 | v4.23.1
+- [ ] vagrant | https://github.com/hashicorp/vagrant/archive/v2.2.7.tar.gz | 2.0.1 | v2.2.7
+- [x] vidstab | https://github.com/georgmartius/vid.stab/archive/v1.1.0.tar.gz | 1.1.0-1 | v1.1.0
+- [ ] vim | https://github.com/vim/vim/archive/v8.2.0525.tar.gz | 8.2.0346 | v8.2.0525
+- [ ] vim_runtime | https://github.com/vim/vim/archive/v8.2.0525.tar.gz | 8.2.0346 | v8.2.0525
+- [ ] virtualenv | https://github.com/pypa/virtualenv/archive/20.0.16.tar.gz | 16.0.0 | 20.0.16
+- [x] vtable_dumper | https://github.com/lvc/vtable-dumper/archive/1.2.tar.gz | 1.2 | 1.2
+- [ ] waf | https://github.com/waf-project/waf/archive/waf-2.0.8.tar.gz | 1.9.13 | waf-2.0.8
 - [ ] wavpack | https://github.com/dbry/WavPack/archive/5.2.0.tar.gz | 5.1.0 | 5.2.0
-- [ ] weston | https://github.com/wayland-project/weston/archive//7.0.93.tar.gz | 4.0.0 | 7.0.93
-- [ ] whois | https://github.com/rfc1036/whois/archive/v5.5.4.tar.gz | 5.5.2 | 5.5.4
+- [ ] weston | https://github.com/wayland-project/weston/archive//8.0.0.tar.gz | 4.0.0 | 8.0.0
+- [ ] whois | https://github.com/rfc1036/whois/archive/v5.5.6.tar.gz | 5.5.2 | v5.5.6
+- [x] wireless_tools | https://github.com/HewlettPackard/wireless-tools/archive/v29.tar.gz | 2.9 | v29
 - [ ] wkhtmltox | https://github.com/wkhtmltopdf/wkhtmltopdf/archive/0.12.5.tar.gz | 0.12.4-1 | 0.12.5
-- [ ] yamllint | https://github.com/adrienverge/yamllint/archive/v1.20.0.tar.gz | 1.11.1 | 1.20.0
+- [x] wl_clipboard | https://github.com/bugaevc/wl-clipboard/archive//v2.0.0.tar.gz | 2.0.0 | v2.0.0
+- [ ] wp_cli | https://github.com/wp-cli/wp-cli/archive/v2.4.1.tar.gz | 2.4.0 | v2.4.1
+- [x] wxformbuilder | https://github.com/wxFormBuilder/wxFormBuilder/archive/v3.9.0.tar.gz | 3.9.0 | v3.9.0
+- [ ] wxwidgets | https://github.com/wxWidgets/wxWidgets/archive//v3.1.3.tar.gz | 3.0.4 | v3.1.3
+- [x] xe | https://github.com/chneukirchen/xe/archive/v0.11.tar.gz | 0.11 | v0.11
+- [x] xxhash | https://github.com/Cyan4973/xxHash/archive/v0.7.3.tar.gz | 0.7.3 | v0.7.3
+- [x] yajl | https://github.com/lloyd/yajl/archive/2.1.0.tar.gz | 2.1.0-1 | 2.1.0
+- [ ] yamllint | https://github.com/adrienverge/yamllint/archive/v1.21.0.tar.gz | 1.11.1 | v1.21.0
+- [x] yarn | https://github.com/yarnpkg/yarn/archive/v1.22.4.tar.gz | 1.22.4 | v1.22.4
 - [ ] yelp_tools | https://github.com/GNOME/yelp-tools/archive/3.32.2.tar.gz | 3.27.90 | 3.32.2
-- [ ] yelp_xsl | https://github.com/GNOME/yelp-xsl/archive/3.34.0.tar.gz | 3.27.90 | 3.34.0
-- [ ] youtubedl | https://github.com/rg3/youtube-dl/archive/2020.01.15.tar.gz | 2019.10.29 | 2020.01.15
-- [ ] zeromq | https://github.com/zeromq/libzmq/archive/v4.3.2.tar.gz | 4.2.2 | 4.3.2
-- [ ] zstd | https://github.com/facebook/zstd/archive/v1.4.4.tar.gz | 1.3.4 | 1.4.4
+- [ ] yelp_xsl | https://github.com/GNOME/yelp-xsl/archive/3.36.0.tar.gz | 3.27.90 | 3.36.0
+- [ ] youtubedl | https://github.com/rg3/youtube-dl/archive/2020.03.24.tar.gz | 2019.10.29 | 2020.03.24
+- [x] zeromq | https://github.com/zeromq/libzmq/archive/v4.3.2-win.tar.gz | 4.3.2 | v4.3.2-win
+- [ ] zstd | https://github.com/facebook/zstd/archive/v1.4.4.tar.gz | 1.3.4 | v1.4.4
