@@ -2,8 +2,7 @@
 
 Package updates needed as of 2020-04-08:
 
-- [ ] abcde | https://abcde.einval.com/download/ | 2.9.1 | not checked
-- [ ] alsa_plugins | ftp://ftp.alsa-project.org/pub/plugins | 1.2.2 | not checked
+- [ ] abcde | https://abcde.einval.com/download/abcde-2.9.3.tar.gz | 2.9.1 | 2.9.3
 - [ ] android_studio | https://developer.android.com/studio#downloads | 3.5.3.0 | not checked
 - [ ] ansible | https://releases.ansible.com/ansible/ | 2.8.5 | not checked
 - [ ] ant | https://www.apache.org/dist/ant/binaries/ | 1.10.7 | not checked
