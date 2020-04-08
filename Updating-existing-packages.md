@@ -3,7 +3,7 @@
 Package updates needed as of 2020-04-08:
 
 - [ ] abcde | https://abcde.einval.com/download/abcde-2.9.3.tar.gz | 2.9.1 | 2.9.3
-- [ ] android_studio | https://developer.android.com/studio#downloads | 3.5.3.0 | not checked
+- [ ] android_studio | https://redirector.gvt1.com/edgedl/android/studio/ide-zips/3.6.2.0/android-studio-ide-192.6308749-linux.tar.gz | 3.5.3.0 | 3.6.2.0
 - [ ] ansible | https://releases.ansible.com/ansible/ | 2.8.5 | not checked
 - [ ] ant | https://www.apache.org/dist/ant/binaries/ | 1.10.7 | not checked
 - [ ] arduino_ide | https://github.com/arduino/Arduino/archive/1.8.12.tar.gz | 1.8.10 | 1.8.12
