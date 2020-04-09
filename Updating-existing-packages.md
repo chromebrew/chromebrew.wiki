@@ -70,7 +70,7 @@ Package updates needed as of 2020-04-08:
 - [ ] fontforge | https://github.com/fontforge/fontforge/archive//20200314.tar.gz | 20170731 | 20200314
 - [ ] forkstat | http://kernel.ubuntu.com/~cking/tarballs/forkstat | 0.02.10 | not checked
 - [ ] fossil | https://www.fossil-scm.org/fossil/uv/download.html | 2.6 | not checked
-- [ ] freebasic | https://sourceforge.net/projects/fbc/files/Source%20Code/ | 1.07.1
+- [x] freebasic | https://sourceforge.net/projects/fbc/files/Source%20Code/ | 1.07.1
 - [ ] freetds | ftp://ftp.freetds.org/pub/freetds/stable/ | 1.00.109 | not checked
 - [ ] freetype | http://download.savannah.gnu.org/releases/freetype/freetype-1.8.3.tar.gz | 2.10 | 1.8.3
 - [ ] freetype_sub | http://download.savannah.gnu.org/releases/freetype/freetype_sub-1.8.3.tar.gz | 2.10 | 1.8.3
