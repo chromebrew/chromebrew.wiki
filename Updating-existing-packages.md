@@ -87,7 +87,7 @@ Package updates needed as of 2020-04-08:
 - [ ] get_iplayer | https://github.com/get-iplayer/get_iplayer/archive/v3.25.tar.gz | 3.01 | v3.25
 - [ ] ghc | https://www.haskell.org/ghc/ | 8.6.5 | not checked
 - [ ] giflib | https://sourceforge.net/projects/giflib/files/ | 5.1.4 | not checked
-- [ ] gimp | https://download.gimp.org/pub/gimp/ | 2.10.14 | not checked
+- [ ] gimp | https://download.gimp.org/pub/gimp/v2.10/gimp-2.10.18.tar.bz2 | 2.10.14 | 2.10.18
 - [ ] git | https://github.com/git/git/archive/v2.26.0.tar.gz | 2.25.0 | v2.26.0
 - [ ] git_lfs | https://github.com/git-lfs/git-lfs/archive/v2.10.0.tar.gz | 2.2.1 | v2.10.0
 - [ ] glfw | https://github.com/glfw/glfw/archive/3.3.2.tar.gz | 3.2.1-1 | 3.3.2
