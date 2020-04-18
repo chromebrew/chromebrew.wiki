@@ -53,22 +53,21 @@ Package updates needed as of 2020-04-08:
 - [ ] erlang | http://erlang.org/download/otp_src_22.3.tar.gz | 20.3 | 22.3
 - [ ] eventstat | https://kernel.ubuntu.com/~cking/tarballs/eventstat/eventstat-0.04.09.tar.gz | 0.04.07 | 0.04.09
 - [ ] f3 | https://github.com/AltraMayor/f3/archive/v7.2.tar.gz | 7.1 | v7.2
-- [ ] feh | https://feh.finalrewind.org/ | 3.1.1 | not checked
-- [ ] ffmpeg | https://ffmpeg.org/releases | 4.2.1 | not checked
-- [ ] filezilla | https://download.filezilla-project.org/client/ | 3.46.3 | not checked
-- [ ] firefox | https://archive.mozilla.org/pub/firefox/releases/ | 74.0 | not checked
-- [ ] firejail | https://sourceforge.net/projects/firejail/files/firejail/ | 0.9.54 | not checked
+- [ ] feh | https://feh.finalrewind.org/feh-3.4.tar.bz2 | 3.1.1 | 3.4
+- [ ] ffmpeg | http://ffmpeg.org/releases/ffmpeg-4.2.2.tar.xz | 4.2.1 | 4.2.2
+- [ ] filezilla | https://download.filezilla-project.org/client/FileZilla_3.47.2.1_src.tar.bz2 | 3.46.3 | 3.47.2.1
+- [ ] firefox | https://archive.mozilla.org/pub/firefox/releases/75.0/linux-x86_64/en-US/firefox-75.0.tar.bz2 | 74.0 | 75.0
+- [ ] firejail | https://downloads.sourceforge.net/project/firejail/firejail/firejail-0.9.62.tar.xz | 0.9.54 | 0.9.62
 - [ ] fltk | https://github.com/fltk/fltk/archive/release-1.3.4-2.tar.gz | 1.3.5 | release-1.3.4-2
-- [ ] fnotifystat | http://kernel.ubuntu.com/~cking/tarballs/fnotifystat/ | 0.02.02 | not checked
-- [ ] fontconfig | https://www.freedesktop.org/software/fontconfig/release | 2.13.0 | not checked
+- [ ] fnotifystat | https://kernel.ubuntu.com/~cking/tarballs/fnotifystat/fnotifystat-0.02.05.tar.gz | 0.02.02 | 0.02.05
+- [ ] fontconfig | https://www.freedesktop.org/software/fontconfig/release/fontconfig-2.13.92.tar.xz | 2.13.0 | 2.13.92
 - [ ] fontforge | https://github.com/fontforge/fontforge/archive//20200314.tar.gz | 20170731 | 20200314
-- [ ] forkstat | http://kernel.ubuntu.com/~cking/tarballs/forkstat | 0.02.10 | not checked
-- [ ] fossil | https://www.fossil-scm.org/fossil/uv/download.html | 2.6 | not checked
+- [ ] forkstat | https://kernel.ubuntu.com/~cking/tarballs/forkstat/forkstat-0.02.14.tar.xz | 0.02.10 | 0.02.14
+- [ ] fossil | https://www.fossil-scm.org/fossil/uv/fossil-src-2.10.tar.gz | 2.6 | 2.10
 - [x] freebasic | https://sourceforge.net/projects/fbc/files/Source%20Code/ | 1.07.1
-- [ ] freetds | ftp://ftp.freetds.org/pub/freetds/stable/ | 1.00.109 | not checked
-- [ ] freetype | http://download.savannah.gnu.org/releases/freetype/freetype-1.8.3.tar.gz | 2.10 | 1.8.3
-- [ ] freetype_sub | http://download.savannah.gnu.org/releases/freetype/freetype_sub-1.8.3.tar.gz | 2.10 | 1.8.3
-- [ ] fribidi | https://github.com/fribidi/fribidi/archive/v1.0.9.tar.gz | 1.0.9 | v1.0.9
+- [ ] freetds | ftp://ftp.freetds.org/pub/freetds/stable/freetds-1.1.33.tar.bz2 | 1.00.109 | 1.1.33
+- [ ] freetype | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.xz | 2.10 | 2.10.1
+- [ ] freetype_sub | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.xz | 2.10 | 2.10.1
 - [ ] fswatch | https://github.com/emcrisostomo/fswatch/archive//1.14.0.tar.gz | 1.11.2 | 1.14.0
 - [ ] fuse | https://github.com/libfuse/libfuse/archive/fuse-3.9.1.tar.gz | 2.8.6 | fuse-3.9.1
 - [ ] gawk | https://ftp.gnu.org/gnu/gawk/gawk-ps | 5.0.1 | ps
