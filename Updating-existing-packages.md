@@ -30,10 +30,10 @@ Package updates needed as of 2020-04-08:
 - [ ] cf | https://github.com/cloudfoundry/cli/archive/v6.50.0.tar.gz | 6.36.1 | v6.50.0
 - [ ] clamav | https://www.clamav.net/downloads/production/clamav-0.102.2.tar.gz | 0.100.0 | 0.102.2
 - [ ] clojure | https://github.com/clojure/clojure/archive/clojure-1.10.2-alpha1.tar.gz | 1.10.1.469 | clojure-1.10.2-alpha1
-- [x] cmake | https://cmake.org/files/v3.17/cmake-3.17.1.tar.gz | 3.16.3 | 3.17.1
+- [x] cmake | https://cmake.org/files | 3.16.3 | 3.17.1
 - [ ] codelite | https://github.com/eranif/codelite/archive//14.0.tar.gz | 13.0 | 14.0
 - [ ] codium | https://github.com/VSCodium/vscodium/archive/1.43.2.tar.gz | 1.43.1-1 | 1.43.2
-- [ ] cras | https://chromium.googlesource.com/chromiumos/third_party/adhd/+archive/refs/heads/stabilize-12997.B.tar.gz | stabilize-12249.B | 12997.B
+- [ ] cras | https://chromium.googlesource.com/chromiumos/third_party/adhd/+archive/refs/heads/stabilize-12997.B.tar.gz | stabilize-12249.B | stabilize-12997.B
 - [ ] cronie | https://github.com/cronie-crond/cronie/archive/cronie-1.5.5.tar.gz | 1.5.2 | cronie-1.5.5
 - [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | v2.3.1
 - [ ] curl | https://curl.haxx.se/download/curl-7.69.1.tar.xz | 7.67.0 | 7.69.1
