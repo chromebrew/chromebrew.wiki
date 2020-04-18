@@ -38,15 +38,14 @@ Package updates needed as of 2020-04-08:
 - [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | v2.3.1
 - [ ] curl | https://curl.haxx.se/download/curl-7.69.1.tar.xz | 7.67.0 | 7.69.1
 - [ ] dart | https://github.com/dart-lang/sdk/archive/2.8.0-dev.20.0.tar.gz | 2.7.0 | 2.8.0-dev.20.0
-- [ ] datamash | https://ftpmirror.gnu.org/datamash/datamash- | 1.3 | 
-- [ ] dav1d | https://get.videolan.org/dav1d/ | 0.4.0 | not checked
-- [ ] dbus | https://dbus.freedesktop.org/releases/dbus | 1.13.12 | not checked
-- [ ] dconf | https://download.gnome.org/sources/dconf/ | 0.28.0 | not checked
-- [ ] depot_tools | https://chromium.googlesource.com/chromium/tools/depot_tools.git | 906bfde9 | not checked
-- [ ] di | https://sourceforge.net/projects/diskinfo-di/files/ | 4.47.1 | not checked
-- [ ] dropbox | https://www.dropbox.com/ | 48.4.58 | not checked
+- [ ] datamash | https://mirror2.evolution-host.com/gnu/datamash/datamash-1.6.tar.gz | 1.3 | 1.6
+- [ ] dav1d | https://get.videolan.org/dav1d/0.6.0/dav1d-0.6.0.tar.xz | 0.4.0 | 0.6.0
+- [ ] dconf | https://download.gnome.org/sources/dconf/0.36/dconf-0.36.0.tar.xz | 0.28.0 | 0.36.0
+- [ ] depot_tools | https://chromium.googlesource.com/chromium/tools/depot_tools.git | 906bfde9 | e268673
+- [ ] di | https://downloads.sourceforge.net/project/diskinfo-di/di-4.47.3.tar.gz | 4.47.1 | 4.47.3
+- [ ] dropbox | https://clientupdates.dropboxstatic.com/dbx-releng/client/dropbox-lnx.x86-95.4.441.tar.gz | 48.4.58 | 95.4.441
 - [ ] dub | https://github.com/dlang/dub/archive/v1.20.0.tar.gz | 1.7.1 | v1.20.0
-- [ ] duplicity | https://launchpad.net/duplicity/+download | 0.7.15 | not checked
+- [ ] duplicity | https://launchpad.net/duplicity/0.8-series/0.8.12/+download/duplicity-0.8.12.1612.tar.gz | 0.7.15 | 0.8.12.1612
 - [ ] ecasound | https://nosignal.fi/download/ | 1.0.21 | not checked
 - [ ] elixir | https://github.com/elixir-lang/elixir/archive/v1.10.2.tar.gz | 1.9.1-1 | v1.10.2
 - [ ] enchant | https://github.com/AbiWord/enchant/archive//v2.2.8.tar.gz | 2.2.3 | v2.2.8
