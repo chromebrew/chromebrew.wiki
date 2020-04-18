@@ -46,12 +46,12 @@ Package updates needed as of 2020-04-08:
 - [ ] dropbox | https://clientupdates.dropboxstatic.com/dbx-releng/client/dropbox-lnx.x86-95.4.441.tar.gz | 48.4.58 | 95.4.441
 - [ ] dub | https://github.com/dlang/dub/archive/v1.20.0.tar.gz | 1.7.1 | v1.20.0
 - [ ] duplicity | https://launchpad.net/duplicity/0.8-series/0.8.12/+download/duplicity-0.8.12.1612.tar.gz | 0.7.15 | 0.8.12.1612
-- [ ] ecasound | https://nosignal.fi/download/ | 1.0.21 | not checked
+- [ ] ecasound | https://nosignal.fi/download/ecasound-2.9.3.tar.gz | 1.0.21 | 2.9.3
 - [ ] elixir | https://github.com/elixir-lang/elixir/archive/v1.10.2.tar.gz | 1.9.1-1 | v1.10.2
 - [ ] enchant | https://github.com/AbiWord/enchant/archive//v2.2.8.tar.gz | 2.2.3 | v2.2.8
-- [ ] entr | http://entrproject.org/code/ | 4.0 | not checked
-- [ ] erlang | http://erlang.org/download | 20.3 | not checked
-- [ ] eventstat | http://kernel.ubuntu.com/~cking/tarballs/eventstat | 0.04.07 | not checked
+- [ ] entr | http://entrproject.org/code/entr-4.4.tar.gz | 4.0 | 4.4
+- [ ] erlang | http://erlang.org/download/otp_src_22.3.tar.gz | 20.3 | 22.3
+- [ ] eventstat | https://kernel.ubuntu.com/~cking/tarballs/eventstat/eventstat-0.04.09.tar.gz | 0.04.07 | 0.04.09
 - [ ] f3 | https://github.com/AltraMayor/f3/archive/v7.2.tar.gz | 7.1 | v7.2
 - [ ] feh | https://feh.finalrewind.org/ | 3.1.1 | not checked
 - [ ] ffmpeg | https://ffmpeg.org/releases | 4.2.1 | not checked
