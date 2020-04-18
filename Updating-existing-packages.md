@@ -70,43 +70,36 @@ Package updates needed as of 2020-04-08:
 - [ ] freetype_sub | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.xz | 2.10 | 2.10.1
 - [ ] fswatch | https://github.com/emcrisostomo/fswatch/archive//1.14.0.tar.gz | 1.11.2 | 1.14.0
 - [ ] fuse | https://github.com/libfuse/libfuse/archive/fuse-3.9.1.tar.gz | 2.8.6 | fuse-3.9.1
-- [ ] gawk | https://ftp.gnu.org/gnu/gawk/gawk-ps | 5.0.1 | ps
-- [ ] gdal | http://download.osgeo.org/gdal | 2.4.3 | not checked
-- [ ] gdbm | https://ftp.gnu.org/gnu/gdbm/gdbm-1.18.tar.gz | 1.18.1 | 1.18
-- [ ] gdk_pixbuf | https://ftp.gnome.org/pub/gnome/sources/gdk-pixbuf/ | 2.40.0-1 | not checked
-- [ ] geany | https://download.geany.org/ | 1.36 | not checked
-- [ ] gegl | https://download.gimp.org/pub/gegl/ | 0.4.18 | not checked
+- [ ] gawk | https://ftp.gnu.org/gnu/gawk/gawk-5.1.0.tar.lz | 5.0.1 | 5.1.0
+- [ ] gdal | http://download.osgeo.org/gdal/3.0.4/gdal-3.0.4.tar.xz | 2.4.3 | 3.0.4
+- [ ] gegl | https://download.gimp.org/pub/gegl/0.4/gegl-0.4.22.tar.xz | 0.4.18 | 0.4.22
 - [ ] gemacs | https://ftpmirror.gnu.org/emacs//gemacs-21.4.tar.gz | 26.3 | 21.4
 - [ ] get_iplayer | https://github.com/get-iplayer/get_iplayer/archive/v3.25.tar.gz | 3.01 | v3.25
-- [ ] ghc | https://www.haskell.org/ghc/ | 8.6.5 | not checked
-- [ ] giflib | https://sourceforge.net/projects/giflib/files/ | 5.1.4 | not checked
+- [ ] ghc | https://downloads.haskell.org/~ghc/8.10.1/ghc-8.10.1-src.tar.xz | 8.6.5 | 8.10.1
+- [ ] giflib | https://downloads.sourceforge.net/project/giflib/giflib-5.2.1.tar.gz | 5.1.4 | 5.2.1
 - [ ] gimp | https://download.gimp.org/pub/gimp/v2.10/gimp-2.10.18.tar.bz2 | 2.10.14 | 2.10.18
 - [ ] git | https://github.com/git/git/archive/v2.26.0.tar.gz | 2.25.0 | v2.26.0
 - [ ] git_lfs | https://github.com/git-lfs/git-lfs/archive/v2.10.0.tar.gz | 2.2.1 | v2.10.0
 - [ ] glfw | https://github.com/glfw/glfw/archive/3.3.2.tar.gz | 3.2.1-1 | 3.3.2
-- [ ] glib | https://ftp.gnome.org/pub/gnome/sources/glib | 2.64.1 | not checked
+- [ ] glib | https://ftp.acc.umu.se/pub/gnome/sources/glib/2.64/glib-2.64.2.tar.xz | 2.64.1 | 2.64.2
 - [ ] glib_networking | https://github.com/GNOME/glib-networking/archive/2.64.1.tar.gz | 2.57.3 | 2.64.1
 - [ ] glm | https://github.com/g-truc/glm/archive//0.9.9.7.tar.gz | 0.9.9.3 | 0.9.9.7
-- [ ] gn | https://gn.googlesource.com/gn/ | dca877f | not checked
-- [ ] gnome_doc_utils | https://ftp.gnome.org/pub/gnome/sources/gnome-doc-utils/ | 0.20.10 | not checked
-- [ ] gnome_icon_theme | https://ftp.gnome.org/pub/GNOME/sources/gnome-icon-theme/ | 3.12.0-1 | not checked
+- [ ] gn | https://gn.googlesource.com/gn/ | dca877f | 56f058e
 - [ ] gnome_themes_standard | https://github.com/GNOME/gnome-themes-extra/archive//3.28.tar.gz | 3.27.92-0 | 3.28
-- [ ] gnupg | https://gnupg.org/ftp/gcrypt/gnupg | 2.2.7 | not checked
-- [ ] gobject_introspection | https://ftp.gnome.org/pub/gnome/sources/gobject-introspection/ | 1.64.0 | not checked
-- [ ] go | https://golang.org/dl/ | 1.14 | not checked
-- [ ] google_cloud_sdk | https://cloud.google.com/sdk/docs/downloads-versioned-archives | 236.0.0 | not checked
-- [ ] gradle | https://services.gradle.org/distributions/ | 4.10 | not checked
+- [ ] gnupg | https://gnupg.org/ftp/gcrypt/gnupg/gnupg-2.2.20.tar.bz2 | 2.2.7 | 2.2.20
+- [ ] gobject_introspection | https://ftp.gnome.org/pub/gnome/sources/gobject-introspection/1.64/gobject-introspection-1.64.1.tar.xz | 1.64.0 | 1.64.1
+- [x] go | https://golang.org/dl/ | 1.14.2
+- [ ] google_cloud_sdk | https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-289.0.0-linux-x86_64.tar.gz | 236.0.0 | 289.0.0
+- [ ] gradle | https://services.gradle.org/distributions/gradle-6.3-bin.zip | 4.10 | 6.3
 - [ ] graphene | https://github.com/ebassi/graphene/archive/1.10.0.tar.gz | 1.8.0 | 1.10.0
-- [ ] graphicsmagick | https://sourceforge.net/projects/graphicsmagick/files/graphicsmagick/ | 1.3.30 | not checked
+- [ ] graphicsmagick | https://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.35/GraphicsMagick-1.3.35.tar.lz | 1.3.30 | 1.3.35
 - [ ] gsettings_desktop_schemas | https://github.com/GNOME/gsettings-desktop-schemas/archive//3.36.0.tar.gz | 3.28.0 | 3.36.0
-- [ ] gst_plugins_base | https://gstreamer.freedesktop.org/src/gst-plugins-base/ | 1.16.0 | not checked
-- [ ] gstreamer | https://gstreamer.freedesktop.org/src/gstreamer/ | 1.16.0 | not checked
-- [ ] gtk2 | https://download.gnome.org/sources/gtk+/ | 2.24.32 | not checked
-- [ ] gtk3 | https://download.gnome.org/sources/gtk+/ | 3.24.9 | not checked
-- [ ] gtkmm2 | https://ftp.gnome.org/pub/gnome/sources/gtkmm/ | 2.24.5 | not checked
-- [ ] gtkmm3 | https://ftp.gnome.org/pub/gnome/sources/gtkmm/ | 3.22.2 | not checked
-- [ ] gtkvte | https://ftp.gnome.org/pub/gnome/sources/vte/ | 0.48.3 | not checked
-- [ ] gucharmap | https://download.gnome.org/sources/gucharmap/ | 10.0.4 | not checked
+- [ ] gst_plugins_base | https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.16.2.tar.xz | 1.16.0 | 1.16.2
+- [ ] gstreamer | https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.16.2.tar.xz | 1.16.0 | 1.16.2
+- [ ] gtk3 | https://download.gnome.org/sources/gtk+/3.24/gtk+-3.24.18.tar.xz | 3.24.9 | 3.24.18
+- [ ] gtkmm3 | https://ftp.gnome.org/pub/gnome/sources/gtkmm/3.24/gtkmm-3.24.2.tar.xz | 3.22.2 | 3.24.2
+- [ ] gtkvte | https://ftp.gnome.org/pub/gnome/sources/vte/0.60/vte-0.60.1.tar.xz | 0.48.3 | 0.60.1
+- [ ] gucharmap | https://download.gnome.org/sources/gucharmap/12.0/gucharmap-12.0.1.tar.xz | 10.0.4 | 12.0.1
 - [ ] health_check | http://kernel.ubuntu.com/~cking/tarballs/health-check/ | 0.02.08 | not checked
 - [ ] heroku | https://github.com/heroku/cli/archive/v7.39.2.tar.gz | 7.33.3 | v7.39.2
 - [ ] homebank | http://homebank.free.fr/public/ | 5.2.4 | not checked
