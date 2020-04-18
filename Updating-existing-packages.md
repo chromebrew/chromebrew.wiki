@@ -16,16 +16,16 @@ Package updates needed as of 2020-04-08:
 - [ ] avocado | https://github.com/avocado-framework/avocado/archive/77.0.tar.gz | 67.0 | 77.0
 - [ ] aws | https://github.com/aws/aws-cli/archive/2.0.7.tar.gz | 1.17.13 | 2.0.7
 - [ ] az | https://github.com/Azure/azure-cli/archive/azure-cli-2.3.1.tar.gz | 2.0.46 | azure-cli-2.3.1
-- [ ] babl | https://download.gimp.org/pub/babl/ | 0.1.72 | not checked
-- [ ] bacon | http://www.basic-converter.org/stable | 3.9.3 | not checked
-- [ ] bacula | https://sourceforge.net/projects/bacula/files/bacula/ | 9.4.2 | not checked
+- [ ] babl | https://download.gimp.org/pub/babl/0.1/babl-0.1.74.tar.xz | 0.1.72 | 0.1.74
+- [ ] bacon | http://www.basic-converter.org/stable/bacon-4.0.tar.gz | 3.9.3 | 4.0
+- [ ] bacula | https://downloads.sourceforge.net/project/bacula/bacula/9.6.3/bacula-9.6.3.tar.gz | 9.4.2 | 9.6.3
 - [ ] bash_completion | https://github.com/scop/bash-completion/archive/2.10.tar.gz | 2.9 | 2.10
-- [ ] bind | https://www.isc.org/downloads | 9.14.2 | not checked
+- [ ] bind | https://downloads.isc.org/isc/bind9/9.16.2/bind-9.16.2.tar.xz | 9.14.2 | 9.16.2
 - [ ] binutils | https://ftp.gnu.org/gnu/binutils//binutils-2.34.tar.xz | 2.33.1 | 2.34
-- [ ] bleachbit | https://www.bleachbit.org/download/source | 2.2 | not checked
-- [ ] boost | https://sourceforge.net/projects/boost/files/boost/ | 1.71.0 | not checked
+- [ ] bleachbit | https://download.bleachbit.org/bleachbit-3.0.tar.bz2 | 2.2 | 3.0
+- [ ] boost | https://downloads.sourceforge.net/project/boost/boost/1.72.0/boost_1_72_0.tar.bz2 | 1.71.0 | 1.72.0
 - [ ] brackets | https://github.com/adobe/brackets/archive//release-1.14.2.tar.gz | 1.14.1 | release-1.14.2
-- [ ] byobu | https://launchpad.net/byobu/trunk | 5.125 | not checked
+- [ ] byobu | https://launchpad.net/byobu/trunk/5.133/+download/byobu_5.133.orig.tar.gz | 5.125 | 5.133
 - [ ] cabal | https://www.haskell.org/cabal/release/ | 2.4.1.0-1 | not checked
 - [ ] c_ares | https://github.com/c-ares/c-ares/archive/cares-1_16_0.tar.gz | 1.15.0 | cares-1_16_0
 - [ ] cf | https://github.com/cloudfoundry/cli/archive/v6.50.0.tar.gz | 6.36.1 | v6.50.0
