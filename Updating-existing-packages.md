@@ -26,19 +26,17 @@ Package updates needed as of 2020-04-08:
 - [ ] boost | https://downloads.sourceforge.net/project/boost/boost/1.72.0/boost_1_72_0.tar.bz2 | 1.71.0 | 1.72.0
 - [ ] brackets | https://github.com/adobe/brackets/archive//release-1.14.2.tar.gz | 1.14.1 | release-1.14.2
 - [ ] byobu | https://launchpad.net/byobu/trunk/5.133/+download/byobu_5.133.orig.tar.gz | 5.125 | 5.133
-- [ ] cabal | https://www.haskell.org/cabal/release/ | 2.4.1.0-1 | not checked
 - [ ] c_ares | https://github.com/c-ares/c-ares/archive/cares-1_16_0.tar.gz | 1.15.0 | cares-1_16_0
 - [ ] cf | https://github.com/cloudfoundry/cli/archive/v6.50.0.tar.gz | 6.36.1 | v6.50.0
-- [ ] clamav | https://www.clamav.net/downloads/ | 0.100.0 | not checked
+- [ ] clamav | https://www.clamav.net/downloads/production/clamav-0.102.2.tar.gz | 0.100.0 | 0.102.2
 - [ ] clojure | https://github.com/clojure/clojure/archive/clojure-1.10.2-alpha1.tar.gz | 1.10.1.469 | clojure-1.10.2-alpha1
-- [ ] cmake | https://cmake.org/files | 3.16.3 | not checked
+- [x] cmake | https://cmake.org/files/v3.17/cmake-3.17.1.tar.gz | 3.16.3 | 3.17.1
 - [ ] codelite | https://github.com/eranif/codelite/archive//14.0.tar.gz | 13.0 | 14.0
 - [ ] codium | https://github.com/VSCodium/vscodium/archive/1.43.2.tar.gz | 1.43.1-1 | 1.43.2
-- [ ] cpustat | http://kernel.ubuntu.com/~cking/tarballs/cpustat | 0.02.10 | not checked
-- [ ] cras | https://chromium.googlesource.com/chromiumos/third_party/adhd | stabilize-12249.B | not checked
+- [ ] cras | https://chromium.googlesource.com/chromiumos/third_party/adhd/+archive/refs/heads/stabilize-12997.B.tar.gz | stabilize-12249.B | 12997.B
 - [ ] cronie | https://github.com/cronie-crond/cronie/archive/cronie-1.5.5.tar.gz | 1.5.2 | cronie-1.5.5
 - [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | v2.3.1
-- [ ] curl | https://curl.haxx.se/download | 7.67.0 | not checked
+- [ ] curl | https://curl.haxx.se/download/curl-7.69.1.tar.xz | 7.67.0 | 7.69.1
 - [ ] dart | https://github.com/dart-lang/sdk/archive/2.8.0-dev.20.0.tar.gz | 2.7.0 | 2.8.0-dev.20.0
 - [ ] datamash | https://ftpmirror.gnu.org/datamash/datamash- | 1.3 | 
 - [ ] dav1d | https://get.videolan.org/dav1d/ | 0.4.0 | not checked
