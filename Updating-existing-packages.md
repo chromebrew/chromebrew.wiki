@@ -4,18 +4,15 @@ Package updates needed as of 2020-04-08:
 
 - [ ] abcde | https://abcde.einval.com/download/abcde-2.9.3.tar.gz | 2.9.1 | 2.9.3
 - [ ] android_studio | https://redirector.gvt1.com/edgedl/android/studio/ide-zips/3.6.2.0/android-studio-ide-192.6308749-linux.tar.gz | 3.5.3.0 | 3.6.2.0
-- [ ] ansible | https://releases.ansible.com/ansible/ | 2.8.5 | not checked
-- [ ] ant | https://www.apache.org/dist/ant/binaries/ | 1.10.7 | not checked
+- [ ] ansible | https://releases.ansible.com/ansible/ansible-2.9.7.tar.gz | 2.8.5 | 2.9.7
 - [ ] arduino_ide | https://github.com/arduino/Arduino/archive/1.8.12.tar.gz | 1.8.10 | 1.8.12
-- [ ] armadillo | https://sourceforge.net/projects/arma/files/ | 9.600.5 | not checked
-- [ ] aspell | https://ftpmirror.gnu.org/aspell/aspell- | 0.60.8 | 
-- [ ] atk | https://download.gnome.org/sources/atk/ | 2.26.1 | not checked
-- [ ] atkmm | https://ftp.gnome.org/pub/gnome/sources/atkmm/ | 2.24.2 | not checked
+- [ ] armadillo | https://downloads.sourceforge.net/project/arma/armadillo-9.860.2.tar.xz | 9.600.5 | 9.860.2
+- [ ] atk | https://download.gnome.org/sources/atk/2.36/atk-2.36.0.tar.xz | 2.26.1 | 2.36.0
+- [ ] atkmm | https://ftp.gnome.org/pub/gnome/sources/atkmm/2.29/atkmm-2.29.1.tar.xz | 2.24.2 | 2.29.1
 - [ ] atom | https://github.com/atom/atom/archive//v1.46.0-beta0.tar.gz | 1.43.0 | v1.46.0-beta0
 - [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_2.tar.gz | 2.26.1 | AT_SPI2_ATK_2_34_2
 - [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_36_0.tar.gz | 2.26.1 | AT_SPI2_CORE_2_36_0
-- [ ] augeas | http://download.augeas.net/ | 1.12.0 | not checked
-- [ ] autoconf_archive | https://ftpmirror.gnu.org/autoconf-archive/autoconf_archive-archive | 2018.03.13 | archive
+- [ ] autoconf_archive | https://mirror.sergal.org/gnu/autoconf-archive/autoconf-archive-2019.01.06.tar.xz | 2018.03.13 | 2019.01.06
 - [ ] avocado | https://github.com/avocado-framework/avocado/archive/77.0.tar.gz | 67.0 | 77.0
 - [ ] aws | https://github.com/aws/aws-cli/archive/2.0.7.tar.gz | 1.17.13 | 2.0.7
 - [ ] az | https://github.com/Azure/azure-cli/archive/azure-cli-2.3.1.tar.gz | 2.0.46 | azure-cli-2.3.1
