@@ -114,7 +114,7 @@ Package updates needed as of 2020-04-08:
 - [ ] ipfs | https://github.com/ipfs/go-ipfs/archive/v0.5.0-rc1.tar.gz | 0.4.13 | v0.5.0-rc1
 - [ ] janet | https://github.com/janet-lang/janet/archive/v1.8.1.tar.gz | 1.7.0 | v1.8.1
 - [ ] jfrog | https://github.com/JFrogDev/jfrog-cli-go/archive/1.35.3.tar.gz | 1.23.1 | 1.35.3
-- [ ] jobscheduler | https://sourceforge.net/projects/jobscheduler/files/ | 1.12.3 | not checked
+- [ ] jobscheduler | https://downloads.sourceforge.net/project/jobscheduler/JobScheduler.1.13/JobScheduler.1.13.2/jobscheduler_unix_universal_agent.1.13.2.tar.gz | 1.12.3 | 1.13.2
 - [ ] jsoncpp | https://github.com/open-source-parsers/jsoncpp/archive/1.9.2.tar.gz | 1.8.4 | 1.9.2
 - [ ] julia | https://github.com/JuliaLang/julia/archive/v1.4.0.tar.gz | 1.3.1 | v1.4.0
 - [ ] kakoune | https://github.com/mawww/kakoune/archive//v2020.01.16.tar.gz | v2018.09.04 | v2020.01.16
