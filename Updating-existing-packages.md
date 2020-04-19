@@ -165,26 +165,25 @@ Package updates needed as of 2020-04-08:
 - [ ] lynis | https://github.com/CISOfy/lynis/archive/2.7.5.tar.gz | 2.5.7 | 2.7.5
 - [ ] mandb | http://download.savannah.gnu.org/releases/man-db/mandb-2.3.20.tar.gz | 2.9.0 | 2.3.20
 - [ ] manpages | https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/man-pages-5.06.tar.xz | 4.16 | 5.06
-- [ ] mate_calc | https://pub.mate-desktop.org/releases/1.25/mate-common-1.25.0.tar.xz | 1.21 | 1.25
-- [ ] mate_common | https://pub.mate-desktop.org/releases/1.25/mate-common-1.25.0.tar.xz | 1.20 | 1.25
-- [ ] mate_desktop | https://pub.mate-desktop.org/releases/1.25/mate-common-1.25.0.tar.xz | 1.20-0 | 1.25
-- [ ] maven | http://maven.apache.org/download.cgi | 3.5.2 | not checked
-- [ ] mcelog | https://git.kernel.org/pub/scm/utils/cpu/mce/mcelog.git/ | 165 | not checked
-- [ ] mediainfo | http://mediaarea.net/download/binary/mediainfo/ | 17.12 | not checked
-- [ ] memcached | https://memcached.org/downloads | 1.5.16 | not checked
-- [ ] mercurial | https://www.mercurial-scm.org/release | 4.2.2 | not checked
-- [ ] mesa | https://mesa.freedesktop.org/archive/ | 20.0.2 | not checked
+- [ ] mate_calc | https://pub.mate-desktop.org/releases/1.24/mate-calc-1.24.0.tar.xz | 1.21 | 1.24.0
+- [ ] mate_common | https://pub.mate-desktop.org/releases/1.24/mate-common-1.24.0.tar.xz | 1.20 | 1.24.0
+- [ ] mate_desktop | https://pub.mate-desktop.org/releases/1.24/mate-desktop-1.24.0.tar.xz | 1.20-0 | 1.24.0
+- [ ] maven | http://mirror.cogentco.com/pub/apache/maven/maven-3/3.6.3/binaries/apache-maven-3.6.3-bin.tar.gz | 3.5.2 | 3.6.3
+- [ ] mcelog | https://git.kernel.org/pub/scm/utils/cpu/mce/mcelog.git/snapshot/mcelog-168.tar.gz | 165 | 168
+- [ ] mediainfo | http://mediaarea.net/download/binary/mediainfo/20.03/MediaInfo_CLI_20.03_GNU_FromSource.tar.xz | 17.12 | 20.03
+- [ ] memcached | https://memcached.org/files/memcached-1.6.5.tar.gz | 1.5.16 | 1.6.5
+- [ ] mercurial | https://www.mercurial-scm.org/release/mercurial-5.3.1.tar.gz | 4.2.2 | 5.3.1
+- [ ] mesa | https://mesa.freedesktop.org/archive/mesa-20.0.4.tar.xz | 20.0.2 | 20.0.4
 - [ ] meson | https://github.com/mesonbuild/meson/archive/0.54.0.tar.gz | 0.53.0 | 0.54.0
 - [ ] metasploit | https://github.com/rapid7/metasploit-framework/archive/5.0.83.tar.gz | 4.16.19 | 5.0.83
-- [ ] mg | https://devio.us/~bcallah/mg | 20170917 | not checked
+- [ ] mg | https://github.com/troglobit/mg/releases/download/v3.3/mg-3.3.tar.gz | 20170917 | 3.3
 - [ ] micro | https://github.com/zyedidia/micro/archive/v2.0.2.tar.gz | 1.4.1 | v2.0.2
-- [ ] miniupnpc | http://miniupnp.free.fr/files | 2.1 | not checked
-- [ ] mksh | http://www.mirbsd.org/MirOS/dist/mir/mksh/ | 0.57 | not checked
-- [ ] mongodb | https://github.com/mongodb/mongo/archive/r4.0.18-rc0.tar.gz | 3.2.16-1 | r4.0.18-rc0
-- [ ] mono | http://download.mono-project.com/sources/mono | 5.10.1.47 | not checked
-- [ ] most | https://www.jedsoft.org/snapshots/ | pre5.1-21 | not checked
+- [ ] mksh | http://www.mirbsd.org/MirOS/dist/mir/mksh/mksh-R59.tgz | 0.57 | R59
+- [ ] mongodb | https://github.com/mongodb/mongo/archive/r4.2.6.tar.gz | 3.2.16-1 | 4.2.6
+- [ ] mono | http://download.mono-project.com/sources/mono/mono-6.8.0.105.tar.xz | 5.10.1.47 | 6.8.0.105
+- [ ] most | https://www.jedsoft.org/snapshots/most-pre5.2-2.tar.gz | pre5.1-21 | pre5.2-2
 - [ ] mpv | https://github.com/mpv-player/mpv/archive/v0.32.0.tar.gz | 0.30.0 | v0.32.0
-- [ ] mutt | http://ftp.mutt.org/pub/mutt | 1.9.2 | not checked
+- [ ] mutt | http://ftp.mutt.org/pub/mutt/mutt-1.13.5.tar.gz | 1.9.2 | 1.13.5
 - [ ] nano | https://www.nano-editor.org/dist | 4.4 | not checked
 - [ ] ncdc | https://dev.yorhel.nl/download | 1.20 | not checked
 - [ ] ncdu | https://dev.yorhel.nl/download | 1.12 | not checked
