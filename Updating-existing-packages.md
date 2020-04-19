@@ -127,7 +127,7 @@ Package updates needed as of 2020-04-08:
 - [ ] ldc | https://github.com/ldc-developers/ldc/archive/v1.21.0-beta1.tar.gz | 1.7.0 | v1.21.0-beta1
 - [ ] leiningen | https://github.com/technomancy/leiningen/archive/2.9.3.tar.gz | 2.9.1 | 2.9.3
 - [ ] libcdio | https://ftpmirror.gnu.org/libcdio//libcdio-2.1.0.tar.gz | 2.0.0 | 2.1.0
-- [ ] libcyrussasl | ftp://ftp.cyrusimap.org/cyrus-sasl/ | 2.1.27-1 | not checked
+- [ ] libcyrussasl | https://github.com/cyrusimap/cyrus-imapd/releases/download/cyrus-imapd-2.5.15/cyrus-imapd-2.5.15.tar.gz | 2.1.27-1 | 2.5.15
 - [ ] libde265 | https://github.com/strukturag/libde265/archive//v1.0.5.tar.gz | 1.0.3 | v1.0.5
 - [ ] libdmx | https://www.x.org/archive/individual/lib/libdmx-1.1.4.tar.bz2 | 1.1.3-0 | 1.1.4
 - [ ] libdrm | https://dri.freedesktop.org/libdrm/libdrm-2.4.101.tar.xz | 2.4.100 | 2.4.101
