@@ -126,49 +126,42 @@ Package updates needed as of 2020-04-08:
 - [ ] kubectl | https://github.com/kubernetes/kubernetes/archive/v1.19.0-alpha.1.tar.gz | 1.7.0 | v1.19.0-alpha.1
 - [ ] ldc | https://github.com/ldc-developers/ldc/archive/v1.21.0-beta1.tar.gz | 1.7.0 | v1.21.0-beta1
 - [ ] leiningen | https://github.com/technomancy/leiningen/archive/2.9.3.tar.gz | 2.9.1 | 2.9.3
-- [ ] libbsd | https://libbsd.freedesktop.org/releases | 0.10.0 | not checked
 - [ ] libcdio | https://ftpmirror.gnu.org/libcdio//libcdio-2.1.0.tar.gz | 2.0.0 | 2.1.0
 - [ ] libcyrussasl | ftp://ftp.cyrusimap.org/cyrus-sasl/ | 2.1.27-1 | not checked
 - [ ] libde265 | https://github.com/strukturag/libde265/archive//v1.0.5.tar.gz | 1.0.3 | v1.0.5
-- [ ] libdmx | https://www.x.org/archive/individual/lib/ | 1.1.3-0 | not checked
-- [ ] libdrm | https://dri.freedesktop.org/libdrm | 2.4.100 | not checked
-- [ ] libdvdnav | http://get.videolan.org/libdvdnav/ | 6.0.0 | not checked
-- [ ] libdvdread | https://get.videolan.org/libdvdread/ | 6.0.1 | not checked
-- [ ] libedit | http://thrysoee.dk/editline | 3.1-0 | not checked
+- [ ] libdmx | https://www.x.org/archive/individual/lib/libdmx-1.1.4.tar.bz2 | 1.1.3-0 | 1.1.4
+- [ ] libdrm | https://dri.freedesktop.org/libdrm/libdrm-2.4.101.tar.xz | 2.4.100 | 2.4.101
+- [ ] libdvdnav | http://get.videolan.org/libdvdnav/6.1.0/libdvdnav-6.1.0.tar.bz2 | 6.0.0 | 6.1.0
+- [ ] libdvdread | https://get.videolan.org/libdvdread/6.1.1/libdvdread-6.1.1.tar.bz2 | 6.0.1 | 6.1.1
+- [ ] libedit | http://thrysoee.dk/editline/libedit-20191231-3.1.tar.gz | 3.1-0 | 20191231-3.1
 - [ ] libepoxy | https://github.com/anholt/libepoxy/archive/1.5.4.tar.gz | 1.4.3 | 1.5.4
-- [ ] libevdev | https://www.freedesktop.org/software/libevdev/ | 1.5.9-0 | not checked
-- [ ] libfilezilla | https://download.filezilla-project.org/libfilezilla/ | 0.19.3 | not checked
-- [ ] libgcrypt | https://www.gnupg.org/ftp/gcrypt/libgcrypt | 1.8.5 | not checked
+- [ ] libevdev | https://www.freedesktop.org/software/libevdev/libevdev-1.9.0.tar.xz | 1.5.9-0 | 1.9.0
+- [ ] libfilezilla | https://download.filezilla-project.org/libfilezilla/libfilezilla-0.20.2.tar.bz2 | 0.19.3 | 0.20.2
 - [ ] libgit2 | https://github.com/libgit2/libgit2/archive/v1.0.0.tar.gz | 0.28.2 | v1.0.0
-- [ ] libgnomecanvas | https://ftp.gnome.org/pub/GNOME/sources/libgnomecanvas/ | 2.30.3 | not checked
-- [ ] libgpgerror | https://www.gnupg.org/ftp/gcrypt/libgpg-error/ | 1.37 | not checked
 - [ ] libgphoto | https://github.com/gphoto/libgphoto2/archive/v2.5.24.tar.gz | 2.5.23 | v2.5.24
-- [ ] libgsf | https://ftp.gnome.org/pub/gnome/sources/libgsf/ | 1.14.44 | not checked
+- [ ] libgsf | https://ftp.gnome.org/pub/gnome/sources/libgsf/1.14/libgsf-1.14.47.tar.xz | 1.14.44 | 1.14.47
 - [ ] libidn2 | https://ftpmirror.gnu.org/libidn//libidn2-2.3.0.tar.lz | 2.0.5 | 2.3.0
-- [ ] libinput | https://www.freedesktop.org/software/libinput/ | 1.10.2 | not checked
-- [ ] libnftnl | https://netfilter.org/projects/libnftnl/files/ | 1.1.1 | not checked
+- [ ] libinput | https://www.freedesktop.org/software/libinput/libinput-1.15.5.tar.xz | 1.10.2 | 1.15.5
+- [ ] libnftnl | https://netfilter.org/projects/libnftnl/files/libnftnl-1.1.6.tar.bz2 | 1.1.1 | 1.1.6
 - [ ] libnghttp2 | https://github.com/nghttp2/nghttp2/archive//v1.40.0.tar.gz | 1.38.0 | v1.40.0
 - [ ] libpsl | https://github.com/rockdaboot/libpsl/archive/libpsl-0.21.0.tar.gz | 0.20.2 | libpsl-0.21.0
-- [ ] libressl | https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/ | 3.0.2 | not checked
-- [ ] librsvg | https://download.gnome.org/sources/librsvg/ | 2.42.3 | not checked
-- [ ] libsigcplusplus3 | http://ftp.gnome.org/pub/GNOME/sources/libsigc++/ | 2.99.11 | not checked
-- [ ] libsigcplusplus | http://ftp.gnome.org/pub/GNOME/sources/libsigc++/ | 2.10.0 | not checked
-- [ ] libsoup | https://ftp.gnome.org/pub/GNOME/sources/libsoup | 2.63.90 | not checked
-- [ ] libspng | https://gitlab.com/randy408/libspng/-/releases | 0.5.0 | not checked
-- [ ] libssh | https://www.libssh.org/files/ | 0.8.1 | not checked
+- [ ] libressl | https://ftp.openbsd.org/pub/OpenBSD/LibreSSL/libressl-3.1.0.tar.gz | 3.0.2 | 3.1.0
+- [ ] librsvg | https://download.gnome.org/sources/librsvg/2.48/librsvg-2.48.3.tar.xz | 2.42.3 | 2.48.3
+- [ ] libsigcplusplus3 | http://ftp.gnome.org/pub/GNOME/sources/libsigc++/3.0/libsigc++-3.0.3.tar.xz | 2.99.11 | 3.0.3
+- [ ] libsigcplusplus | http://ftp.gnome.org/pub/GNOME/sources/libsigc++/2.10/libsigc++-2.10.3.tar.xz | 2.10.0 | 2.10.3
+- [ ] libsoup | https://ftp.acc.umu.se/pub/GNOME/sources/libsoup/2.70/libsoup-2.70.0.tar.xz | 2.63.90 | 2.70.0
+- [ ] libssh | https://www.libssh.org/files/0.9/libssh-0.9.4.tar.xz | 0.8.1 | 0.9.4
 - [ ] libstrophe | https://github.com/strophe/libstrophe/archive/0.9.3.tar.gz | 0.9.2 | 0.9.3
-- [ ] libunbound | https://www.unbound.net/downloads | 1.9.4 | not checked
-- [ ] libunistring | http://ftp.gnu.org/gnu/libunistring/libunistring-0.9.tar.gz | 0.9.10 | 0.9
-- [ ] libuv | https://dist.libuv.org/dist | 1.33.1 | not checked
+- [ ] libunbound | https://nlnetlabs.nl/downloads/unbound/unbound-1.10.0.tar.gz | 1.9.4 | 1.10.0
+- [ ] libuv | https://dist.libuv.org/dist/v1.36.0/libuv-v1.36.0.tar.gz | 1.33.1 | 1.36.0
 - [ ] libva | https://github.com/intel/libva/archive/2.7.0.tar.gz | 2.6.1 | 2.7.0
-- [ ] libwebp | https://chromium.googlesource.com/webm/libwebp | 0.6.1-1 | not checked
-- [ ] libx264 | http://ftp.videolan.org/pub/videolan/x264/snapshots | 20191217-2245-stable | not checked
-- [ ] libx265 | https://bitbucket.org/multicoreware/x265/downloads | 2.6 | not checked
-- [ ] libxml2 | https://gitlab.gnome.org/GNOME/libxml2/tags | 2.9.9 | not checked
+- [ ] libwebp | https://chromium.googlesource.com/webm/libwebp/+archive/d7844e9762b61c9638c263657bd49e1690184832.tar.gz | 0.6.1-1 | 1.1.0
+- [ ] libx265 | https://bitbucket.org/multicoreware/x265/downloads/x265_3.3.tar.gz | 2.6 | 3.3
+- [ ] libxml2 | https://gitlab.gnome.org/GNOME/libxml2/-/archive/v2.9.10/libxml2-v2.9.10.tar.bz2 | 2.9.9 | 2.9.10
 - [ ] linux_sources | https://www.kernel.org/pub/linux/kernel/v4.x/ | 4.14 | not checked
-- [ ] live555 | http://www.live555.com/liveMedia/public/ | 2019.08.28 | not checked
-- [ ] log4cplus | https://sourceforge.net/projects/log4cplus/files/log4cplus-stable/ | 1.2.1-rc2 | not checked
-- [ ] lvm2 | http://sources.redhat.com/pub/lvm2/releases | 2.02.176 | not checked
+- [ ] live555 | http://www.live555.com/liveMedia/public/live.2020.04.12.tar.gz | 2019.08.28 | 2020.04.12
+- [ ] log4cplus | https://downloads.sourceforge.net/project/log4cplus/log4cplus-stable/2.0.5/log4cplus-2.0.5.tar.xz | 1.2.1-rc2 | 2.0.5
+- [ ] lvm2 | https://www.sourceware.org/pub/lvm2/releases/LVM2.2.03.09.tgz | 2.02.176 | 2.03.09
 - [ ] lynis | https://github.com/CISOfy/lynis/archive/2.7.5.tar.gz | 2.5.7 | 2.7.5
 - [ ] mandb | http://download.savannah.gnu.org/releases/man-db/mandb-2.3.20.tar.gz | 2.9.0 | 2.3.20
 - [ ] manpages | https://www.kernel.org/pub/linux/docs/man-pages | 4.16 | not checked
