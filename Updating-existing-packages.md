@@ -106,10 +106,10 @@ Package updates needed as of 2020-04-08:
 - [ ] hplip | https://downloads.sourceforge.net/project/hplip/hplip/3.20.3/hplip-3.20.3.tar.gz | 3.20.2 | 3.20.3
 - [ ] hub | https://github.com/github/hub/archive/v2.14.2.tar.gz | 2.4.0 | v2.14.2
 - [ ] hugo | https://github.com/gohugoio/hugo/archive//v0.68.3.tar.gz | 0.68.1 | v0.68.3
-- [ ] icu4c | http://download.icu-project.org/files/icu4c | 62.1 | not checked
-- [ ] idea | https://www.jetbrains.com/idea/download/other.html | 2019.3.2 | not checked
-- [ ] imagemagick | https://www.imagemagick.org/download/releases | 6.9.10-79-7.0.9-9 | not checked
-- [ ] inkscape | https://inkscape.org/release/ | 0.92.3 | not checked
+- [ ] icu4c | https://github.com/unicode-org/icu/releases/download/release-66-1/icu4c-66_1-src.tgz | 62.1 | 66.1
+- [ ] idea | https://download.jetbrains.com/idea/ideaIC-2020.1.tar.gz | 2019.3.2 | 2020.1
+- [ ] imagemagick | https://www.imagemagick.org/download/releases/ImageMagick-6.9.11-6.tar.gz https://www.imagemagick.org/download/releases/ImageMagick-7.0.10-6.tar.gz | 6.9.10-79-7.0.9-9 | 6.9.11-6-7.0.10-6
+- [ ] inkscape | https://inkscape.org/gallery/item/18051/inkscape-0.92.5.tar.bz2 | 0.92.3 | 0.92.5
 - [ ] inxi | https://github.com/smxi/inxi/archive/3.0.38-1.tar.gz | 811a19 | 3.0.38-1
 - [ ] ipfs | https://github.com/ipfs/go-ipfs/archive/v0.5.0-rc1.tar.gz | 0.4.13 | v0.5.0-rc1
 - [ ] janet | https://github.com/janet-lang/janet/archive/v1.8.1.tar.gz | 1.7.0 | v1.8.1
