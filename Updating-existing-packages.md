@@ -100,10 +100,10 @@ Package updates needed as of 2020-04-08:
 - [ ] gtkmm3 | https://ftp.gnome.org/pub/gnome/sources/gtkmm/3.24/gtkmm-3.24.2.tar.xz | 3.22.2 | 3.24.2
 - [ ] gtkvte | https://ftp.gnome.org/pub/gnome/sources/vte/0.60/vte-0.60.1.tar.xz | 0.48.3 | 0.60.1
 - [ ] gucharmap | https://download.gnome.org/sources/gucharmap/12.0/gucharmap-12.0.1.tar.xz | 10.0.4 | 12.0.1
-- [ ] health_check | http://kernel.ubuntu.com/~cking/tarballs/health-check/ | 0.02.08 | not checked
+- [ ] health_check | https://kernel.ubuntu.com/~cking/tarballs/health-check/health-check-0.03.06.tar.gz | 0.02.08 | 0.03.06
 - [ ] heroku | https://github.com/heroku/cli/archive/v7.39.2.tar.gz | 7.33.3 | v7.39.2
-- [ ] homebank | http://homebank.free.fr/public/ | 5.2.4 | not checked
-- [ ] hplip | https://sourceforge.net/projects/hplip/files/hplip/ | 3.20.2 | not checked
+- [ ] homebank | http://homebank.free.fr/public/homebank-5.4.tar.gz | 5.2.4 | 5.4
+- [ ] hplip | https://downloads.sourceforge.net/project/hplip/hplip/3.20.3/hplip-3.20.3.tar.gz | 3.20.2 | 3.20.3
 - [ ] hub | https://github.com/github/hub/archive/v2.14.2.tar.gz | 2.4.0 | v2.14.2
 - [ ] hugo | https://github.com/gohugoio/hugo/archive//v0.68.3.tar.gz | 0.68.1 | v0.68.3
 - [ ] icu4c | http://download.icu-project.org/files/icu4c | 62.1 | not checked
