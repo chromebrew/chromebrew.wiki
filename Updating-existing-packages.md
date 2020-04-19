@@ -164,10 +164,10 @@ Package updates needed as of 2020-04-08:
 - [ ] lvm2 | https://www.sourceware.org/pub/lvm2/releases/LVM2.2.03.09.tgz | 2.02.176 | 2.03.09
 - [ ] lynis | https://github.com/CISOfy/lynis/archive/2.7.5.tar.gz | 2.5.7 | 2.7.5
 - [ ] mandb | http://download.savannah.gnu.org/releases/man-db/mandb-2.3.20.tar.gz | 2.9.0 | 2.3.20
-- [ ] manpages | https://www.kernel.org/pub/linux/docs/man-pages | 4.16 | not checked
-- [ ] mate_calc | https://pub.mate-desktop.org/releases/ | 1.21 | not checked
-- [ ] mate_common | https://pub.mate-desktop.org/releases/ | 1.20 | not checked
-- [ ] mate_desktop | https://pub.mate-desktop.org/releases/ | 1.20-0 | not checked
+- [ ] manpages | https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/man-pages-5.06.tar.xz | 4.16 | 5.06
+- [ ] mate_calc | https://pub.mate-desktop.org/releases/1.25/mate-common-1.25.0.tar.xz | 1.21 | 1.25
+- [ ] mate_common | https://pub.mate-desktop.org/releases/1.25/mate-common-1.25.0.tar.xz | 1.20 | 1.25
+- [ ] mate_desktop | https://pub.mate-desktop.org/releases/1.25/mate-common-1.25.0.tar.xz | 1.20-0 | 1.25
 - [ ] maven | http://maven.apache.org/download.cgi | 3.5.2 | not checked
 - [ ] mcelog | https://git.kernel.org/pub/scm/utils/cpu/mce/mcelog.git/ | 165 | not checked
 - [ ] mediainfo | http://mediaarea.net/download/binary/mediainfo/ | 17.12 | not checked
