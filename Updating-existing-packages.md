@@ -239,11 +239,11 @@ Package updates needed as of 2020-04-08:
 - [ ] qttools | http://download.qt.io/official_releases/qt/5.14/5.14.2/submodules/qttools-everywhere-src-5.14.2.tar.xz | 5.12.3 | 5.14.2
 - [ ] qtx11extras | http://download.qt.io/official_releases/qt/5.14/5.14.2/submodules/qtx11extras-everywhere-src-5.14.2.tar.xz | 5.12.3-1 | 5.14.2
 - [ ] quakespasm | https://downloads.sourceforge.net/project/quakespasm/Source/quakespasm-0.93.2.tgz | 0.93.1-1 | 0.93.2
-- [ ] radare2 | https://github.com/radare/radare2/archive/continuous.tar.gz | 2.4.0 | continuous
-- [ ] redis | http://download.redis.io/releases | 4.0.6 | not checked
+- [ ] radare2 | https://github.com/radareorg/radare2/archive/4.4.0.tar.gz | 2.4.0 | 4.4.0
+- [ ] redis | http://download.redis.io/releases/redis-5.0.9.tar.gz | 4.0.6 | 5.0.9
 - [ ] rhino | https://github.com/mozilla/rhino/archive/Rhino1_7_12_Release.tar.gz | 1.7.10 | Rhino1_7_12_Release
-- [ ] r | https://cran.r-project.org/src/base/R-3/ | 3.6.1 | not checked
-- [ ] ruby | http://cache.ruby-lang.org/pub/ruby | 2.5.3 | not checked
+- [ ] r | https://cran.r-project.org/src/base/R-3/R-3.6.3.tar.gz | 3.6.1 | 3.6.3
+- [ ] ruby | https://cache.ruby-lang.org/pub/ruby/2.7/ruby-2.7.1.tar.gz | 2.5.3 | 2.7.1
 - [ ] rust | https://github.com/rust-lang/rust/archive/1.42.0.tar.gz | 1.36.0 | 1.42.0
 - [ ] sbcl | https://sourceforge.net/projects/sbcl/files/sbcl/ | 1.5.3 | not checked
 - [ ] sbt | https://github.com/sbt/sbt/archive/v1.3.9.tar.gz | 0.13.15 | v1.3.9
