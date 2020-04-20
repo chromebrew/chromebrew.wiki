@@ -245,30 +245,26 @@ Package updates needed as of 2020-04-08:
 - [ ] r | https://cran.r-project.org/src/base/R-3/R-3.6.3.tar.gz | 3.6.1 | 3.6.3
 - [ ] ruby | https://cache.ruby-lang.org/pub/ruby/2.7/ruby-2.7.1.tar.gz | 2.5.3 | 2.7.1
 - [ ] rust | https://github.com/rust-lang/rust/archive/1.42.0.tar.gz | 1.36.0 | 1.42.0
-- [ ] sbcl | https://sourceforge.net/projects/sbcl/files/sbcl/ | 1.5.3 | not checked
+- [ ] sbcl | https://downloads.sourceforge.net/project/sbcl/sbcl/2.0.3/sbcl-2.0.3-source.tar.bz2 | 1.5.3 | 2.0.3
 - [ ] sbt | https://github.com/sbt/sbt/archive/v1.3.9.tar.gz | 0.13.15 | v1.3.9
-- [ ] scite | https://www.scintilla.org/SciTEDownload.html | 4.2.0 | not checked
-- [ ] sdl2_image | https://www.libsdl.org/projects/SDL_image/release/ | 2.0.4 | not checked
+- [ ] scite | https://www.scintilla.org/scite432.tgz | 4.2.0 | 4.3.2
+- [ ] sdl2_image | https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5.tar.gz | 2.0.4 | 2.0.5
 - [ ] sejda_console | https://github.com/torakiki/sejda/archive/v4.0.7.tar.gz | 3.2.46 | v4.0.7
 - [ ] setuptools | https://github.com/pypa/setuptools/archive/v46.1.3.tar.gz | 46.1.3 | v46.1.3
-- [ ] sfk | https://sourceforge.net/projects/swissfileknife/files/1-swissfileknife | 1.8.7 | not checked
-- [ ] sg3_utils | http://sg.danny.cz/sg/p/ | 1.44 | not checked
-- [ ] skype | https://www.skype.com/en/get-skype/ | 8.56.0.103 | not checked
-- [ ] slang | http://www.jedsoft.org/releases/slang | 2.3.2 | not checked
+- [ ] sfk | https://downloads.sourceforge.net/project/swissfileknife/1-swissfileknife/1.9.6.2/sfk-1.9.6.tar.gz | 1.8.7 | 1.9.6.2
+- [ ] sg3_utils | http://sg.danny.cz/sg/p/sg3_utils-1.45.tar.xz | 1.44 | 1.45
+- [ ] skype | https://go.skype.com/skypeforlinux-64.deb | 8.56.0.103 | 8.59.0.77
 - [ ] sleuthkit | https://github.com/sleuthkit/sleuthkit/archive/sleuthkit-4.8.0-fixed.tar.gz | 4.6.0 | sleuthkit-4.8.0-fixed
-- [ ] sluice | http://kernel.ubuntu.com/~cking/tarballs/sluice | 0.02.08 | not checked
-- [ ] smemstat | http://kernel.ubuntu.com/~cking/tarballs/smemstat | 0.02.07 | not checked
+- [ ] sluice | https://kernel.ubuntu.com/~cking/tarballs/sluice/sluice-0.02.11.tar.gz | 0.02.08 | 0.02.11
 - [ ] snappy | https://github.com/google/snappy/archive/1.1.8.tar.gz | 1.1.7 | 1.1.8
-- [ ] sphinx | https://github.com/sphinx-doc/sphinx/archive/2.x.tar.gz | 2.4.4 | 2.x
-- [ ] sqlite | https://www.sqlite.org | 3.29.0 | not checked
+- [ ] sphinx | https://github.com/sphinx-doc/sphinx/archive/v3.0.2.tar.gz | 2.4.4 | 3.0.2
+- [ ] sqlite | https://www.sqlite.org/2020/sqlite-autoconf-3310100.tar.gz | 3.29.0 | 3.31.1
 - [ ] sshcode | https://github.com/cdr/sshcode/archive/v0.10.0.tar.gz | 0.8.0 | v0.10.0
 - [ ] sshrc | https://github.com/Russell91/sshrc/archive/Not Found.tar.gz | 0.6.1 | Not Found
 - [ ] stack | https://github.com/commercialhaskell/stack/archive/v2.3.0.1.tar.gz | 2.1.3 | v2.3.0.1
-- [ ] stressng | http://kernel.ubuntu.com/~cking/tarballs/stress-ng | 0.09.59 | not checked
-- [ ] stunnel | https://www.stunnel.org/downloads.html | 5.42 | not checked
-- [ ] sublime_merge | https://www.sublimemerge.com/download | Build 1119 | not checked
-- [ ] sublime_text | https://www.sublimetext.com/3 | 3.2.2 | not checked
-- [ ] syncthing | https://github.com/syncthing/syncthing/archive/v1.4.2-rc.1.tar.gz | 0.14.41 | v1.4.2-rc.1
+- [ ] stressng | https://kernel.ubuntu.com/~cking/tarballs/stress-ng/stress-ng-0.11.07.tar.xz | 0.09.59 | 0.11.07
+- [ ] stunnel | https://www.stunnel.org/downloads/stunnel-5.56.tar.gz | 5.42 | 5.56
+- [ ] syncthing | https://github.com/syncthing/syncthing/archive/v1.4.2.tar.gz | 0.14.41 | v1.4.2
 - [ ] sysstat | https://github.com/sysstat/sysstat/archive/v12.3.1.tar.gz | 12.1.5 | v12.3.1
 - [ ] tcl | https://sourceforge.net/projects/tcl/files/Tcl/ | 8.6.10 | not checked
 - [ ] tdb | https://www.samba.org/ftp/tdb/ | 1.4.2 | not checked
