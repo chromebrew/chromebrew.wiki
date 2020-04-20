@@ -281,19 +281,14 @@ Package updates needed as of 2020-04-08:
 - [ ] vim | https://github.com/vim/vim/archive/v8.2.0529.tar.gz | 8.2.0346 | v8.2.0529
 - [ ] vim_runtime | https://github.com/vim/vim/archive/v8.2.0529.tar.gz | 8.2.0346 | v8.2.0529
 - [ ] waf | https://github.com/waf-project/waf/archive/waf-2.0.8.tar.gz | 1.9.13 | waf-2.0.8
-- [ ] wayland | https://wayland.freedesktop.org/releases.html | 1.18.0 | not checked
-- [ ] wayland_protocols | https://wayland.freedesktop.org/releases.html | 1.20 | not checked
-- [ ] weechat | https://weechat.org/files/src/ | 2.1 | not checked
+- [ ] weechat | https://weechat.org/files/src/weechat-2.8.tar.xz | 2.1 | 2.8
 - [ ] weston | https://github.com/wayland-project/weston/archive//8.0.0.tar.gz | 4.0.0 | 8.0.0
 - [ ] whois | https://github.com/rfc1036/whois/archive/v5.5.6.tar.gz | 5.5.2 | v5.5.6
-- [ ] wine | https://dl.winehq.org/wine/source | 5.1 | not checked
-- [ ] wing | https://wingware.com/pub/wing-personal/ | 7.2.1.0 | not checked
-- [ ] wl_clipboard | https://github.com/bugaevc/wl-clipboard/archive//v2.0.0.tar.gz | 2.0.0 | v2.0.0
-- [ ] xauth | https://www.x.org/releases/individual/app/ | 1.0.10 | not checked
-- [ ] xkeyboard_config | https://www.x.org/releases/individual/data/xkeyboard-config/ | 2.29 | not checked
-- [ ] xorg_server | https://www.x.org/releases/individual/xserver/ | 1.20.7 | not checked
-- [ ] xscreensaver | https://www.jwz.org/xscreensaver/download.html | 5.40 | not checked
-- [ ] xterm | https://invisible-mirror.net/archives/xterm/ | 341-1 | not checked
+- [ ] wine | https://dl.winehq.org/wine/source/5.x/wine-5.6.tar.xz | 5.1 | 5.6
+- [ ] wing | https://wingware.com/pub/wing-personal/7.2.2.0/wing-personal-7.2.2.0-linux-x64.tar.bz2 | 7.2.1.0 | 7.2.2.0
+- [ ] xorg_server | https://www.x.org/releases/individual/xserver/xorg-server-1.20.8.tar.bz2 | 1.20.7 | 1.20.8
+- [ ] xscreensaver | https://www.jwz.org/xscreensaver/xscreensaver-5.44.tar.gz | 5.40 | 5.44
+- [ ] xterm | https://invisible-mirror.net/archives/xterm/xterm-353.tgz | 341-1 | 353
 - [ ] yamllint | https://github.com/adrienverge/yamllint/archive/v1.21.0.tar.gz | 1.11.1 | v1.21.0
 - [ ] youtubedl | https://github.com/rg3/youtube-dl/archive/2020.03.24.tar.gz | 2019.10.29 | 2020.03.24
 - [ ] zstd | https://github.com/facebook/zstd/archive/v1.4.4.tar.gz | 1.3.4 | v1.4.4
