@@ -229,16 +229,16 @@ Package updates needed as of 2020-04-08:
 - [ ] pycharm | https://download.jetbrains.com/python/pycharm-community-anaconda-2020.1.tar.gz | 2019.3.3 | 2020.1
 - [ ] pygobject | https://gitlab.gnome.org/GNOME/pygobject/-/archive/3.36.0/pygobject-3.36.0.tar.bz2 | 3.28.3 | 3.36.0
 - [x] python | https://www.python.org/ftp/python/3.8.2/Python-3.8.2.tgz | 3.8.2
-- [ ] qemu | https://download.qemu.org | 3.1.0 | not checked
+- [ ] qemu | https://download.qemu.org/qemu-4.2.0.tar.xz | 3.1.0 | 4.2.0
 - [ ] qpdf | https://github.com/qpdf/qpdf/archive/release-qpdf-10.0.0.tar.gz | 7.1.1 | release-qpdf-10.0.0
-- [ ] qtbase | http://download.qt.io/official_releases/qt/ | 5.12.3 | not checked
-- [ ] qtcreator | http://download.qt.io/official_releases/qt/ | 4.9.1 | not checked
-- [ ] qtdeclarative | http://download.qt.io/official_releases/qt/ | 5.12.3 | not checked
+- [ ] qtbase | http://download.qt.io/official_releases/qt/5.14/5.14.2/single/qt-everywhere-src-5.14.2.tar.xz | 5.12.3 | 5.14.2
+- [ ] qtcreator | http://download.qt.io/official_releases/qtcreator/4.11/4.11.2/qt-creator-opensource-linux-x86_64-4.11.2.run | 4.9.1 | 4.11.2
+- [ ] qtdeclarative | http://download.qt.io/official_releases/qt/5.14/5.14.2/submodules/qtdeclarative-everywhere-src-5.14.2.tar.xz | 5.12.3 | 5.14.2
 - [ ] qtfm | https://github.com/rodlie/qtfm/archive/6.2.0.tar.gz | 6.1.9 | 6.2.0
-- [ ] qtsvg | http://download.qt.io/official_releases/qt/ | 5.12.3-1 | not checked
-- [ ] qttools | http://download.qt.io/official_releases/qt/ | 5.12.3 | not checked
-- [ ] qtx11extras | http://download.qt.io/official_releases/qt/ | 5.12.3-1 | not checked
-- [ ] quakespasm | https://sourceforge.net/projects/quakespasm/files/Source/ | 0.93.1-1 | not checked
+- [ ] qtsvg | http://download.qt.io/official_releases/qt/5.14/5.14.2/submodules/qtsvg-everywhere-src-5.14.2.tar.xz | 5.12.3-1 | 5.14.2
+- [ ] qttools | http://download.qt.io/official_releases/qt/5.14/5.14.2/submodules/qttools-everywhere-src-5.14.2.tar.xz | 5.12.3 | 5.14.2
+- [ ] qtx11extras | http://download.qt.io/official_releases/qt/5.14/5.14.2/submodules/qtx11extras-everywhere-src-5.14.2.tar.xz | 5.12.3-1 | 5.14.2
+- [ ] quakespasm | https://downloads.sourceforge.net/project/quakespasm/Source/quakespasm-0.93.2.tgz | 0.93.1-1 | 0.93.2
 - [ ] radare2 | https://github.com/radare/radare2/archive/continuous.tar.gz | 2.4.0 | continuous
 - [ ] redis | http://download.redis.io/releases | 4.0.6 | not checked
 - [ ] rhino | https://github.com/mozilla/rhino/archive/Rhino1_7_12_Release.tar.gz | 1.7.10 | Rhino1_7_12_Release
