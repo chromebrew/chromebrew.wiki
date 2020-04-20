@@ -205,33 +205,30 @@ Package updates needed as of 2020-04-08:
 - [ ] opera | https://get.geo.opera.com/pub/opera/desktop/67.0.3575.97/linux/opera-stable_67.0.3575.97_amd64.deb | 66.0.3515.103 | 67.0.3575.97
 - [ ] owl | https://github.com/aoh/owl-lisp/archive/v0.1.16.tar.gz | 0.1.14 | v0.1.16
 - [ ] p11kit | https://github.com/p11-glue/p11-kit/archive/0.23.20.tar.gz | 0.23.18.1 | 0.23.20
-- [ ] packer | https://releases.hashicorp.com/packer/ | 1.4.4 | not checked
-- [ ] pagein | http://kernel.ubuntu.com/~cking/tarballs/pagein | 0.00.05 | not checked
-- [ ] pagemon | http://kernel.ubuntu.com/~cking/tarballs/pagemon | 0.01.10 | not checked
+- [ ] packer | https://releases.hashicorp.com/packer/1.5.5/packer_1.5.5_linux_arm64.zip | 1.4.4 | 1.5.5
+- [ ] pagein | https://kernel.ubuntu.com/~cking/tarballs/pagein/pagein-0.01.04.tar.gz | 0.00.05 | 0.01.04
+- [ ] pagemon | https://kernel.ubuntu.com/~cking/tarballs/pagemon/pagemon-0.01.19.tar.xz | 0.01.10 | 0.01.19
 - [ ] pandoc | https://github.com/jgm/pandoc/archive//2.9.2.1.tar.gz | 2.7.3 | 2.9.2.1
-- [ ] pango | https://ftp.gnome.org/pub/gnome/sources/pango | 1.44.7 | not checked
-- [ ] pass | https://git.zx2c4.com/password-store | 1.7.1-1 | not checked
-- [ ] pciutils | https://www.kernel.org/pub/software/utils/pciutils | 3.6.2 | not checked
-- [ ] pdfgrep | https://pdfgrep.org/download.html | 2.0.1-1 | not checked
-- [ ] percona_boost | https://sourceforge.net/projects/boost/files/boost/ | 1.59.0 | not checked
-- [ ] percona_server | https://www.percona.com/downloads/Percona-Server-LATEST/ | 5.7.20-19 | not checked
-- [ ] percona_toolkit | https://www.percona.com/downloads/percona-toolkit/ | 3.0.7 | not checked
-- [ ] perf | https://www.kernel.org/pub/linux/kernel/v4.x/ | 4.14 | not checked
-- [ ] perl | http://www.cpan.org/src | 5.30.1 | not checked
+- [ ] pass | https://git.zx2c4.com/password-store/snapshot/password-store-1.7.3.tar.xz | 1.7.1-1 | 1.7.3
+- [ ] pciutils | https://mirrors.edge.kernel.org/pub/software/utils/pciutils/pciutils-3.6.4.tar.xz | 3.6.2 | 3.6.4
+- [ ] pdfgrep | https://pdfgrep.org/download/pdfgrep-2.1.2.tar.gz | 2.0.1-1 | 2.1.2
+- [ ] percona_boost | https://downloads.sourceforge.net/project/boost/boost/1.72.0/boost_1_72_0.tar.bz2 | 1.59.0 | 1.72.0
+- [ ] percona_server | https://www.percona.com/downloads/Percona-Server-LATEST/Percona-Server-8.0.19-10/source/tarball/percona-server-8.0.19-10.tar.gz | 5.7.20-19 | 8.0.19-10
+- [ ] percona_toolkit | https://www.percona.com/downloads/percona-toolkit/3.1.0/source/debian/percona-toolkit_3.1.0-2.tar.gz | 3.0.7 | 3.1.0-2
+- [ ] perf | https://www.kernel.org/pub/linux/kernel/v4.x/ | 4.14
+- [ ] perl | https://www.cpan.org/src/5.0/perl-5.30.2.tar.gz | 5.30.1 | 5.30.2
 - [ ] phive | https://github.com/phar-io/phive/archive/0.13.2.tar.gz | 0.9.0 | 0.13.2
-- [ ] php | https://php.net/distributions | 5.6.40-7.4.4 | not checked
+- [ ] php | https://php.net/distributions | 5.6.40-7.4.4 | 5.6.40-7.4.5
 - [ ] platformsh | https://github.com/platformsh/platformsh-cli/archive/v3.53.1.tar.gz | 3.52.2 | v3.53.1
 - [ ] pmd | https://github.com/pmd/pmd/archive/pmd_releases/6.22.0.tar.gz | 5.8.1 | pmd_releases/6.22.0
-- [ ] poppler_data | https://poppler.freedesktop.org | 0.4.9 | not checked
-- [ ] poppler | https://poppler.freedesktop.org | 0.86.1 | not checked
-- [ ] postgres | https://ftp.postgresql.org/pub/source | 9.6.16 | not checked
-- [ ] powerstat | http://kernel.ubuntu.com/~cking/tarballs/powerstat | 0.02.22 | not checked
+- [ ] poppler | https://poppler.freedesktop.org/poppler-0.87.0.tar.xz | 0.86.1 | 0.87.0
+- [ ] postgres | https://ftp.postgresql.org/pub/source/v12.2/postgresql-12.2.tar.bz2 | 9.6.16 | 12.2
 - [ ] progress | https://github.com/Xfennec/progress/archive/v0.14.tar.gz | 0.13.1 | v0.14
 - [ ] protobuf | https://github.com/google/protobuf/archive/v3.11.4.tar.gz | 3.9.2 | v3.11.4
-- [ ] pulseaudio | https://freedesktop.org/software/pulseaudio/releases | 13.0-1 | not checked
-- [ ] pycharm | https://www.jetbrains.com/pycharm/download/other.html | 2019.3.3 | not checked
-- [ ] pygobject | https://gitlab.gnome.org/GNOME/pygobject/tags | 3.28.3 | not checked
-- [ ] python | https://www.python.org/downloads/source/ |  | not checked
+- [ ] pulseaudio | https://freedesktop.org/software/pulseaudio/releases/pulseaudio-13.99.1.tar.xz | 13.0-1 | 13.99.1
+- [ ] pycharm | https://download.jetbrains.com/python/pycharm-community-anaconda-2020.1.tar.gz | 2019.3.3 | 2020.1
+- [ ] pygobject | https://gitlab.gnome.org/GNOME/pygobject/-/archive/3.36.0/pygobject-3.36.0.tar.bz2 | 3.28.3 | 3.36.0
+- [x] python | https://www.python.org/ftp/python/3.8.2/Python-3.8.2.tgz | 3.8.2
 - [ ] qemu | https://download.qemu.org | 3.1.0 | not checked
 - [ ] qpdf | https://github.com/qpdf/qpdf/archive/release-qpdf-10.0.0.tar.gz | 7.1.1 | release-qpdf-10.0.0
 - [ ] qtbase | http://download.qt.io/official_releases/qt/ | 5.12.3 | not checked
