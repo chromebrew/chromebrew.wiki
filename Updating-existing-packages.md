@@ -184,16 +184,16 @@ Package updates needed as of 2020-04-08:
 - [ ] most | https://www.jedsoft.org/snapshots/most-pre5.2-2.tar.gz | pre5.1-21 | pre5.2-2
 - [ ] mpv | https://github.com/mpv-player/mpv/archive/v0.32.0.tar.gz | 0.30.0 | v0.32.0
 - [ ] mutt | http://ftp.mutt.org/pub/mutt/mutt-1.13.5.tar.gz | 1.9.2 | 1.13.5
-- [ ] nano | https://www.nano-editor.org/dist | 4.4 | not checked
-- [ ] ncdc | https://dev.yorhel.nl/download | 1.20 | not checked
-- [ ] ncdu | https://dev.yorhel.nl/download | 1.12 | not checked
+- [ ] nano | https://www.nano-editor.org/dist/v4/nano-4.9.2.tar.xz | 4.4 | 4.9.2
+- [ ] ncdc | https://dev.yorhel.nl/download/ncdu-1.14.2.tar.gz | 1.20 | 1.14.2
+- [ ] ncdu | https://dev.yorhel.nl/download/ncdc-1.22.1.tar.gz | 1.12 | 1.22.1
 - [ ] neofetch | https://github.com/dylanaraps/neofetch/archive/7.0.0.tar.gz | 6.0.0 | 7.0.0
-- [ ] netbeans | https://mirror.reverse.net/pub/apache/netbeans/netbeans/ | 11.2 | not checked
-- [ ] netpbm | https://sourceforge.net/projects/netpbm/files/super_stable/ | 10.73.28 | not checked
-- [ ] nftables | https://netfilter.org/projects/nftables/files/ | 0.9.0 | not checked
-- [ ] nginx | https://nginx.org/download | 1.17.4 | not checked
-- [ ] nim | https://nim-lang.org/install_unix.html | 1.0.4 | not checked
-- [ ] npth | https://www.gnupg.org/ftp/gcrypt/npth | 1.5-1 | not checked
+- [ ] netbeans | https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/11.3/netbeans-11.3-bin.zip | 11.2 | 11.3
+- [ ] netpbm | https://downloads.sourceforge.net/project/netpbm/super_stable/10.73.31/netpbm-10.73.31.tgz | 10.73.28 | 10.73.31
+- [ ] nftables | https://netfilter.org/projects/nftables/files/nftables-0.9.4.tar.bz2 | 0.9.0 | 0.9.4
+- [ ] nginx | https://nginx.org/download/nginx-1.17.9.tar.gz | 1.17.4 | 1.17.9
+- [ ] nim | https://nim-lang.org/download/nim-1.2.0.tar.xz | 1.0.4 | 1.2.0
+- [ ] npth | https://www.gnupg.org/ftp/gcrypt/npth/npth-1.6.tar.bz2 | 1.5-1 | 1.6
 - [ ] nvm | https://github.com/creationix/nvm/archive/v0.35.3.tar.gz | 0.33.8 | v0.35.3
 - [ ] ocaml | https://caml.inria.fr/pub/distrib | 4.10.0 | not checked
 - [ ] oc | https://github.com/openshift/origin/archive/v4.1.0.tar.gz | 3.11.0 | v4.1.0
