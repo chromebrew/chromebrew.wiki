@@ -195,15 +195,14 @@ Package updates needed as of 2020-04-08:
 - [ ] nim | https://nim-lang.org/download/nim-1.2.0.tar.xz | 1.0.4 | 1.2.0
 - [ ] npth | https://www.gnupg.org/ftp/gcrypt/npth/npth-1.6.tar.bz2 | 1.5-1 | 1.6
 - [ ] nvm | https://github.com/creationix/nvm/archive/v0.35.3.tar.gz | 0.33.8 | v0.35.3
-- [ ] ocaml | https://caml.inria.fr/pub/distrib | 4.10.0 | not checked
 - [ ] oc | https://github.com/openshift/origin/archive/v4.1.0.tar.gz | 3.11.0 | v4.1.0
 - [ ] oci | https://github.com/oracle/oci-cli/archive//v2.9.10.tar.gz | 2.4.23 | v2.9.10
 - [ ] oniguruma | https://github.com/kkos/oniguruma/archive/v6.9.5_rc1.tar.gz | 6.9.3 | v6.9.5_rc1
 - [ ] openal | https://github.com/kcat/openal-soft/archive/openal-soft-1.20.1.tar.gz | 1.20.0 | openal-soft-1.20.1
 - [ ] openblas | https://github.com/xianyi/OpenBLAS/archive/v0.3.9.tar.gz | 0.2.20 | v0.3.9
-- [ ] openmpi | https://www.open-mpi.org/software/ompi/v4.0/ | 4.0.1 | not checked
-- [ ] openrtsp | http://www.live555.com/liveMedia/public/ | 2018.02.28 | not checked
-- [ ] opera | https://get.geo.opera.com/pub/opera/desktop/ | 66.0.3515.103 | not checked
+- [ ] openmpi | https://download.open-mpi.org/release/open-mpi/v4.0/openmpi-4.0.3.tar.bz2 | 4.0.1 | 4.0.3
+- [ ] openrtsp | http://www.live555.com/liveMedia/public/live.2020.04.12.tar.gz | 2018.02.28 | 2020.04.12
+- [ ] opera | https://get.geo.opera.com/pub/opera/desktop/67.0.3575.97/linux/opera-stable_67.0.3575.97_amd64.deb | 66.0.3515.103 | 67.0.3575.97
 - [ ] owl | https://github.com/aoh/owl-lisp/archive/v0.1.16.tar.gz | 0.1.14 | v0.1.16
 - [ ] p11kit | https://github.com/p11-glue/p11-kit/archive/0.23.20.tar.gz | 0.23.18.1 | 0.23.20
 - [ ] packer | https://releases.hashicorp.com/packer/ | 1.4.4 | not checked
