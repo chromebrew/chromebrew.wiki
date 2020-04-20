@@ -266,12 +266,11 @@ Package updates needed as of 2020-04-08:
 - [ ] stunnel | https://www.stunnel.org/downloads/stunnel-5.56.tar.gz | 5.42 | 5.56
 - [ ] syncthing | https://github.com/syncthing/syncthing/archive/v1.4.2.tar.gz | 0.14.41 | v1.4.2
 - [ ] sysstat | https://github.com/sysstat/sysstat/archive/v12.3.1.tar.gz | 12.1.5 | v12.3.1
-- [ ] tcl | https://sourceforge.net/projects/tcl/files/Tcl/ | 8.6.10 | not checked
-- [ ] tdb | https://www.samba.org/ftp/tdb/ | 1.4.2 | not checked
+- [ ] tdb | https://www.samba.org/ftp/tdb/tdb-1.4.3.tar.gz | 1.4.2 | 1.4.3
 - [ ] terraform | https://github.com/hashicorp/terraform/archive/v0.12.24.tar.gz | 0.11.1 | v0.12.24
 - [ ] thefuck | https://github.com/nvbn/thefuck/archive/3.30.tar.gz | 3.26 | 3.30
-- [ ] tinycore | https://distro.ibiblio.org/tinycorelinux/downloads.html | 9.0-0 | not checked
-- [ ] tox | https://github.com/tox-dev/tox/archive/4.0.0a1.tar.gz | 3.4.0 | 4.0.0a1
+- [ ] tinycore | https://distro.ibiblio.org/tinycorelinux/11.x/x86/tcz/bash.tcz | 9.0-0 | 11.1
+- [ ] tox | https://github.com/tox-dev/tox/archive/3.13.2.tar.gz | 3.4.0 | 3.13.2
 - [ ] umockdev | https://github.com/martinpitt/umockdev/archive/0.14.1.tar.gz | 0.9.4 | 0.14.1
 - [ ] unrar | https://www.rarlab.com/rar_add.htm | 5.6.3 | not checked
 - [ ] urlwatch | https://github.com/thp/urlwatch/archive/2.17.tar.gz | 2.7-1 | 2.17
