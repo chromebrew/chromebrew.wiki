@@ -277,8 +277,7 @@ Package updates needed as of 2020-04-08:
 - [ ] uwsgi | https://github.com/unbit/uwsgi/archive/2.0.18.tar.gz | 2.0.17 | 2.0.18
 - [ ] v2ray | https://github.com/v2ray/v2ray-core/archive//v4.23.1.tar.gz | v4.22.1 | v4.23.1
 - [ ] vagrant | https://github.com/hashicorp/vagrant/archive/v2.2.7.tar.gz | 2.0.1 | v2.2.7
-- [ ] vala | https://download.gnome.org/sources/vala/ | 0.46.2 | not checked
-- [ ] vamp_sdk | https://code.soundsoftware.ac.uk/projects/vamp-plugin-sdk/files | 2.9.0 | not checked
+- [ ] vala | https://download.gnome.org/sources/vala/0.48/vala-0.48.3.tar.xz | 0.46.2 | 0.48.3
 - [ ] vim | https://github.com/vim/vim/archive/v8.2.0529.tar.gz | 8.2.0346 | v8.2.0529
 - [ ] vim_runtime | https://github.com/vim/vim/archive/v8.2.0529.tar.gz | 8.2.0346 | v8.2.0529
 - [ ] waf | https://github.com/waf-project/waf/archive/waf-2.0.8.tar.gz | 1.9.13 | waf-2.0.8
