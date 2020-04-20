@@ -272,12 +272,10 @@ Package updates needed as of 2020-04-08:
 - [ ] tinycore | https://distro.ibiblio.org/tinycorelinux/11.x/x86/tcz/bash.tcz | 9.0-0 | 11.1
 - [ ] tox | https://github.com/tox-dev/tox/archive/3.13.2.tar.gz | 3.4.0 | 3.13.2
 - [ ] umockdev | https://github.com/martinpitt/umockdev/archive/0.14.1.tar.gz | 0.9.4 | 0.14.1
-- [ ] unrar | https://www.rarlab.com/rar_add.htm | 5.6.3 | not checked
+- [ ] unrar | https://www.rarlab.com/rar/unrarsrc-5.9.2.tar.gz | 5.6.3 | 5.9.2
 - [ ] urlwatch | https://github.com/thp/urlwatch/archive/2.17.tar.gz | 2.7-1 | 2.17
-- [ ] util_linux | https://www.kernel.org/pub/linux/utils/util-linux | 2.35.1 | not checked
 - [ ] uwsgi | https://github.com/unbit/uwsgi/archive/2.0.18.tar.gz | 2.0.17 | 2.0.18
 - [ ] v2ray | https://github.com/v2ray/v2ray-core/archive//v4.23.1.tar.gz | v4.22.1 | v4.23.1
-- [ ] v4l_utils | https://linuxtv.org/downloads/v4l-utils/ | 1.18.0 | not checked
 - [ ] vagrant | https://github.com/hashicorp/vagrant/archive/v2.2.7.tar.gz | 2.0.1 | v2.2.7
 - [ ] vala | https://download.gnome.org/sources/vala/ | 0.46.2 | not checked
 - [ ] vamp_sdk | https://code.soundsoftware.ac.uk/projects/vamp-plugin-sdk/files | 2.9.0 | not checked
