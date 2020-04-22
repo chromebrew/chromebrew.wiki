@@ -16,7 +16,7 @@ Package updates needed as of 2020-04-08:
 - [ ] avocado | https://github.com/avocado-framework/avocado/archive/77.0.tar.gz | 67.0 | 77.0
 - [ ] aws | https://github.com/aws/aws-cli/archive/2.0.7.tar.gz | 1.17.13 | 2.0.7
 - [ ] az | https://github.com/Azure/azure-cli/archive/azure-cli-2.3.1.tar.gz | 2.0.46 | azure-cli-2.3.1
-- [ ] babl | https://download.gimp.org/pub/babl/0.1/babl-0.1.74.tar.xz | 0.1.72 | 0.1.74
+- [x] babl | https://download.gimp.org/pub/babl/0.1/babl-0.1.74.tar.xz | 0.1.72 | 0.1.74
 - [ ] bacon | http://www.basic-converter.org/stable/bacon-4.0.tar.gz | 3.9.3 | 4.0
 - [ ] bacula | https://downloads.sourceforge.net/project/bacula/bacula/9.6.3/bacula-9.6.3.tar.gz | 9.4.2 | 9.6.3
 - [ ] bash_completion | https://github.com/scop/bash-completion/archive/2.10.tar.gz | 2.9 | 2.10
@@ -56,7 +56,7 @@ Package updates needed as of 2020-04-08:
 - [ ] feh | https://feh.finalrewind.org/feh-3.4.tar.bz2 | 3.1.1 | 3.4
 - [ ] ffmpeg | http://ffmpeg.org/releases/ffmpeg-4.2.2.tar.xz | 4.2.1 | 4.2.2
 - [ ] filezilla | https://download.filezilla-project.org/client/FileZilla_3.47.2.1_src.tar.bz2 | 3.46.3 | 3.47.2.1
-- [ ] firefox | https://archive.mozilla.org/pub/firefox/releases/75.0/linux-x86_64/en-US/firefox-75.0.tar.bz2 | 74.0 | 75.0
+- [x] firefox | https://archive.mozilla.org/pub/firefox/releases/75.0/linux-x86_64/en-US/firefox-75.0.tar.bz2 | 74.0 | 75.0
 - [ ] firejail | https://downloads.sourceforge.net/project/firejail/firejail/firejail-0.9.62.tar.xz | 0.9.54 | 0.9.62
 - [ ] fltk | https://github.com/fltk/fltk/archive/release-1.3.4-2.tar.gz | 1.3.5 | release-1.3.4-2
 - [ ] fnotifystat | https://kernel.ubuntu.com/~cking/tarballs/fnotifystat/fnotifystat-0.02.05.tar.gz | 0.02.02 | 0.02.05
@@ -66,19 +66,19 @@ Package updates needed as of 2020-04-08:
 - [ ] fossil | https://www.fossil-scm.org/fossil/uv/fossil-src-2.10.tar.gz | 2.6 | 2.10
 - [x] freebasic | https://sourceforge.net/projects/fbc/files/Source%20Code/ | 1.07.1
 - [ ] freetds | ftp://ftp.freetds.org/pub/freetds/stable/freetds-1.1.33.tar.bz2 | 1.00.109 | 1.1.33
-- [ ] freetype | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.xz | 2.10 | 2.10.1
-- [ ] freetype_sub | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.xz | 2.10 | 2.10.1
+- [x] freetype | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.xz | 2.10 | 2.10.1
+- [x] freetype_sub | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.xz | 2.10 | 2.10.1
 - [ ] fswatch | https://github.com/emcrisostomo/fswatch/archive//1.14.0.tar.gz | 1.11.2 | 1.14.0
-- [ ] fuse | https://github.com/libfuse/libfuse/archive/fuse-3.9.1.tar.gz | 2.8.6 | fuse-3.9.1
+- [x] fuse | https://github.com/libfuse/libfuse/archive/fuse-3.9.1.tar.gz | 2.8.6 | fuse-3.9.1
 - [ ] gawk | https://ftp.gnu.org/gnu/gawk/gawk-5.1.0.tar.lz | 5.0.1 | 5.1.0
 - [ ] gdal | http://download.osgeo.org/gdal/3.0.4/gdal-3.0.4.tar.xz | 2.4.3 | 3.0.4
-- [ ] gegl | https://download.gimp.org/pub/gegl/0.4/gegl-0.4.22.tar.xz | 0.4.18 | 0.4.22
-- [ ] gemacs | https://ftpmirror.gnu.org/emacs//gemacs-21.4.tar.gz | 26.3 | 21.4
+- [x] gegl | https://download.gimp.org/pub/gegl/0.4/gegl-0.4.22.tar.xz | 0.4.18 | 0.4.22
+- [x] gemacs | https://ftpmirror.gnu.org/emacs//gemacs-21.4.tar.gz | 26.3 | 21.4
 - [ ] get_iplayer | https://github.com/get-iplayer/get_iplayer/archive/v3.25.tar.gz | 3.01 | v3.25
 - [ ] ghc | https://downloads.haskell.org/~ghc/8.10.1/ghc-8.10.1-src.tar.xz | 8.6.5 | 8.10.1
 - [ ] giflib | https://downloads.sourceforge.net/project/giflib/giflib-5.2.1.tar.gz | 5.1.4 | 5.2.1
-- [ ] gimp | https://download.gimp.org/pub/gimp/v2.10/gimp-2.10.18.tar.bz2 | 2.10.14 | 2.10.18
-- [ ] git | https://github.com/git/git/archive/v2.26.0.tar.gz | 2.25.0 | v2.26.0
+- [x] gimp | https://download.gimp.org/pub/gimp/v2.10/gimp-2.10.18.tar.bz2 | 2.10.14 | 2.10.18
+- [x] git | https://github.com/git/git/archive/v2.26.0.tar.gz | 2.25.0 | v2.26.0
 - [ ] git_lfs | https://github.com/git-lfs/git-lfs/archive/v2.10.0.tar.gz | 2.2.1 | v2.10.0
 - [ ] glfw | https://github.com/glfw/glfw/archive/3.3.2.tar.gz | 3.2.1-1 | 3.3.2
 - [ ] glib | https://ftp.acc.umu.se/pub/gnome/sources/glib/2.64/glib-2.64.2.tar.xz | 2.64.1 | 2.64.2
@@ -163,7 +163,7 @@ Package updates needed as of 2020-04-08:
 - [ ] log4cplus | https://downloads.sourceforge.net/project/log4cplus/log4cplus-stable/2.0.5/log4cplus-2.0.5.tar.xz | 1.2.1-rc2 | 2.0.5
 - [ ] lvm2 | https://www.sourceware.org/pub/lvm2/releases/LVM2.2.03.09.tgz | 2.02.176 | 2.03.09
 - [ ] lynis | https://github.com/CISOfy/lynis/archive/2.7.5.tar.gz | 2.5.7 | 2.7.5
-- [ ] mandb | http://download.savannah.gnu.org/releases/man-db/mandb-2.3.20.tar.gz | 2.9.0 | 2.3.20
+- [x] mandb | http://download.savannah.gnu.org/releases/man-db/mandb-2.3.20.tar.gz | 2.9.0 | 2.3.20
 - [ ] manpages | https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/man-pages-5.06.tar.xz | 4.16 | 5.06
 - [ ] mate_calc | https://pub.mate-desktop.org/releases/1.24/mate-calc-1.24.0.tar.xz | 1.21 | 1.24.0
 - [ ] mate_common | https://pub.mate-desktop.org/releases/1.24/mate-common-1.24.0.tar.xz | 1.20 | 1.24.0
@@ -174,7 +174,7 @@ Package updates needed as of 2020-04-08:
 - [ ] memcached | https://memcached.org/files/memcached-1.6.5.tar.gz | 1.5.16 | 1.6.5
 - [ ] mercurial | https://www.mercurial-scm.org/release/mercurial-5.3.1.tar.gz | 4.2.2 | 5.3.1
 - [ ] mesa | https://mesa.freedesktop.org/archive/mesa-20.0.4.tar.xz | 20.0.2 | 20.0.4
-- [ ] meson | https://github.com/mesonbuild/meson/archive/0.54.0.tar.gz | 0.53.0 | 0.54.0
+- [x] meson | https://github.com/mesonbuild/meson/archive/0.54.0.tar.gz | 0.53.0 | 0.54.0
 - [ ] metasploit | https://github.com/rapid7/metasploit-framework/archive/5.0.83.tar.gz | 4.16.19 | 5.0.83
 - [ ] mg | https://github.com/troglobit/mg/releases/download/v3.3/mg-3.3.tar.gz | 20170917 | 3.3
 - [ ] micro | https://github.com/zyedidia/micro/archive/v2.0.2.tar.gz | 1.4.1 | v2.0.2
@@ -185,7 +185,7 @@ Package updates needed as of 2020-04-08:
 - [ ] mpv | https://github.com/mpv-player/mpv/archive/v0.32.0.tar.gz | 0.30.0 | v0.32.0
 - [ ] mutt | http://ftp.mutt.org/pub/mutt/mutt-1.13.5.tar.gz | 1.9.2 | 1.13.5
 - [ ] nano | https://www.nano-editor.org/dist/v4/nano-4.9.2.tar.xz | 4.4 | 4.9.2
-- [ ] ncdc | https://dev.yorhel.nl/download/ncdu-1.14.2.tar.gz | 1.20 | 1.14.2
+- [x] ncdc | https://dev.yorhel.nl/download/ncdu-1.14.2.tar.gz | 1.20 | 1.14.2
 - [ ] ncdu | https://dev.yorhel.nl/download/ncdc-1.22.1.tar.gz | 1.12 | 1.22.1
 - [ ] neofetch | https://github.com/dylanaraps/neofetch/archive/7.0.0.tar.gz | 6.0.0 | 7.0.0
 - [ ] netbeans | https://www.apache.org/dyn/closer.cgi/netbeans/netbeans/11.3/netbeans-11.3-bin.zip | 11.2 | 11.3
@@ -218,7 +218,7 @@ Package updates needed as of 2020-04-08:
 - [ ] perf | https://www.kernel.org/pub/linux/kernel/v4.x/ | 4.14
 - [ ] perl | https://www.cpan.org/src/5.0/perl-5.30.2.tar.gz | 5.30.1 | 5.30.2
 - [ ] phive | https://github.com/phar-io/phive/archive/0.13.2.tar.gz | 0.9.0 | 0.13.2
-- [ ] php | https://php.net/distributions | 5.6.40-7.4.4 | 5.6.40-7.4.5
+- [x] php | https://php.net/distributions | 5.6.40-7.4.4 | 5.6.40-7.4.5
 - [ ] platformsh | https://github.com/platformsh/platformsh-cli/archive/v3.53.1.tar.gz | 3.52.2 | v3.53.1
 - [ ] pmd | https://github.com/pmd/pmd/archive/pmd_releases/6.22.0.tar.gz | 5.8.1 | pmd_releases/6.22.0
 - [ ] poppler | https://poppler.freedesktop.org/poppler-0.87.0.tar.xz | 0.86.1 | 0.87.0
