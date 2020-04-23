@@ -36,7 +36,7 @@ Package updates needed as of 2020-04-08:
 - [ ] cras | https://chromium.googlesource.com/chromiumos/third_party/adhd/+archive/refs/heads/stabilize-12997.B.tar.gz | stabilize-12249.B | stabilize-12997.B
 - [ ] cronie | https://github.com/cronie-crond/cronie/archive/cronie-1.5.5.tar.gz | 1.5.2 | cronie-1.5.5
 - [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | v2.3.1
-- [ ] curl | https://curl.haxx.se/download/curl-7.69.1.tar.xz | 7.67.0 | 7.69.1
+- [x] curl | https://curl.haxx.se/download/curl-7.69.1.tar.xz | 7.67.0 | 7.69.1
 - [ ] dart | https://github.com/dart-lang/sdk/archive/2.8.0-dev.20.0.tar.gz | 2.7.0 | 2.8.0-dev.20.0
 - [ ] datamash | https://mirror2.evolution-host.com/gnu/datamash/datamash-1.6.tar.gz | 1.3 | 1.6
 - [ ] dav1d | https://get.videolan.org/dav1d/0.6.0/dav1d-0.6.0.tar.xz | 0.4.0 | 0.6.0
@@ -250,7 +250,6 @@ Package updates needed as of 2020-04-08:
 - [ ] scite | https://www.scintilla.org/scite432.tgz | 4.2.0 | 4.3.2
 - [ ] sdl2_image | https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5.tar.gz | 2.0.4 | 2.0.5
 - [ ] sejda_console | https://github.com/torakiki/sejda/archive/v4.0.7.tar.gz | 3.2.46 | v4.0.7
-- [ ] setuptools | https://github.com/pypa/setuptools/archive/v46.1.3.tar.gz | 46.1.3 | v46.1.3
 - [ ] sfk | https://downloads.sourceforge.net/project/swissfileknife/1-swissfileknife/1.9.6.2/sfk-1.9.6.tar.gz | 1.8.7 | 1.9.6.2
 - [ ] sg3_utils | http://sg.danny.cz/sg/p/sg3_utils-1.45.tar.xz | 1.44 | 1.45
 - [ ] skype | https://go.skype.com/skypeforlinux-64.deb | 8.56.0.103 | 8.59.0.77
@@ -260,7 +259,6 @@ Package updates needed as of 2020-04-08:
 - [ ] sphinx | https://github.com/sphinx-doc/sphinx/archive/v3.0.2.tar.gz | 2.4.4 | 3.0.2
 - [ ] sqlite | https://www.sqlite.org/2020/sqlite-autoconf-3310100.tar.gz | 3.29.0 | 3.31.1
 - [ ] sshcode | https://github.com/cdr/sshcode/archive/v0.10.0.tar.gz | 0.8.0 | v0.10.0
-- [ ] sshrc | https://github.com/Russell91/sshrc/archive/Not Found.tar.gz | 0.6.1 | Not Found
 - [ ] stack | https://github.com/commercialhaskell/stack/archive/v2.3.0.1.tar.gz | 2.1.3 | v2.3.0.1
 - [ ] stressng | https://kernel.ubuntu.com/~cking/tarballs/stress-ng/stress-ng-0.11.07.tar.xz | 0.09.59 | 0.11.07
 - [ ] stunnel | https://www.stunnel.org/downloads/stunnel-5.56.tar.gz | 5.42 | 5.56
