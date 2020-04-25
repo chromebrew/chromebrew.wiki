@@ -70,7 +70,7 @@ Package updates needed as of 2020-04-08:
 - [x] freetype_sub | http://download.savannah.gnu.org/releases/freetype/freetype-2.10.1.tar.xz | 2.10 | 2.10.1
 - [ ] fswatch | https://github.com/emcrisostomo/fswatch/archive//1.14.0.tar.gz | 1.11.2 | 1.14.0
 - [x] fuse | https://github.com/libfuse/libfuse/archive/fuse-2.9.8.tar.gz | 2.8.6 | 2.9.8
-- [ ] gawk | https://ftp.gnu.org/gnu/gawk/gawk-5.1.0.tar.lz | 5.0.1 | 5.1.0
+- [x] gawk | https://ftp.gnu.org/gnu/gawk/gawk-5.1.0.tar.lz | 5.0.1 | 5.1.0
 - [ ] gdal | http://download.osgeo.org/gdal/3.0.4/gdal-3.0.4.tar.xz | 2.4.3 | 3.0.4
 - [x] gegl | https://download.gimp.org/pub/gegl/0.4/gegl-0.4.22.tar.xz | 0.4.18 | 0.4.22
 - [x] gemacs | https://ftpmirror.gnu.org/emacs//gemacs-21.4.tar.gz | 26.3 | 21.4
