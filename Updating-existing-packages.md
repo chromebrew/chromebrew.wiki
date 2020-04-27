@@ -21,7 +21,7 @@ Package updates needed as of 2020-04-08:
 - [ ] bacula | https://downloads.sourceforge.net/project/bacula/bacula/9.6.3/bacula-9.6.3.tar.gz | 9.4.2 | 9.6.3
 - [ ] bash_completion | https://github.com/scop/bash-completion/archive/2.10.tar.gz | 2.9 | 2.10
 - [ ] bind | https://downloads.isc.org/isc/bind9/9.16.2/bind-9.16.2.tar.xz | 9.14.2 | 9.16.2
-- [ ] binutils | https://ftp.gnu.org/gnu/binutils//binutils-2.34.tar.xz | 2.33.1 | 2.34
+- [x] binutils | https://ftp.gnu.org/gnu/binutils//binutils-2.34.tar.xz | 2.33.1 | 2.34
 - [ ] bleachbit | https://download.bleachbit.org/bleachbit-3.0.tar.bz2 | 2.2 | 3.0
 - [ ] boost | https://downloads.sourceforge.net/project/boost/boost/1.72.0/boost_1_72_0.tar.bz2 | 1.71.0 | 1.72.0
 - [ ] brackets | https://github.com/adobe/brackets/archive//release-1.14.2.tar.gz | 1.14.1 | release-1.14.2
