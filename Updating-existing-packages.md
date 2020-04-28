@@ -245,7 +245,7 @@ Package updates needed as of 2020-04-08:
 - [ ] r | https://cran.r-project.org/src/base/R-3/R-3.6.3.tar.gz | 3.6.1 | 3.6.3
 - [ ] ruby | https://cache.ruby-lang.org/pub/ruby/2.7/ruby-2.7.1.tar.gz | 2.5.3 | 2.7.1
 - [ ] rust | https://github.com/rust-lang/rust/archive/1.42.0.tar.gz | 1.36.0 | 1.42.0
-- [ ] sbcl | https://downloads.sourceforge.net/project/sbcl/sbcl/2.0.3/sbcl-2.0.3-source.tar.bz2 | 1.5.3 | 2.0.3
+- [x] sbcl | https://downloads.sourceforge.net/project/sbcl/sbcl/2.0.3/sbcl-2.0.3-source.tar.bz2 | 1.5.3 | 2.0.3
 - [ ] sbt | https://github.com/sbt/sbt/archive/v1.3.9.tar.gz | 0.13.15 | v1.3.9
 - [ ] scite | https://www.scintilla.org/scite432.tgz | 4.2.0 | 4.3.2
 - [ ] sdl2_image | https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5.tar.gz | 2.0.4 | 2.0.5
