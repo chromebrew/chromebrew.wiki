@@ -12,3 +12,6 @@
 * [Un-Official CloudReady Virtual Machine Image](http://go.neverware.com/freeVMWare)
 * [Youtube Playlist for Chromebooks](https://www.youtube.com/playlist?list=PL7s5DxOdh7PTi1TSJS_-ukfkL_25hpdM1)
 * [Auto Update policy for Google approved Chrome devices](https://support.google.com/chrome/a/answer/6220366?hl=en)
+* [Recovery images](https://cros.tech/)
+* [Chromebook Recovery Utility](https://chrome.google.com/webstore/detail/chromebook-recovery-utili/jndclpdbaamdhonoechobihbbiimdgai?hl=en)
+* [Recovery shell script](https://dl.google.com/dl/edgedl/chromeos/recovery/linux_recovery.sh)
