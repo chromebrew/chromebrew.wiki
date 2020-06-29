@@ -286,3 +286,14 @@ You may need to install other libraries to get more complex applications to work
 Q: I get `No such file or directory` when trying to run a binary
 
 A: One possibility is the binary is incorrect architecture, e.g. 32-bit on 64-bit OS. See above question.
+
+***
+
+Q: I encountered the following error while attempting to execute baobab?  How do I fix?
+```
+(baobab:11382): GLib-GIO-ERROR **: 20:42:33.680: Settings schema 'org.gnome.baobab.preferences' is not installed
+Trace/breakpoint trap (core dumped)
+```
+A: crew reinstall gsettings_desktop_schemas && crew postinstall baobab
+
+***
