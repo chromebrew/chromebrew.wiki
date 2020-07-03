@@ -297,3 +297,7 @@ Trace/breakpoint trap (core dumped)
 A: crew reinstall gsettings_desktop_schemas && crew postinstall baobab
 
 ***
+
+Q: Why doesn't skycocker commit to this anymore?
+
+A: When I was creating chromebrew I was around 15-16 years old and happy to spend day and night on working on open source stuff. It gave my life a lot of sense. Today I’m a bit older and I spend a lot of time on work, helping my friends who want to be developers start, I also have a bit of a personal life. While I still create some open source projects from time to time (whenever something is clearly missing), I’m not really able to catch up with all the issues that are here, all the changes that are happening and so on. I’m super happy people are using and contributing to chromebrew, but it is a free, open source project.
