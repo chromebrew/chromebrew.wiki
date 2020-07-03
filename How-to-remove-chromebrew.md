@@ -1,6 +1,6 @@
 You can simply run:
 
-`rm -rf /usr/local`
+`rm -rf /usr/local/*`
 
 If you have Crouton installed and you want to restore your chroots, run this command afterwards:
 
