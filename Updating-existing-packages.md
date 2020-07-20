@@ -9,7 +9,7 @@ Package updates needed as of 2020-04-08:
 - [ ] armadillo | https://downloads.sourceforge.net/project/arma/armadillo-9.860.2.tar.xz | 9.600.5 | 9.860.2
 - [ ] atk | https://download.gnome.org/sources/atk/2.36/atk-2.36.0.tar.xz | 2.26.1 | 2.36.0
 - [ ] atkmm | https://ftp.gnome.org/pub/gnome/sources/atkmm/2.29/atkmm-2.29.1.tar.xz | 2.24.2 | 2.29.1
-- [x] atom | https://github.com/atom/atom/archive/v1.48.0.tar.gz | 1.43.0 | v1.48.0
+- [ ] atom | https://github.com/atom/atom/archive/v1.49.0.tar.gz | 1.48.0 | v1.49.0
 - [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_34_2.tar.gz | 2.26.1 | AT_SPI2_ATK_2_34_2
 - [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_36_0.tar.gz | 2.26.1 | AT_SPI2_CORE_2_36_0
 - [ ] autoconf_archive | https://mirror.sergal.org/gnu/autoconf-archive/autoconf-archive-2019.01.06.tar.xz | 2018.03.13 | 2019.01.06
@@ -30,13 +30,13 @@ Package updates needed as of 2020-04-08:
 - [ ] cf | https://github.com/cloudfoundry/cli/archive/v6.50.0.tar.gz | 6.36.1 | v6.50.0
 - [ ] clamav | https://www.clamav.net/downloads/production/clamav-0.102.2.tar.gz | 0.100.0 | 0.102.2
 - [ ] clojure | https://github.com/clojure/clojure/archive/clojure-1.10.2-alpha1.tar.gz | 1.10.1.469 | clojure-1.10.2-alpha1
-- [x] cmake | https://cmake.org/files | 3.16.3 | 3.17.1
+- [ ] cmake | https://cmake.org/files | 3.16.3 | 3.18.0
 - [ ] codelite | https://github.com/eranif/codelite/archive//14.0.tar.gz | 13.0 | 14.0
-- [x] codium | https://github.com/VSCodium/vscodium/archive/1.44.2.tar.gz | 1.43.1-1 | 1.44.2
+- [ ] codium | https://github.com/VSCodium/vscodium/archive/1.47.2.tar.gz | 1.46.1 | 1.47.2
 - [ ] cras | https://chromium.googlesource.com/chromiumos/third_party/adhd/+archive/refs/heads/stabilize-12997.B.tar.gz | stabilize-12249.B | stabilize-12997.B
 - [ ] cronie | https://github.com/cronie-crond/cronie/archive/cronie-1.5.5.tar.gz | 1.5.2 | cronie-1.5.5
 - [ ] cups | https://github.com/apple/cups/archive/v2.3.1.tar.gz | 2.2.8 | v2.3.1
-- [x] curl | https://curl.haxx.se/download/curl-7.69.1.tar.xz | 7.67.0 | 7.69.1
+- [x] curl | https://curl.haxx.se/download/curl-7.69.1.tar.xz | 7.67.0 | 7.71.1
 - [ ] dart | https://github.com/dart-lang/sdk/archive/2.8.0-dev.20.0.tar.gz | 2.7.0 | 2.8.0-dev.20.0
 - [ ] datamash | https://mirror2.evolution-host.com/gnu/datamash/datamash-1.6.tar.gz | 1.3 | 1.6
 - [ ] dav1d | https://get.videolan.org/dav1d/0.6.0/dav1d-0.6.0.tar.xz | 0.4.0 | 0.6.0
@@ -56,7 +56,7 @@ Package updates needed as of 2020-04-08:
 - [ ] feh | https://feh.finalrewind.org/feh-3.4.tar.bz2 | 3.1.1 | 3.4
 - [ ] ffmpeg | http://ffmpeg.org/releases/ffmpeg-4.2.2.tar.xz | 4.2.1 | 4.2.2
 - [ ] filezilla | https://download.filezilla-project.org/client/FileZilla_3.47.2.1_src.tar.bz2 | 3.46.3 | 3.47.2.1
-- [x] firefox | https://archive.mozilla.org/pub/firefox/releases/75.0/linux-x86_64/en-US/firefox-75.0.tar.bz2 | 74.0 | 75.0
+- [ ] firefox | https://archive.mozilla.org/pub/firefox/releases/78.0.2/linux-x86_64/en-US/firefox-78.0.2.tar.bz2 | 74.0 | 78.0.2
 - [ ] firejail | https://downloads.sourceforge.net/project/firejail/firejail/firejail-0.9.62.tar.xz | 0.9.54 | 0.9.62
 - [ ] fltk | https://github.com/fltk/fltk/archive/release-1.3.4-2.tar.gz | 1.3.5 | release-1.3.4-2
 - [ ] fnotifystat | https://kernel.ubuntu.com/~cking/tarballs/fnotifystat/fnotifystat-0.02.05.tar.gz | 0.02.02 | 0.02.05
@@ -77,8 +77,8 @@ Package updates needed as of 2020-04-08:
 - [ ] get_iplayer | https://github.com/get-iplayer/get_iplayer/archive/v3.25.tar.gz | 3.01 | v3.25
 - [ ] ghc | https://downloads.haskell.org/~ghc/8.10.1/ghc-8.10.1-src.tar.xz | 8.6.5 | 8.10.1
 - [ ] giflib | https://downloads.sourceforge.net/project/giflib/giflib-5.2.1.tar.gz | 5.1.4 | 5.2.1
-- [x] gimp | https://download.gimp.org/pub/gimp/v2.10/gimp-2.10.18.tar.bz2 | 2.10.14 | 2.10.18
-- [x] git | https://github.com/git/git/archive/v2.26.0.tar.gz | 2.25.0 | v2.26.0
+- [ ] gimp | https://download.gimp.org/pub/gimp/v2.10/gimp-2.10.20.tar.bz2 | 2.10.14 | 2.10.20
+- [ ] git | https://github.com/git/git/archive/v2.27.0.tar.gz | 2.25.0 | v2.27.0
 - [ ] git_lfs | https://github.com/git-lfs/git-lfs/archive/v2.10.0.tar.gz | 2.2.1 | v2.10.0
 - [ ] glfw | https://github.com/glfw/glfw/archive/3.3.2.tar.gz | 3.2.1-1 | 3.3.2
 - [ ] glib | https://ftp.acc.umu.se/pub/gnome/sources/glib/2.64/glib-2.64.2.tar.xz | 2.64.1 | 2.64.2
@@ -88,7 +88,7 @@ Package updates needed as of 2020-04-08:
 - [ ] gnome_themes_standard | https://github.com/GNOME/gnome-themes-extra/archive//3.28.tar.gz | 3.27.92-0 | 3.28
 - [ ] gnupg | https://gnupg.org/ftp/gcrypt/gnupg/gnupg-2.2.20.tar.bz2 | 2.2.7 | 2.2.20
 - [ ] gobject_introspection | https://ftp.gnome.org/pub/gnome/sources/gobject-introspection/1.64/gobject-introspection-1.64.1.tar.xz | 1.64.0 | 1.64.1
-- [x] go | https://golang.org/dl/ | 1.14.2
+- [ ] go | https://golang.org/dl/go1.14.6.src.tar.gz | 1.14.2 | 1.14.6
 - [ ] google_cloud_sdk | https://dl.google.com/dl/cloudsdk/channels/rapid/downloads/google-cloud-sdk-289.0.0-linux-x86_64.tar.gz | 236.0.0 | 289.0.0
 - [ ] gradle | https://services.gradle.org/distributions/gradle-6.3-bin.zip | 4.10 | 6.3
 - [ ] graphene | https://github.com/ebassi/graphene/archive/1.10.0.tar.gz | 1.8.0 | 1.10.0
