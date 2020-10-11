@@ -2,17 +2,16 @@
 
 Package updates needed as of 2020-10-11:
 
-- [ ] abcde | https://abcde.einval.com/download/ | 2.9.1 | 2.9.3
-- [ ] acpica | https://acpica.org/downloads | 20200326 | 20200925
-- [ ] aide | https://aide.github.io/ | 0.15.1 | 0.16.2
-- [ ] android_studio | https://developer.android.com/studio#downloads | 3.5.3.0 | 4.0.2.0
-- [ ] ansible | https://releases.ansible.com/ansible/ | 2.8.5 | 2.9.14
-- [ ] ant | https://www.apache.org/dist/ant/binaries/ | 1.10.7 | 1.10.9
-- [ ] antlr4 | https://www.antlr.org/download | 4.7.1 | 4.8
+- [ ] abcde | https://abcde.einval.com/download/abcde-2.9.3.tar.gz | 2.9.1 | 2.9.3
+- [ ] acpica | https://acpica.org/sites/acpica/files/acpica-unix-20200925.tar.gz | 20200326 | 20200925
+- [ ] aide | https://github.com/aide/aide/releases/download/v0.16.2/aide-0.16.2.tar.gz | 0.15.1 | 0.16.2
+- [ ] android_studio | https://redirector.gvt1.com/edgedl/android/studio/ide-zips/4.0.2.0/android-studio-ide-193.6821437-linux.tar.gz | 3.5.3.0 | 4.0.2.0
+- [ ] ansible | https://releases.ansible.com/ansible/ansible-2.9.14.tar.gz | 2.8.5 | 2.9.14
+- [ ] ant | https://downloads.apache.org/ant/binaries/apache-ant-1.10.9-bin.tar.xz | 1.10.7 | 1.10.9
+- [ ] antlr4 | https://github.com/antlr/antlr4/archive/4.8.tar.gz | 4.7.1 | 4.8
 - [ ] apulse | https://github.com/i-rinat/apulse/archive/v0.1.13.tar.gz | 0.1.12 | v0.1.13
 - [ ] arduino_ide | https://github.com/arduino/Arduino/archive/1.8.13-ms-store-1.tar.gz | 1.8.10 | 1.8.13-ms-store-1
-- [ ] armadillo | https://sourceforge.net/projects/arma/files/ | 9.600.5 | 10.1.0
-- [ ] aspell | https://ftpmirror.gnu.org/aspell/aspell-lang | 0.60.8 | lang
+- [ ] armadillo | https://downloads.sourceforge.net/project/arma/armadillo-10.1.0.tar.xz | 9.600.5 | 10.1.0
 - [ ] at_spi2_atk | https://github.com/GNOME/at-spi2-atk/archive/AT_SPI2_ATK_2_38_0.tar.gz | 2.26.1 | AT_SPI2_ATK_2_38_0
 - [ ] at_spi2_core | https://github.com/GNOME/at-spi2-core/archive/AT_SPI2_CORE_2_38_0.tar.gz | 2.26.1 | AT_SPI2_CORE_2_38_0
 - [ ] atk | https://download.gnome.org/sources/atk/ | 2.26.1 | 2.36.0
