@@ -2,11 +2,11 @@
 
 Package updates needed as of 2020-10-11 (* = core package):
 
-- [ ] abcde | https://abcde.einval.com/download/abcde-2.9.3.tar.gz | 2.9.1 | 2.9.3
-- [ ] acpica | https://acpica.org/sites/acpica/files/acpica-unix-20200925.tar.gz | 20200326 | 20200925
+- [x] abcde | https://abcde.einval.com/download/abcde-2.9.3.tar.gz | 2.9.1 | 2.9.3
+- [x] acpica | https://acpica.org/sites/acpica/files/acpica-unix-20200925.tar.gz | 20200326 | 20200925
 - [ ] aide | https://github.com/aide/aide/releases/download/v0.16.2/aide-0.16.2.tar.gz | 0.15.1 | 0.16.2
 - [ ] android_studio | https://redirector.gvt1.com/edgedl/android/studio/ide-zips/4.0.2.0/android-studio-ide-193.6821437-linux.tar.gz | 3.5.3.0 | 4.0.2.0
-- [ ] ansible | https://releases.ansible.com/ansible/ansible-2.9.14.tar.gz | 2.8.5 | 2.9.14
+- [x] ansible | https://releases.ansible.com/ansible/ansible-2.9.14.tar.gz | 2.8.5 | 2.9.14
 - [ ] ant | https://downloads.apache.org/ant/binaries/apache-ant-1.10.9-bin.tar.xz | 1.10.7 | 1.10.9
 - [ ] antlr4 | https://github.com/antlr/antlr4/archive/4.8.tar.gz | 4.7.1 | 4.8
 - [ ] apulse | https://github.com/i-rinat/apulse/archive/v0.1.13.tar.gz | 0.1.12 | v0.1.13
@@ -47,7 +47,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] chibi_scheme | https://github.com/ashinn/chibi-scheme/archive/0.9.1.tar.gz | 0.8 | 0.9.1                                                                                                
 - [ ] chicken | https://code.call-cc.org/releases/5.2.0/chicken-5.2.0.tar.gz | 5.1.0 | 5.2.0                                                                                                                             
 - [ ] chromaprint | https://github.com/acoustid/chromaprint/archive//v1.5.0.tar.gz | 1.4.3 | v1.5.0                                                                                           
-- [ ] clamav | https://www.clamav.net/downloads/production/clamav-0.103.0.tar.gz | 0.100.0 | 0.103.0
+- [x] clamav | https://www.clamav.net/downloads/production/clamav-0.103.0.tar.gz | 0.100.0 | 0.103.0
 - [ ] clib | https://github.com/clibs/clib/archive/2.4.1.tar.gz | 1.8.1 | 2.4.1
 - [ ] cmatrix | https://github.com/abishekvashok/cmatrix/archive/v2.0.tar.gz | 1.2 | v2.0
 - [ ] cmus | https://github.com/cmus/cmus/archive/v2.8.0.tar.gz | 2.7.1 | v2.8.0
@@ -385,7 +385,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] openrtsp | http://www.live555.com/liveMedia/public/live.2020.08.19.tar.gz | 2018.02.28 | 2020.08.19
 - [ ] openvpn | https://swupdate.openvpn.org/community/releases/openvpn-2.5_rc2.tar.xz | 2.4.9 | 2.5_rc2
 - [ ] openvr | https://github.com/ValveSoftware/openvr/archive/v1.14.15.tar.gz | 1.12.5 | v1.14.15
-- [ ] opera | https://get.geo.opera.com/pub/opera/desktop/71.0.3770.228/linux/opera-stable_71.0.3770.228_amd64.deb | 71.0.3770.198 | 71.0.3770.228
+- [x] opera | https://get.geo.opera.com/pub/opera/desktop/71.0.3770.228/linux/opera-stable_71.0.3770.228_amd64.deb | 71.0.3770.198 | 71.0.3770.228
 - [ ] owl | https://github.com/aoh/owl-lisp/archive/v0.1.16.tar.gz | 0.1.14 | v0.1.16
 - [ ] p11kit | https://github.com/p11-glue/p11-kit/archive/0.23.21.tar.gz | 0.23.18.1 | 0.23.21
 - [ ] packer | https://releases.hashicorp.com/packer/1.6.4/packer_1.6.4_linux_amd64.zip | 1.4.4 | 1.6.4
@@ -404,10 +404,10 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] percona_boost | https://downloads.sourceforge.net/project/boost/boost/1.74.0/boost_1_74_0.tar.bz2 | 1.59.0 | 1.74.0
 - [ ] percona_server | https://www.percona.com/downloads/Percona-Server-LATEST/Percona-Server-8.0.20-11/source/tarball/percona-server-8.0.20-11.tar.gz | 5.7.20-19 | 8.0.20-11
 - [ ] percona_toolkit | https://www.percona.com/downloads/percona-toolkit/3.2.1/source/debian/percona-toolkit_3.2.1-1.tar.gz | 3.0.7 | 3.2.1-1
-- [ ] perl_gcstring_linebreak | https://github.com/hatukanezumi/Unicode-LineBreak/archive/Unicode-LineBreak-2019.001.tar.gz | 2018.003 | Unicode-LineBreak-2019.001
-- [ ] perl_io_socket_ssl | https://cpan.metacpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.068.tar.gz | 2.060 | 2.068
-- [ ] perl_read_key | https://github.com/jonathanstowe/TermReadKey/archive/2.38.tar.gz | 2.37 | 2.38
-- [ ] perl_term_ansicolor | https://github.com/rra/ansicolor/archive/release/5.01.tar.gz | 4.06 | release/5.01
+- [x] perl_gcstring_linebreak | https://github.com/hatukanezumi/Unicode-LineBreak/archive/Unicode-LineBreak-2019.001.tar.gz | 2018.003 | Unicode-LineBreak-2019.001
+- [x] perl_io_socket_ssl | https://cpan.metacpan.org/authors/id/S/SU/SULLR/IO-Socket-SSL-2.068.tar.gz | 2.060 | 2.068
+- [x] perl_read_key | https://github.com/jonathanstowe/TermReadKey/archive/2.38.tar.gz | 2.37 | 2.38
+- [x] perl_term_ansicolor | https://github.com/rra/ansicolor/archive/release/5.01.tar.gz | 4.06 | release/5.01
 - [ ] phive | https://github.com/phar-io/phive/archive/0.13.5.tar.gz | 0.9.0 | 0.13.5
 - [ ] picom | https://github.com/yshui/picom/archive/v8.1.tar.gz | 8 | v8.1
 - [ ] pidgin | https://downloads.sourceforge.net/project/pidgin/Pidgin/2.14.0/pidgin-2.14.0.tar.bz2 | 2.13.0 | 2.14.0
@@ -566,5 +566,5 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] yelp_tools | https://github.com/GNOME/yelp-tools/archive/3.38.0.tar.gz | 3.27.90 | 3.38.0
 - [ ] yelp_xsl | https://github.com/GNOME/yelp-xsl/archive/3.38.1.tar.gz | 3.27.90 | 3.38.1
 - [ ] youtubedl | https://github.com/rg3/youtube-dl/archive/2020.09.20.tar.gz | 2019.10.29 | 2020.09.20
-- [ ] zathura | https://pwmt.org/projects/zathura/download/zathura-0.4.7.tar.xz | 0.4.5 | 0.4.7
+- [x] zathura | https://pwmt.org/projects/zathura/download/zathura-0.4.7.tar.xz | 0.4.5 | 0.4.7
 - [ ] zeromq | https://github.com/zeromq/libzmq/archive/v4.3.3.tar.gz | 4.3.2 | v4.3.3
