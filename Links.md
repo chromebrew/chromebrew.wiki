@@ -17,3 +17,4 @@
 * [Recovery shell script](https://dl.google.com/dl/edgedl/chromeos/recovery/linux_recovery.sh)
 * [How to Get Updates on Your End-of-Life Chromebook](https://www.ifixit.com/News/30282/how-to-get-updates-on-your-end-of-life-chromebook)
 * [Developer Information for Chrome OS Devices](http://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices)
+* [Comprehensive list of Chrome OS recovery images](https://dl.google.com/dl/edgedl/chromeos/recovery/recovery.conf)
