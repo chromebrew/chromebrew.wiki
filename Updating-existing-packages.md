@@ -190,7 +190,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] httpd | https://downloads.apache.org/httpd/httpd-2.4.46.tar.bz2 | 2.4.39 | 2.4.46
 - [ ] hub | https://github.com/github/hub/archive/v2.14.2.tar.gz | 2.4.0 | v2.14.2
 - [ ] hugo | https://github.com/gohugoio/hugo/archive/v0.76.3.tar.gz | 0.76.0 | v0.76.3
-- [ ] i3 | https://i3wm.org/downloads/i3-4.18.3.tar.bz2 | 4.18.2 | 4.18.3
+- [x] i3 | https://i3wm.org/downloads/i3-4.18.3.tar.bz2 | 4.18.2 | 4.18.3
 - [ ] idea | https://download.jetbrains.com/idea/ideaIC-2020.2.3.tar.gz | 2019.3.2 | 2020.2.3
 - [ ] ilmbase | https://github.com/openexr/openexr/archive/v2.5.3.tar.gz | 2.3.0 | v2.5.3
 - [ ] imagemagick6 | https://www.imagemagick.org/download/releases/ImageMagick-6.9.11-34.tar.gz | 6.9.11-29 | 6.9.11-34
