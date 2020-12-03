@@ -95,13 +95,6 @@ A: The Marketplace must be activated by hand by adding the following information
 
 ***
 
-Q: I'm having miscellaneous errors when installing packages on the beta, dev, or canary channels. What can I do?
-
-A: Installing Chromebrew on the beta, dev, or canary channels is *NOT* supported.
- Revert back to the stable channel and try again.
-
-***
-
 Q: I'm having troubles with font size in apps depending on GTK2. What can I do?
 
 A: Packages like `gimp` and `sublime_text` still depend on GTK2. This leads to huge font size that cannot be solved by setting the `SCALE` environment variable. The solution is to create a `~/.gtkrc-2.0` file containing a default fixed font size. To do that, run this:
