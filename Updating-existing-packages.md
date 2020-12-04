@@ -166,7 +166,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] graphicsmagick | https://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.35/GraphicsMagick-1.3.35.tar.lz | 1.3.30 | 1.3.35
 - [ ] graphviz | https://gitlab.com/graphviz/graphviz/-/archive/2.44.1/graphviz-2.44.1.tar.bz2 | 2.44.0-1 | 2.44.1
 - [ ] grive | https://github.com/vitalif/grive2/archive/v0.5.1.tar.gz | 0.5.0-1 | v0.5.1
-- [ ] gsettings_desktop_schemas | https://github.com/GNOME/gsettings-desktop-schemas/archive//3.38.0.tar.gz | 3.28.0 | 3.38.0
+- [x] gsettings_desktop_schemas | https://github.com/GNOME/gsettings-desktop-schemas/archive//3.38.0.tar.gz | 3.28.0 | 3.38.0
 - [ ] gtk_doc | https://github.com/GNOME/gtk-doc/archive/1.33.0.tar.gz | 1.32 | 1.33.0
 - [ ] gtk_engines_adwaita | https://github.com/GNOME/gnome-themes-extra/archive//3.28.tar.gz | 3.27.92 | 3.28
 - [ ] gtkmm3 | https://ftp.gnome.org/pub/gnome/sources/gtkmm/3.24/gtkmm-3.24.2.tar.xz | 3.24.1 | 3.24.2
@@ -354,7 +354,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] mutagen | https://github.com/mutagen-io/mutagen/releases/download/v0.11.7/mutagen_linux_amd64_v0.11.7.tar.gz | 0.11.5 | 0.11.7
 - [ ] mutt | http://ftp.mutt.org/pub/mutt/mutt-1.14.7.tar.gz | 1.9.2 | 1.14.7
 - [ ] mypaint | https://github.com/mypaint/mypaint/releases/download/v2.0.1/mypaint-2.0.1.tar.xz | 1.2.1 | 2.0.1
-- [ ] nano | https://www.nano-editor.org/dist/v5/nano-5.3.tar.xz | 4.4 | 5.3
+- [x] nano | https://www.nano-editor.org/dist/v5/nano-5.3.tar.xz | 4.4 | 5.3
 - [ ] nasm | https://www.nasm.us/pub/nasm/releasebuilds/2.15.05/nasm-2.15.05.tar.xz | 2.14.02 | 2.15.05
 - [ ] ncat | https://nmap.org/dist/nmap-7.91.tar.bz2 | 7.60 | 7.91
 - [ ] ncdc | https://dev.yorhel.nl/download/ncdc-1.22.1.tar.gz | 1.20 | 1.22.1
@@ -417,7 +417,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] poppler | https://poppler.freedesktop.org/poppler-20.10.0.tar.xz | 20.08.0 | 20.10.0
 - [ ] postgres | https://ftp.postgresql.org/pub/source/v9.6.19/postgresql-9.6.19.tar.bz2 | 9.6.16 | 9.6.19
 - [ ] potrace | http://potrace.sourceforge.net/download/1.16/potrace-1.16.tar.gz | 1.15 | 1.16
-- [ ] powershell | https://github.com/PowerShell/PowerShell/releases/download/v7.0.3/powershell-7.0.3-linux-x64.tar.gz | 7.0.2 | 7.0.3
+- [x] powershell | https://github.com/PowerShell/PowerShell/releases/download/v7.0.3/powershell-7.0.3-linux-x64.tar.gz | 7.0.2 | 7.0.3
 - [ ] profanity | https://github.com/profanity-im/profanity/archive/0.9.5.tar.gz | 0.6.0 | 0.9.5
 - [ ] progress | https://github.com/Xfennec/progress/archive/v0.15.tar.gz | 0.13.1 | v0.15
 - [ ] projectlibre | https://downloads.sourceforge.net/project/projectlibre/ProjectLibre/1.9.2/projectlibre-1.9.2.tar.gz | 1.9.1 | 1.9.2
@@ -456,7 +456,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] scite | https://www.scintilla.org/scite445.tgz | 4.2.0 | 4.4.5
 - [ ] scons | https://downloads.sourceforge.net/project/scons/scons/4.0.1/scons-4.0.1.tar.gz | 3.0.5 | 4.0.1
 - [ ] screen | https://ftp.gnu.org/gnu/screen/screen-4.8.0.tar.gz | 4.6.2 | 4.8.0
-- [ ] screenfetch | https://github.com/KittyKatt/screenFetch/archive/v3.9.1.tar.gz | 3.9.0 | v3.9.1
+- [x] screenfetch | https://github.com/KittyKatt/screenFetch/archive/v3.9.1.tar.gz | 3.9.0 | v3.9.1
 - [ ] scrot | https://github.com/resurrecting-open-source-projects/scrot/archive/1.4.tar.gz | 1.2 | 1.4
 - [ ] sdl2_image | https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5.tar.gz | 2.0.4 | 2.0.5
 - [ ] sejda_console | https://github.com/torakiki/sejda/archive/v4.1.0.tar.gz | 3.2.46 | v4.1.0
@@ -467,7 +467,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] shmux | https://github.com/shmux/shmux/archive/v1.0.3.tar.gz | 1.0.2 | v1.0.3
 - [ ] siege | http://download.joedog.org/siege/siege-4.0.7.tar.gz | 4.0.5 | 4.0.7
 - [ ] six | https://github.com/benjaminp/six/archive/1.15.0.tar.gz | 1.14.0 | 1.15.0
-- [ ] skype | https://go.skype.com/skypeforlinux-64.deb | 8.56.0.103 | 8.65.0.76
+- [x] skype | https://go.skype.com/skypeforlinux-64.deb | 8.56.0.103 | 8.65.0.76
 - [ ] sleuthkit | https://github.com/sleuthkit/sleuthkit/archive/sleuthkit-4.10.0.tar.gz | 4.6.0 | sleuthkit-4.10.0
 - [ ] sluice | https://kernel.ubuntu.com/~cking/tarballs/sluice/sluice-0.02.12.tar.gz | 0.02.08 | 0.02.12
 - [ ] smemstat | https://kernel.ubuntu.com/~cking/tarballs/smemstat/smemstat-0.02.08.tar.xz | 0.02.07 | 0.02.08
@@ -535,7 +535,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] weechat | https://weechat.org/files/src/weechat-2.9.tar.xz | 2.1 | 2.9
 - [ ] weston | https://github.com/wayland-project/weston/archive//9.0.0.tar.gz | 4.0.0 | 9.0.0
 - [ ] whois | https://github.com/rfc1036/whois/archive/v5.5.7.tar.gz | 5.5.2 | v5.5.7
-- [ ] wine | https://dl.winehq.org/wine/source/5.x/wine-5.19.tar.xz | 3.13 | 5.19
+- [x] wine | https://dl.winehq.org/wine/source/5.x/wine-5.19.tar.xz | 3.13 | 5.19
 - [ ] wing | https://wingware.com/pub/wing-personal/7.2.6.0/wing-personal7_7.2.6-0_amd64.deb | 7.2.1.0 | 7.2.6.0
 - [ ] wkhtmltox | https://github.com/wkhtmltopdf/wkhtmltopdf/archive/0.12.6.tar.gz | 0.12.4-1 | 0.12.6
 - [ ] wp_cli | https://github.com/wp-cli/wp-cli/archive/v2.4.1.tar.gz | 2.4.0 | v2.4.1
@@ -560,7 +560,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] xorg_vmware_driver | https://www.x.org/archive//individual/driver/xf86-video-vmware-13.3.0.tar.bz2 | 13.2.1 | 13.3.0
 - [ ] xprop | https://www.x.org/archive/individual/app/xprop-1.2.4.tar.bz2 | 1.2.3 | 1.2.4
 - [ ] xscreensaver | https://www.jwz.org/xscreensaver/xscreensaver-5.44.tar.gz | 5.40 | 5.44
-- [ ] xterm | https://invisible-mirror.net/archives/xterm/xterm-360.tgz | 341-1 | 360
+- [x] xterm | https://invisible-mirror.net/archives/xterm/xterm-360.tgz | 341-1 | 360
 - [ ] xxhash | https://github.com/Cyan4973/xxHash/archive/v0.8.0.tar.gz | 0.7.3 | v0.8.0
 - [ ] yamllint | https://github.com/adrienverge/yamllint/archive/v1.25.0.tar.gz | 1.11.1 | v1.25.0
 - [ ] yarn | https://github.com/yarnpkg/yarn/archive/1.22.10.tar.gz | 1.22.5 | 1.22.10
