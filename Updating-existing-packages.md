@@ -163,7 +163,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] gptfdisk | https://downloads.sourceforge.net/project/gptfdisk/gptfdisk/1.0.5/gptfdisk-1.0.5.tar.gz | 1.0.4 | 1.0.5
 - [ ] gradle | https://services.gradle.org/distributions/gradle-6.6.1-bin.zip | 6.5 | 6.6.1
 - [ ] graphene | https://github.com/ebassi/graphene/archive/1.10.2.tar.gz | 1.8.0 | 1.10.2
-- [ ] graphicsmagick | https://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.35/GraphicsMagick-1.3.35.tar.lz | 1.3.30 | 1.3.35
+- [x] graphicsmagick | https://downloads.sourceforge.net/project/graphicsmagick/graphicsmagick/1.3.35/GraphicsMagick-1.3.35.tar.lz | 1.3.30 | 1.3.35
 - [ ] graphviz | https://gitlab.com/graphviz/graphviz/-/archive/2.44.1/graphviz-2.44.1.tar.bz2 | 2.44.0-1 | 2.44.1
 - [ ] grive | https://github.com/vitalif/grive2/archive/v0.5.1.tar.gz | 0.5.0-1 | v0.5.1
 - [x] gsettings_desktop_schemas | https://github.com/GNOME/gsettings-desktop-schemas/archive//3.38.0.tar.gz | 3.28.0 | 3.38.0
