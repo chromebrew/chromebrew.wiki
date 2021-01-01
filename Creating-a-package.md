@@ -18,7 +18,9 @@ class Bc < Package                 # The first character of the class name must 
   depends_on 'ed' => :build
 
   def self.build                   # the steps required to build the package
-    system "./configure", "--with-readline", "--prefix=#{CREW_PREFIX}", "--libdir=#{CREW_LIB_PREFIX}"
+    system "./configure \
+            #{CREW_OPTIONS} \
+            --with-readline"
     system "make"
   end
 
