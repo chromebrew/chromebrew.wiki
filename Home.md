@@ -1,4 +1,4 @@
-## Welcome to the chromebrew wiki!
+#### Welcome to the chromebrew wiki!
 
 ### List of wiki pages
 * [How to create a package](https://github.com/skycocker/chromebrew/wiki/Creating-a-package)
