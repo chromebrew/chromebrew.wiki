@@ -1,3 +1,43 @@
+Q: What can I do to fix `sh: warning: setlocale: LC_ALL: cannot change locale (en_US.utf8)`?
+
+A: Add the following to `~/.bashrc`:
+```
+export LANG=en_US.UTF-8
+export LANGUAGE=en_US.UTF-8
+```
+Then execute `source ~/.bashrc`.
+***
+Q: What can I do if curl is unable to get a local issuer certificate?
+```
+$ curl -L https://www.php.net/distributions/php-8.0.2.tar.xz
+curl: (60) SSL certificate problem: unable to get local issuer certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+```
+A: Add the following to your `~/.bashrc`:
+```
+export SSL_CERT_DIR=/usr/local/etc/ssl/certs
+export CURLOPT_CAPATH=/usr/local/etc/ssl/certs
+```
+Then execute `source ~/.bashrc`.
+***
+Q: What can I do if the wget certificate is not trusted?
+```
+$ wget https://www.php.net/distributions/php-8.0.2.tar.xz
+--2021-02-28 03:53:25--  https://www.php.net/distributions/php-8.0.2.tar.xz
+Resolving www.php.net (www.php.net)... 185.85.0.29, 2a02:cb40:200::1ad
+Connecting to www.php.net (www.php.net)|185.85.0.29|:443... connected.
+ERROR: The certificate of ‘www.php.net’ is not trusted.
+ERROR: The certificate of ‘www.php.net’ doesn't have a known issuer.
+```
+A: Add the following to `~/.wgetrc`:
+```
+ca_certificate=/usr/local/etc/ssl/certs/ca-certificates.crt
+```
+***
 Q: A message from a package I just installed scrolled past the screen.  What can I do?
 
 A: Run `crew postinstall <package>` to see the message.
