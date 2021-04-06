@@ -11,6 +11,6 @@ def self.build
 end
 
 def self.install
-  system "ninja -C builddir install" # install the built binaries into your system
+  system "DESTDIR=#{CREW_DEST_DIR} ninja -C builddir install" # install the built binaries into your system
 end
 ```
