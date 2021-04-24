@@ -1,3 +1,7 @@
+Q: How can I fix `env: 'ruby': Too many levels of symbolic links`?
+
+A: Edit `~/.bashrc`, find the `export PATH=...` line and move `$HOME/.nodebrew/current/bin` to the end of the path.  Don't forget to `source ~/.bashrc` afterwards.
+***
 Q: What can I do to fix `sh: warning: setlocale: LC_ALL: cannot change locale (en_US.utf8)`?
 
 A: Add the following to `~/.bashrc`:
