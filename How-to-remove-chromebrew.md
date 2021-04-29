@@ -1,6 +1,11 @@
 You can simply run:
 
-`rm -rf /usr/local/*`
+```shell
+rm -rf /usr/local/*
+/usr/local/bin/sed -e '/source.*profile/d' \
+        -e '/# DO NOT DELETE THIS LINE/d' \
+        -e '/# See .*profile for further details/d' -i ~/.bashrc
+```
 
 If you have Crouton installed and you want to restore your chroots, run this command afterwards:
 
