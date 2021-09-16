@@ -10,6 +10,7 @@ class Bc < Package                 # The first character of the class name must 
   description 'bc is an arbitrary precision numeric processing language.'
   homepage 'http://www.gnu.org/software/bc/'
   version '1.07.1'
+  license 'GPL-3' # license of source
   compatibility 'all'
   source_url 'https://ftp.gnu.org/gnu/bc/bc-1.07.1.tar.gz'
   source_sha256 '62adfca89b0a1c0164c2cdca59ca210c1d44c3ffc46daf9931cf4942664cb02a'   # Use the command "sha256sum"
@@ -19,9 +20,7 @@ class Bc < Package                 # The first character of the class name must 
   depends_on 'ed' => :build
 
   def self.build                   # the steps required to build the package
-    system "./configure \
-            #{CREW_OPTIONS} \
-            --with-readline"
+    system "./configure #{CREW_OPTIONS} --with-readline"
     system "make"
   end
 
@@ -34,25 +33,25 @@ class Bc < Package                 # The first character of the class name must 
   end
 end
 ```
-3. Use "--prefix=#{CREW_PREFIX}" on configure and "DESTDIR=#{CREW_DEST_DIR}" on install to make sure everything ends up in the correct place.
+3. Use "#{CREW_OPTIONS}" on configure and "DESTDIR=#{CREW_DEST_DIR}" on install to make sure everything ends up in the correct place.
 
-4. Try your recipe via `crew install pkgname`, e.g. `crew install bc`.
+4. Try your recipe via `crew install [pkgname]`, e.g. `crew install bc`.
 
-5. Ensure your package was successfully installed.  To confirm, execute `crew files pkgname` and make sure there are files listed and they appear to be in the correct location.
+5. Ensure your package was successfully installed.  To confirm, execute `crew files [pkgname]` and make sure there are files listed and they appear to be in the correct location.
 
-6. Ensure your package can be uninstalled without leaving file residue behind.  To confirm, execute `crew remove pkgname` and make sure there are no files remaining from the `crew files pkgname` command output.
+6. Ensure your package can be uninstalled without leaving file residue behind.  To confirm, execute `crew remove [pkgname]` and make sure there are no errors produced by the command.
 
-7. Copy your package from `/usr/local/lib/crew/packages/pkgname.rb` to the repository `/path/to/repo/chromebrew/packages` directory.
+7. Upload your package from `/usr/local/lib/crew/packages/[pkgname].rb` to your own fork of this repository.
 
-8. Commit your changes and create a pull request.  The commit message should be `Add pkgname package`.  Please add a short description in the PR to explain the new package and any helpful links for more information.
+8. Commit your changes and create a pull request. Please add a short description in the PR to explain the new package and any helpful links for more information.
 
 ## Testing a pre-compiled binary
 
 To test a pre-compiled binary file of your new package or to an existing one, you must first create a source-only package like above if it does not exist. After that:
 
-1. Use `crew build pkgname`, e.g. `crew build bc`. 
+1. Use `crew build [pkgname]`, e.g. `crew build bc`. 
 
-2. If you see `<pkgname>-<version>-chromeos-<arch>.tar.xz is built!`, it means everything worked fine and the compressed file has everything you need. It will also create a .sha256 file that has the sha256 of the .tar.xz file.
+2. If you see `<pkgname>-<version>-chromeos-<arch>.tpxz is built!`, it means everything worked fine and the compressed file has everything you need. It will also create a `.sha256` file that has the sha256 of the `.tpxz` file.
 
 3. Test your new binary.  Add the following in your pkgname.rb file right below the `source_url` and `source_sha256` lines:
 ```ruby
@@ -63,36 +62,29 @@ To test a pre-compiled binary file of your new package or to an existing one, yo
     <arch>: '<sha256 hash here>'
   })
 ```
-4. Make sure to add to the correct architecture. It could be i686, armv7l or aarch64 (the name will be included in the .tar.xz filename). There may be more than one type of pre-compiled binary; each for a different architecture.
+4. Make sure to add to the correct architecture. It could be `x86_64`, `i686`, `armv7l` or `aarch64` (the name will be included in the `.tpxz` filename). There may be more than one type of pre-compiled binary; each for a different architecture.
 
-5. Copy pkgname.rb to `/usr/local/lib/crew/packages` and then attempt to install.
+5. Copy `[pkgname].rb` to `/usr/local/lib/crew/packages/` and then attempt to install.
 ```bash
-$ cp pkgname.rb /usr/local/lib/crew/packages
-$ crew install pkgname
+$ cp [pkgname].rb /usr/local/lib/crew/packages
+$ crew install [pkgname]
 ```
 6. Test the installation:
 ```bash
-$ crew files pkgname
+$ crew files [pkgname]
 $ pkgcmd --version
 $ pkgcmd --help
 $ pkgcmd ...
 ```
-Replace pkgcmd with any binary executable(s) installed from the package, if applicable.
+Replace `[pkgcmd]` with any binary executable(s) installed from the package, if applicable.
 
-7. Remove the `binary_url` and `binary_sha256` lines from pkgname.rb if the binary test is successful.
-
-8. Create a pull request to submit the changes.
-
-PS. Some useful template for source code build:
+PS. Some useful templates for source code build:
 1) Building package from source code using `cmake`
 ```ruby
   def self.build
-    system "mkdir -p build"
+    FileUtils.mkdir_p 'build'
     Dir.chdir("build") do
-      system "cmake",
-             "-DCMAKE_INSTALL_PREFIX:PATH=#{CREW_PREFIX}",
-             "-DCMAKE_LIBRARY_PATH=#{CREW_LIB_PREFIX}",
-             ".."
+      system "cmake #{CREW_CMAKE_OPTIONS} .."
       system "make"
     end
   end
