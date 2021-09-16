@@ -2,7 +2,7 @@ You can simply run:
 
 ```bash
 rm -rf /usr/local/*
-/bin/sed '/source.*profile/d; /# DO NOT DELETE THIS LINE/d; /# See .*profile for further details/d' ~/.bashrc > ~/.bashrc
+"$(which sed)" '/source.*profile/d; /# DO NOT DELETE THIS LINE/d; /# See .*profile for further details/d' ~/.bashrc > ~/.bashrc
 ```
 
 If you have Crouton installed and you want to restore your chroots, run this command afterwards:
