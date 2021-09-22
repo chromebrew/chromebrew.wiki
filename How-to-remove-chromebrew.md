@@ -9,7 +9,7 @@ If you have Crouton installed and you want to restore your chroots, run this com
 
 ```bash
 sudo ln -s /mnt/stateful_partition/crouton/chroots /usr/local/
-curl -L https://goo.gl/fd3zc | sudo install -Dt /usr/local/bin/ /dev/stdin -m 0755
+curl -L https://goo.gl/fd3zc | sudo install -Dt /usr/local/bin/crouton /dev/stdin -m 0755
 for chroot in "$(ls /mnt/stateful_partition/crouton/chroots/)"; do sudo crouton -n "${chroot}" -u; done
 ```
 
