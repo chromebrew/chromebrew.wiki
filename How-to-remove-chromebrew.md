@@ -8,8 +8,10 @@ rm -rf /usr/local/* 2> /dev/null
 If you have Crouton installed and you want to restore your chroots, run this command afterwards:
 
 ```bash
+sudo mkdir -p /usr/local/bin/
 sudo ln -s /mnt/stateful_partition/crouton/chroots /usr/local/
-curl -L https://goo.gl/fd3zc | sudo install -Dt /usr/local/bin/crouton /dev/stdin -m 0755
+sudo curl -L https://goo.gl/fd3zc -o /usr/local/bin/crouton
+sudo chmod +x /usr/local/bin/crouton
 for chroot in "$(ls /mnt/stateful_partition/crouton/chroots/)"; do sudo crouton -n "${chroot}" -u; done
 ```
 
