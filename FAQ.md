@@ -1,3 +1,7 @@
+Q: How can I fix `/usr/local/bin/crew:1111:in `push_dependencies': undefined method `is_binary?' for nil:NilClass (NoMethodError)`?
+
+A: Make sure all `depends_on` lines in the package refer to actual packages.
+***
 Q: How can I fix `env: 'ruby': Too many levels of symbolic links`?
 
 A: Edit `~/.bashrc`, find the `export PATH=...` line and move `$HOME/.nodebrew/current/bin` to the end of the path.  Don't forget to `source ~/.bashrc` afterwards.
