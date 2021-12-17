@@ -1,5 +1,7 @@
 Package updates needed as of 2021-12-18
 
+[Checker script](https://gist.github.com/supechicken/e5467d780d9aa53f4ba04ee4b48d8411)
+
 - bison | https://ftpmirror.gnu.org/gnu/bison/bison-3.8.2.tar.xz | 3.7.4 | 3.8.2
 - datamash | https://ftpmirror.gnu.org/datamash/datamash-1.7.tar.gz | 1.3 | 1.7
 - dejagnu | https://ftpmirror.gnu.org/dejagnu/dejagnu-1.6.3.tar.gz | 1.6.1 | 1.6.3
