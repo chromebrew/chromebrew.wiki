@@ -11,23 +11,9 @@ Q: A message from a package I just installed scrolled past the screen.  What can
 
 A: Run `crew postinstall <package>` to see the message.
 ***
-Q: How do I display the current Git branch I'm working on in my command prompt?
-
-A: Put these lines in your `~/.bashrc`:
-```
-if [ -f /usr/local/share/git-completion/git-prompt.sh ]; then
-  source /usr/local/share/git-completion/git-prompt.sh
-  export PROMPT_COMMAND='__git_ps1 "\[\033[01;32m\]\u@\h\[\033[01;34m\] \w\[\033[01;31m\]" "\[\033[01;34m\] \\\$\[\033[00m\] "'
-fi
-```
-***
 Q: How can I clean my system and free up disk space from the command line?
 
 A: `crew install bleachbit && bleachbit -c $(bleachbit -l | xargs)`
-***
-Q: How can I fix `<package> could be updated from 7.0p5-1 to <version>`?
-
-A: `crew remove readline7 && crew reinstall readline`
 ***
 Q: What can I do about missing icons in gimp?
 
