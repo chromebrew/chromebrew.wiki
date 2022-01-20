@@ -1,50 +1,11 @@
-Q: How can I fix `/usr/local/bin/crew:1111:in `push_dependencies': undefined method `is_binary?' for nil:NilClass (NoMethodError)`?
-
-A: Make sure all `depends_on` lines in the package refer to actual packages.
-***
-Q: How can I fix `env: 'ruby': Too many levels of symbolic links`?
-
-A: Edit `~/.bashrc`, find the `export PATH=...` line and move `$HOME/.nodebrew/current/bin` to the end of the path.  Don't forget to `source ~/.bashrc` afterwards.
-***
 Q: What can I do to fix `sh: warning: setlocale: LC_ALL: cannot change locale (en_US.utf8)`?
 
 A: Add the following to `~/.bashrc`:
-```
+```bash
 export LANG=en_US.UTF-8
 export LANGUAGE=en_US.UTF-8
 ```
 Then execute `source ~/.bashrc`.
-***
-Q: What can I do if curl is unable to get a local issuer certificate?
-```
-$ curl -L https://www.php.net/distributions/php-8.0.2.tar.xz
-curl: (60) SSL certificate problem: unable to get local issuer certificate
-More details here: https://curl.se/docs/sslcerts.html
-
-curl failed to verify the legitimacy of the server and therefore could not
-establish a secure connection to it. To learn more about this situation and
-how to fix it, please visit the web page mentioned above.
-```
-A: Add the following to your `~/.bashrc`:
-```
-export SSL_CERT_DIR=/usr/local/etc/ssl/certs
-export CURLOPT_CAPATH=/usr/local/etc/ssl/certs
-```
-Then execute `source ~/.bashrc`.
-***
-Q: What can I do if the wget certificate is not trusted?
-```
-$ wget https://www.php.net/distributions/php-8.0.2.tar.xz
---2021-02-28 03:53:25--  https://www.php.net/distributions/php-8.0.2.tar.xz
-Resolving www.php.net (www.php.net)... 185.85.0.29, 2a02:cb40:200::1ad
-Connecting to www.php.net (www.php.net)|185.85.0.29|:443... connected.
-ERROR: The certificate of ‘www.php.net’ is not trusted.
-ERROR: The certificate of ‘www.php.net’ doesn't have a known issuer.
-```
-A: Add the following to `~/.wgetrc`:
-```
-ca_certificate=/usr/local/etc/ssl/certs/ca-certificates.crt
-```
 ***
 Q: A message from a package I just installed scrolled past the screen.  What can I do?
 
@@ -82,23 +43,6 @@ Q: How can I test packages?
 
 A: See [Testing procecure](https://github.com/skycocker/chromebrew/wiki/Testing-procedure).
 ***
-
-Q: How can I fix the following error?
-```
-curl: error while loading shared libraries: libmetalink.so.3: cannot open shared object file: No such file or directory
-```
-
-A: `crew reinstall curl`
-***
-
-Q: How can I fix the following error?
-```
-gtk3 failed to install: `update-mime-database /usr/local/share/mime` exited with 127
-```
-
-A: `crew install shared_mime_info`
-***
-
 Q: `tlmgr` gives this error:
 ```
 tlmgr: Remote repository is newer than local (2017 < 2018).
@@ -143,7 +87,7 @@ A: The Marketplace must be activated by hand by adding the following information
 
 ***
 
-Q: I'm having troubles with font size in apps depending on GTK2. What can I do?
+Q: I'm having trouble with font size in apps depending on GTK2. What can I do?
 
 A: Packages like `gimp` and `sublime_text` still depend on GTK2. This leads to huge font size that cannot be solved by setting the `SCALE` environment variable. The solution is to create a `~/.gtkrc-2.0` file containing a default fixed font size. To do that, run this:
 
@@ -154,17 +98,6 @@ echo 'gtk-font-name="sans-serif 6"' > ~/.gtkrc-2.0
 Q: Where can I find more information about configuring GTK?
 
 A: More info can be found [here](https://wiki.archlinux.org/index.php/GTK#Configuration).
-***
-
-Q: I'm having trouble upgrading to the new `gcc8` package. What can I do?
-
-A: It's a complex procedure, but this should work:
-
-```
-crew remove gcc8 gcc7
-wget -O- https://dl.bintray.com/chromebrew/chromebrew/gcc8-8.2.0-chromeos-$(uname -m | sed 's,aarch64,armv7l,').tar.xz | tar xpJ -C /
-crew install gcc8
-```
 ***
 
 Q: How do I change my default linker?
@@ -181,28 +114,11 @@ and follow the instructions from there.
 Q: I cannot run a compiled program in my Downloads folder. What is wrong?
 
 A: Since Chrome OS mounts the ~/ folder without the exec permission, you will have to
- remount as exec on every boot (or have these lines in your ~/.bashrc). Since Chrome OS uses
- eCryptFS for the filesystem, we have to "map" the folder over the folder. I know, I know, it's weird. 
+ remount as exec on every boot (or have these lines in your ~/.bashrc).
 
 ```
-sudo mount -o bind ~/Downloads ~/Downloads
-sudo mount -o remount,rw,exec ~/Downloads
+sudo mount -o remount,rw,exec,symfollow ~/
 ```
-
-OR you can symlink the Downloads folder over /usr/local/Downloads, which has exec permissions on boot. 
-```
-$ cp -a ~/Downloads /usr/local/
-$ rm -rf ~/Downloads
-$ ln -s /usr/local/Downloads ~/Downloads
-```
-
-OR you can remount the entire home folder as exec, which covers more area, like ~/bin, ~/usr/bin,
- etc. Since Chrome OS uses eCryptFS for the filesystem, we have to use the `-i` option to NOT
- call the mount helper. Odd how this stuff works, isn't it?
-```
-sudo mount -o remount,rw -io exec ~/
-```
-
 ***
 
 Q: I cannot execute man commands and receive an error as follows:
@@ -225,7 +141,7 @@ echo 'export PAGER=most' >> ~/.bashrc && source ~/.bashrc
 
 Q: How do I display the Chrome OS version from the shell?
 
-A: `crew install lsb_release` and then enter `lsb_release -a`.  Alternatively, you could enter `cat /etc/lsb-release`.  
+A: `cat /etc/lsb-release`
  If you only want the major release, type `crew const CHROMEOS_RELEASE`. For more information about the device, the 
  native command `crossystem --all` can be run. This will provide the version along with much more information like 
  firmware status and boot modes.
@@ -247,8 +163,12 @@ A: `arch` or `uname -m` or `crew const ARCH`.
 
 Q: How do I install or update packages without getting prompted for dependencies?
 
-A: `yes | crew install <package>` or `yes | crew upgrade`
-
+A: 
+```ruby
+yes | crew install <pkgName>
+# ==== or ====
+yes | crew upgrade
+```
 ***
 
 Q: How do I get man pages working?
@@ -288,19 +208,13 @@ A: Before you attempt to add a new package, consider there are many apps install
  A fairly comprehensive list of command-line apps can be found [here](https://stackify.com/top-command-line-tools/).
 
 ***
-
-Q: I cannot enter Developer Mode on my Samsung Series 5 Chromebook.  What can I do?
-
-A: See https://www.reddit.com/r/chromeos/comments/6imadh/cannot_enter_developer_mode_on_samsung_series_5/dlddr4r/.
-
-***
 Q: Can I run i386 (32-bit) applications on x86_64 (64-bit) Chrome OS?
 
 A: Yes. You can install the 32-bit versions of various libraries & elf loader, using the libc6-i386 Debian package.
  You can set this up as follows:
 
 ```bash
-wget https://deb.debian.org/debian/pool/main/g/glibc/libc6-i386_2.24-11+deb9u3_amd64.deb
+curl -LO https://deb.debian.org/debian/pool/main/g/glibc/libc6-i386_2.24-11+deb9u3_amd64.deb
 mkdir libc6-i386
 cd libc6-i386
 ar x ../libc6-i386_2.24-11+deb9u3_amd64.deb
@@ -314,7 +228,7 @@ echo "alias linux32='/usr/local/lib/ld-linux.so.2 --library-path /usr/local/lib'
 source ~/.bashrc
 ```
 
-Following this you can run 32-bit binaries with the `linux32` command, e.g.
+Following this, you can run 32-bit binaries with the `linux32` command, e.g.
 
 ```bash
 $ linux32 ${BINARY}
@@ -330,15 +244,6 @@ A: One possibility is the binary is incorrect architecture, e.g. 32-bit on 64-bi
 
 ***
 
-Q: I encountered the following error while attempting to execute baobab?  How do I fix?
-```
-(baobab:11382): GLib-GIO-ERROR **: 20:42:33.680: Settings schema 'org.gnome.baobab.preferences' is not installed
-Trace/breakpoint trap (core dumped)
-```
-A: crew reinstall gsettings_desktop_schemas && crew postinstall baobab
-
-***
-
 Q: Why doesn't skycocker commit to this anymore?
 
-A: When I was creating chromebrew I was around 15-16 years old and happy to spend day and night on working on open source stuff. It gave my life a lot of sense. Today I’m a bit older and I spend a lot of time on work, helping my friends who want to be developers start, I also have a bit of a personal life. While I still create some open source projects from time to time (whenever something is clearly missing), I’m not really able to catch up with all the issues that are here, all the changes that are happening and so on. I’m super happy people are using and contributing to chromebrew, but it is a free, open source project.
+A: When I was creating Chromebrew I was around 15-16 years old and happy to spend day and night on working on open source stuff. It gave my life a lot of sense. Today I’m a bit older and I spend a lot of time on work, helping my friends who want to be developers start, I also have a bit of a personal life. While I still create some open source projects from time to time (whenever something is clearly missing), I’m not really able to catch up with all the issues that are here, all the changes that are happening and so on. I’m super happy people are using and contributing to Chromebrew, but it is a free, open-source project.
