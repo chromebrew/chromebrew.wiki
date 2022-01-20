@@ -47,7 +47,7 @@ Q: Code crashes when I try to open a folder through the dialog button.
 A: GSettings schemas have to be compiled and installed.
 Run this command to do so:
 
-```
+```bash
 glib-compile-schemas /usr/local/share/glib-2.0/schemas
 ```
 ***
@@ -63,7 +63,7 @@ Q: I don't see any extension in `code`'s Marketplace.
 
 A: The Marketplace must be activated by hand by adding the following information to `/usr/local/share/code/resources/app/product.json`:
 
-```
+```json
 "extensionsGallery": {
     "serviceUrl": "https://marketplace.visualstudio.com/_apis/public/gallery",
     "cacheUrl": "https://vscode.blob.core.windows.net/gallery/index",
@@ -77,7 +77,7 @@ Q: I'm having trouble with font size in apps depending on GTK2. What can I do?
 
 A: Packages like `gimp` and `sublime_text` still depend on GTK2. This leads to huge font size that cannot be solved by setting the `SCALE` environment variable. The solution is to create a `~/.gtkrc-2.0` file containing a default fixed font size. To do that, run this:
 
-```
+```bash
 echo 'gtk-font-name="sans-serif 6"' > ~/.gtkrc-2.0
 ```
 ***
@@ -89,9 +89,9 @@ A: More info can be found [here](https://wiki.archlinux.org/index.php/GTK#Config
 Q: How do I change my default linker?
 
 A: To change your default linker, run:
-```
-$ crew install ld_default
-$ ld_default
+```bash
+crew install ld_default
+ld_default
 ```
 and follow the instructions from there.
 
@@ -102,7 +102,7 @@ Q: I cannot run a compiled program in my Downloads folder. What is wrong?
 A: Since Chrome OS mounts the ~/ folder without the exec permission, you will have to
  remount as exec on every boot (or have these lines in your ~/.bashrc).
 
-```
+```bash
 sudo mount -o remount,rw,exec,symfollow ~/
 ```
 ***
@@ -115,11 +115,11 @@ man: can't execute /usr/bin/less: No such file or directory
 How can I fix this issue?
 
 A:
-```
+```bash
 echo 'export PAGER=less' >> ~/.bashrc && source ~/.bashrc
 ```
 OR
-```
+```bash
 echo 'export PAGER=most' >> ~/.bashrc && source ~/.bashrc
 ```
 
@@ -150,7 +150,7 @@ A: `arch` or `uname -m` or `crew const ARCH`.
 Q: How do I install or update packages without getting prompted for dependencies?
 
 A: 
-```ruby
+```bash
 yes | crew install <pkgName>
 # ==== or ====
 yes | crew upgrade
@@ -230,6 +230,6 @@ A: One possibility is the binary is incorrect architecture, e.g. 32-bit on 64-bi
 
 ***
 
-Q: Why doesn't skycocker commit to this anymore?
+Q: Why doesn't @skycocker commit to this anymore?
 
 A: When I was creating Chromebrew I was around 15-16 years old and happy to spend day and night on working on open source stuff. It gave my life a lot of sense. Today I’m a bit older and I spend a lot of time on work, helping my friends who want to be developers start, I also have a bit of a personal life. While I still create some open source projects from time to time (whenever something is clearly missing), I’m not really able to catch up with all the issues that are here, all the changes that are happening and so on. I’m super happy people are using and contributing to Chromebrew, but it is a free, open-source project.
