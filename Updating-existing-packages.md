@@ -19,7 +19,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] atom | https://github.com/atom/atom/archive/v1.51.0.tar.gz | 1.48.0 | 1.51.0
 - [ ] audacious | https://distfiles.audacious-media-player.org/audacious-4.0.5.tar.bz2 | 3.10.1 | 4.0.5
 - [ ] audacious_plugins | https://distfiles.audacious-media-player.org/audacious-plugins-4.0.5.tar.bz2 | 3.10.1 | 4.0.5
-- [ ] autoconf_archive | https://gnu.freemirror.org/gnu/autoconf-archive/autoconf-archive-2019.01.06.tar.xz | 2018.03.13 | 2019.01.06
 - [ ] autosetup | https://github.com/msteveb/autosetup/archive/v0.7.0.tar.gz | 0.6.9 | v0.7.0
 - [ ] avocado | https://github.com/avocado-framework/avocado/archive/82.0.tar.gz | 67.0 | 82.0
 - [ ] aws | https://github.com/aws/aws-cli/archive/1.18.157.tar.gz | 1.17.13 | 1.18.157
@@ -56,7 +55,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] colordiff | https://www.colordiff.org/colordiff-1.0.19.tar.gz | 1.0.18 | 1.0.19
 - [ ] commacd | https://github.com/shyiko/commacd/archive/v1.0.0.tar.gz | 0.4.0 | v1.0.0
 - [ ] coreutils | https://ftp.gnu.org/gnu/coreutils/coreutils-1.12.tar.gz | 8.29 | 8.32
-- [ ] cpio | https://ftp.gnu.org/gnu/cpio//cpio-2.13.tar.gz | 2.12 | 2.13
 - [ ] cpputest | https://github.com/cpputest/cpputest/releases/download/v4.0/cpputest-4.0.tar.gz | 3.8 | 4.0
 - [ ] cpustat | https://kernel.ubuntu.com/~cking/tarballs/cpustat/cpustat-0.02.12.tar.xz | 0.02.10 | 0.02.12
 - [ ] cras | https://chromium.googlesource.com/chromiumos/third_party/adhd/+archive/refs/heads/stabilize-13482.B.tar.gz | stabilize-13360.B | stabilize-13482.B
@@ -66,7 +64,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] csvkit | https://github.com/wireservice/csvkit/archive/1.0.5.tar.gz | 1.0.4 | 1.0.5
 - [ ] cups | https://github.com/apple/cups/archive/v2.3.3.tar.gz | 2.2.8 | v2.3.3
 - [ ] dart | https://github.com/dart-lang/sdk/archive/2.10.1.tar.gz | 2.9.3 | 2.10.1
-- [ ] datamash | https://ftpmirror.gnu.org/datamash/datamash-1.7.tar.gz | 1.3 | 1.7
 - [ ] dav1d | https://get.videolan.org/dav1d/0.7.1/dav1d-0.7.1.tar.xz | 0.4.0 | 0.7.1
 - [ ] dbus | https://dbus.freedesktop.org/releases/dbus/dbus-1.13.18.tar.xz | 1.13.12 | 1.13.18
 - [ ] dconf | https://download.gnome.org/sources/dconf/0.38/dconf-0.38.0.tar.xz | 0.28.0 | 0.38.0
@@ -82,7 +79,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] dub | https://github.com/dlang/dub/archive/v1.23.0.tar.gz | 1.7.1 | v1.23.0
 - [ ] duplicity | https://launchpad.net/duplicity/0.8-series/0.8.16/+download/duplicity-0.8.16.tar.gz | 0.7.15 | 0.8.16
 - [ ] ecasound | https://nosignal.fi/download/ecasound-2.9.3.tar.gz | 1.0.21 | 2.9.3
-- [ ] ed | http://ftpmirror.gnu.org/ed/ed-1.4.tar.lz | 1.15 | 1.4
 - [ ] eigen | https://gitlab.com/libeigen/eigen/-/archive/3.3.8/eigen-3.3.8.tar.bz2 | 3.3.7 | 3.3.8
 - [ ] elixir | https://github.com/elixir-lang/elixir/archive/v1.11.0.tar.gz | 1.9.1-1 | v1.11.0
 - [ ] elogind | https://github.com/elogind/elogind/archive/v243.7.tar.gz | 243.4 | v243.7
@@ -98,7 +94,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] faultstat | https://kernel.ubuntu.com/~cking/tarballs/faultstat/faultstat-0.01.04.tar.xz | 0.01.01 | 0.01.04
 - [ ] feh | https://feh.finalrewind.org/feh-3.5.tar.bz2 | 3.1.1 | 3.5
 - [ ] fetch | https://github.com/gruntwork-io/fetch/archive/v0.3.10.tar.gz | 0.1.1 | v0.3.10
-- [ ] ffcall | https://ftp.gnu.org/gnu/libffcall//ffcall-2.2.tar.gz | 2.0 | 2.2
 - [ ] ffmpeg | https://ffmpeg.org/releases/ffmpeg-4.3.1.tar.xz | 4.2.1 | 4.3.1
 - [ ] ffmpegthumbnailer | https://github.com/dirkvdb/ffmpegthumbnailer/archive/2.2.2.tar.gz | 2.2.0-1 | 2.2.2
 - [ ] filecmd* | ftp://ftp.astron.com/pub/file/file-5.39.tar.gz | 5.37 | 5.39
@@ -113,8 +108,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] fossil | https://www.fossil-scm.org/fossil/uv/fossil-src-2.12.1.tar.gz | 2.6 | 2.12.1
 - [ ] fpc | https://downloads.sourceforge.net/project/freepascal/Linux/3.2.0/fpc-3.2.0-x86_64-linux.tar | 3.0.4 | 3.2.0
 - [ ] freetds | ftp://ftp.freetds.org/pub/freetds/stable/freetds-1.2.5.tar.bz2 | 1.00.109 | 1.2.5
-- [ ] freetype | https://download.savannah.gnu.org/releases/freetype/freetype-2.10.3.tar.xz | 2.10.1 | 2.10.3
-- [ ] freetype_sub | https://download.savannah.gnu.org/releases/freetype/freetype-2.10.3.tar.xz | 2.10.1 | 2.10.3
 - [ ] fribidi | https://github.com/fribidi/fribidi/archive/v1.0.10.tar.gz | 1.0.9 | v1.0.10
 - [ ] fswatch | https://github.com/emcrisostomo/fswatch/archive//1.15.0.tar.gz | 1.11.2 | 1.15.0
 - [ ] fuse | https://github.com/libfuse/libfuse/archive/fuse-3.10.0.tar.gz | 2.9.8 | fuse-3.10.0
@@ -183,7 +176,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] hdf5 | https://support.hdfgroup.org/ftp/HDF5/releases/hdf5-1.12/hdf5-1.12.0/src/hdf5-1.12.0.tar.bz2 | 1.10.5 | 1.12.0
 - [ ] health_check | https://kernel.ubuntu.com/~cking/tarballs/health-check/health-check-0.03.09.tar.gz | 0.02.08 | 0.03.09
 - [ ] healthcheck | https://github.com/SimplyLinuxFAQ/health-check-script/archive/V3.0.tar.gz | 1cace5 | V3.0
-- [ ] help2man | https://ftpmirror.gnu.org/help2man/help2man-1.47.16.tar.xz | 1.47.4 | 1.47.16
 - [ ] heroku | https://github.com/heroku/cli/archive/v7.45.0.tar.gz | 7.44.0 | v7.45.0
 - [ ] homebank | http://homebank.free.fr/public/homebank-5.4.3.tar.gz | 5.2.4 | 5.4.3
 - [ ] hplip | https://downloads.sourceforge.net/project/hplip/hplip/3.20.9/hplip-3.20.9.tar.gz | 3.20.2 | 3.20.9
@@ -267,7 +259,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] libjpeg_turbo | https://downloads.sourceforge.net/project/libjpeg-turbo/2.0.5/libjpeg-turbo-2.0.5.tar.gz | 1.5.3 | 2.0.5
 - [ ] libmbedtls* | https://github.com/ARMmbed/mbedtls/archive/v2.24.0.tar.gz | 2.16.8 | 2.24.0
 - [ ] libmbim | https://www.freedesktop.org/software/libmbim/libmbim-1.24.4.tar.xz | 1.16.2 | 1.24.4
-- [ ] libmicrohttpd | https://ftpmirror.gnu.org/libmicrohttpd//libmicrohttpd-0.9.71.tar.gz | 0.9.58 | 0.9.71
 - [ ] libmypaint | https://github.com/mypaint/libmypaint/archive/v1.6.1.tar.gz | 1.3.0 | v1.6.1
 - [ ] libnghttp2* | https://github.com/nghttp2/nghttp2/archive//v1.41.0.tar.gz | 1.38.0 | v1.41.0
 - [ ] libnotify | https://github.com/GNOME/libnotify/archive//0.7.9.tar.gz | 0.7.7 | 0.7.9
@@ -292,11 +283,9 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] libsoup | https://ftp.acc.umu.se/pub/GNOME/sources/libsoup/2.72/libsoup-2.72.0.tar.xz | 2.63.90 | 2.72.0
 - [ ] libssh | https://www.libssh.org/files/0.9/libssh-0.9.5.tar.xz | 0.8.1 | 0.9.5
 - [ ] libstrophe | https://github.com/strophe/libstrophe/archive/0.10.0.tar.gz | 0.9.2 | 0.10.0
-- [ ] libtasn1* | https://gnu.freemirror.org/gnu/libtasn1/libtasn1-4.16.0.tar.gz | 4.13 | 4.16
 - [ ] libtirpc* | https://downloads.sourceforge.net/project/libtirpc/libtirpc/1.2.6/libtirpc-1.2.6.tar.bz2 | 1.0.2-0 | 1.2.6
 - [ ] libudev_stub | https://github.com/therealkenc/libudev-stub/archive/v1.0.4.tar.gz | 0.9.0 | v1.0.4
 - [ ] libunbound* | https://nlnetlabs.nl/downloads/unbound/unbound-1.12.0.tar.gz | 1.9.4 | 1.12.0
-- [ ] libunwind | http://download.savannah.gnu.org/releases/libunwind/libunwind-1.5 | 1.3.1 | 1.5
 - [ ] libuv | https://dist.libuv.org/dist/v1.40.0/libuv-v1.40.0.tar.gz | 1.33.1 | 1.40.0
 - [ ] libva | https://github.com/intel/libva/archive/2.9.0.tar.gz | 2.6.1 | 2.9.0
 - [ ] libvdpau | https://gitlab.freedesktop.org/vdpau/libvdpau/-/archive/1.4/libvdpau-1.4.tar.bz2 | 1.3 | 1.4
@@ -317,8 +306,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] llvm | https://github.com/llvm/llvm-project/releases/download/llvmorg-10.0.1/llvm-10.0.1.src.tar.xz | 10.0.0 | 10.0.1
 - [ ] log4cplus | https://downloads.sourceforge.net/project/log4cplus/log4cplus-stable/2.0.5/log4cplus-2.0.5.tar.xz | 1.2.1-rc2 | 2.0.5
 - [ ] lvm2 | https://www.sourceware.org/pub/lvm2/releases/LVM2.2.03.10.tgz | 2.02.176 | 2.03.10
-- [ ] lzip* | http://download.savannah.gnu.org/releases/lzip/lzip-4.13 | 1.21 | 4.13
-- [ ] mandb* | http://download.savannah.gnu.org/releases/man-db/mandb-2.3.20.tar.gz | 2.9.0 | 2.3.20
 - [ ] manpages* | https://mirrors.edge.kernel.org/pub/linux/docs/man-pages/man-pages-5.08.tar.xz | 4.16 | 5.08
 - [ ] mapserver | https://download.osgeo.org/mapserver/mapserver-7.6.1.tar.gz | 7.0.6 | 7.6.1
 - [ ] masscan | https://github.com/robertdavidgraham/masscan/archive/1.0.5.tar.gz | 1.0.4 | 1.0.5
@@ -346,7 +333,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] most | https://www.jedsoft.org/releases/most/most-5.1.0.tar.gz | pre5.1-21 | 5.1.0
 - [ ] mpfr* | https://www.mpfr.org/mpfr-current/mpfr-4.1.0.tar.xz | 4.0.1 | 4.1.0
 - [ ] msttcorefonts | http://ftp.debian.org/debian/pool/contrib/m/msttcorefonts/msttcorefonts_3.8.tar.xz | 3.6 | 3.8
-- [ ] mtools | https://ftp.gnu.org/gnu/mtools/mtools-4.0.24.tar.lz | 4.0.18 | 4.0.24
 - [ ] mtr | ftp://ftp.bitwizard.nl/mtr/mtr-0.94.tar.gz | 0.93 | 0.94
 - [ ] multitail | https://github.com/flok99/multitail/archive/6.5.tar.gz | 6.4.2-1 | 6.5
 - [ ] muparser | https://github.com/beltoforion/muparser/archive/v2.3.2.tar.gz | 2.6.1 | v2.3.2
@@ -365,7 +351,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] netbeans | http://www.gtlib.gatech.edu/pub/apache/netbeans/netbeans/12.1/netbeans-12.1-bin.zip | 12.0-1 | 12.1
 - [ ] nethack | https://github.com/NetHack/NetHack/archive/NetHack-3.6.6_Released.tar.gz | 3.6.0 | NetHack-3.6.6_Released
 - [ ] netpbm | https://downloads.sourceforge.net/project/netpbm/super_stable/10.73.33/netpbm-10.73.33.tgz | 10.73.28 | 10.73.33
-- [ ] nettle* | https://ftp.gnu.org/gnu/nettle/nettle-3.6.tar.gz | 3.5.1 | 3.6
 - [ ] nginx | https://nginx.org/download/nginx-1.19.3.tar.gz | 1.17.4 | 1.19.3
 - [ ] nim | https://nim-lang.org/download/nim-1.2.6.tar.xz | 1.0.4 | 1.2.6
 - [ ] nmap | https://nmap.org/dist/nmap-7.91.tar.bz2 | 7.80 | 7.91
@@ -455,7 +440,6 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] sbcl | https://downloads.sourceforge.net/project/sbcl/sbcl/2.0.9/sbcl-2.0.9-source.tar.bz2 | 2.0.3 | 2.0.9
 - [ ] scite | https://www.scintilla.org/scite445.tgz | 4.2.0 | 4.4.5
 - [ ] scons | https://downloads.sourceforge.net/project/scons/scons/4.0.1/scons-4.0.1.tar.gz | 3.0.5 | 4.0.1
-- [ ] screen | https://ftp.gnu.org/gnu/screen/screen-4.8.0.tar.gz | 4.6.2 | 4.8.0
 - [x] screenfetch | https://github.com/KittyKatt/screenFetch/archive/v3.9.1.tar.gz | 3.9.0 | v3.9.1
 - [ ] scrot | https://github.com/resurrecting-open-source-projects/scrot/archive/1.4.tar.gz | 1.2 | 1.4
 - [ ] sdl2_image | https://www.libsdl.org/projects/SDL_image/release/SDL2_image-2.0.5.tar.gz | 2.0.4 | 2.0.5
@@ -514,9 +498,7 @@ Package updates needed as of 2020-10-11 (* = core package):
 - [ ] txt2regex | https://github.com/aureliojargas/txt2regex/archive/v0.9.tar.gz | 0.8 | v0.9
 - [ ] uget | https://downloads.sourceforge.net/project/urlget/uget%20%28stable%29/2.2.3/uget-2.2.3-1.tar.gz | 2.2.1 | 2.2.3-1
 - [ ] umockdev | https://github.com/martinpitt/umockdev/archive/0.14.3.tar.gz | 0.9.4 | 0.14.3
-- [ ] units | https://ftp.gnu.org/gnu/units/units-2.20.tar.gz | 2.19 | 2.20
 - [ ] unrar | https://www.rarlab.com/rar/unrarsrc-5.9.4.tar.gz | 5.6.3 | 5.9.4
-- [ ] unrtf | https://www.gnu.org/software/unrtf/unrtf-0.21.10.tar.gz | 0.21.9 | 0.21.10
 - [ ] unshield | https://github.com/twogood/unshield/archive/1.4.3.tar.gz | 1.4.2 | 1.4.3
 - [ ] urlwatch | https://github.com/thp/urlwatch/archive/2.21.tar.gz | 2.7-1 | 2.21
 - [ ] util_linux | https://mirrors.edge.kernel.org/pub/linux/utils/util-linux/v2.36/util-linux-2.36.tar.xz | 2.35.1 | 2.36
