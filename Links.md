@@ -4,6 +4,7 @@
 * [r/ChromeOS](https://www.reddit.com/r/chromeos/)
 * [Google Chrome Web Store](https://chrome.google.com/webstore)
 * [Chromebook Help Center](https://support.google.com/chromebook/?p=help&ctx=menu#topic=3399709)
+* [Chrome OS Flex by Google](https://chromeenterprise.google/os/chromeosflex)
 * [Chromium OS](https://www.chromium.org/chromium-os)
 * [Chromium OS by ArnoldTheBat](https://arnoldthebat.co.uk/wordpress/chromium-os/)
 * [Chromium OS Developer Guide](https://chromium.googlesource.com/chromiumos/docs/+/master/developer_guide.md)
