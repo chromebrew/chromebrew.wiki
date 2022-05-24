@@ -11,10 +11,6 @@ Q: A message from a package I just installed scrolled past the screen.  What can
 
 A: Run `crew postinstall <package>` to see the message.
 ***
-Q: How can I clean my system and free up disk space from the command line?
-
-A: `crew install bleachbit && bleachbit -c $(bleachbit -l | xargs)`
-***
 Q: What can I do about missing icons in gimp?
 
 A:
@@ -172,7 +168,7 @@ A: `crew install buildessential` will solve your problem.
 
 Q: How can I force update my Chromebook to the latest version?
 
-A: See http://www.thegeekstuff.com/2017/08/chrome-os-update-to-latest-version/.
+A: See https://www.thegeekstuff.com/2017/08/chrome-os-update-to-latest-version/.
 
 ***
 
@@ -184,7 +180,7 @@ A: `sudo update_engine_client --channel=stable-channel --update`
 
 Q: Where can I find information about keyboard shortcuts?
 
-A: See http://www.thegeekstuff.com/2016/04/chromebook-keyboard-shortcuts/.
+A: See https://www.thegeekstuff.com/2016/04/chromebook-keyboard-shortcuts/.
 
 ***
 
