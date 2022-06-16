@@ -39,4 +39,4 @@ and you'll get a new version of ruby if the "update" got you a new "formula". Tr
 
 ## If none of this helps:
 
-[Search the issues](https://github.com/skycocker/chromebrew/issues/) for the package name you are having trouble with. If nothing is found or none of the fixes work, [submit an issue](https://github.com/skycocker/chromebrew/issues/new) stating the package name and the error along with your Chromebook model and Chrome OS version.
+[Search the issues](https://github.com/chromebrew/chromebrew/issues/) for the package name you are having trouble with. If nothing is found or none of the fixes work, [submit an issue](https://github.com/chromebrew/chromebrew/issues/new) stating the package name and the error along with your Chromebook model and Chrome OS version.
