@@ -1,4 +1,4 @@
-## Links to Chromebook resources
+## Chromebook resources
 
 * [Chromebook specs & performance comparison chart (2017)](https://zipso.net/chromebook-specs-comparison-table/)
 * [r/ChromeOS](https://www.reddit.com/r/chromeos/)
