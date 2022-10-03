@@ -31,6 +31,6 @@ nettle: current => 3.7.2, latest => 3.8.1
 pyconfigure: failed to get the latest version number from HTML
 screen: current => 4.8.0, latest => 4.9.0
 rush: current => 2.1, latest => 2.3
-unrtf: current => 0.21.9, latest => 0.21.10
+unrtf: current => 0.21.9, latest => 0.21.1
 units: current => 2.19, latest => 2.22
 zile: current => 2.4.14, latest => 2.6.2
