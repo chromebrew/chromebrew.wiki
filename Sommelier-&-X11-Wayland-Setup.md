@@ -7,7 +7,9 @@ Wayland applications that are ok with _wl_compositor version 3_ can run directly
 
 Environment variables:
 
+```
 DISPLAY (This sets the X11 Display instance, and defaults to :0)
 WAYLAND_DISPLAY (This sets the Wayland Display instance, and defaults to wayland-0)
 GDK_BACKEND (This sets the default display environment for gtk3/4 applications. It can be either x11 or wayland)
 CLUTTER_BACKEND (This sets the default display environment for clutter applications. It can be either x11 or wayland)
+```
