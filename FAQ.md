@@ -1,3 +1,7 @@
+Q: How do I know when to create a fake package that references an existing package?
+
+A: Generally, if the package name differs from the executable name then it may make sense to add a fake package to avoid confusion.  Creating a fake package can also avoid future namespace collisions caused by executables with the same name.
+***
 Q: What can I do to fix `sh: warning: setlocale: LC_ALL: cannot change locale (en_US.utf8)`?
 
 A: Add the following to `~/.bashrc`:
