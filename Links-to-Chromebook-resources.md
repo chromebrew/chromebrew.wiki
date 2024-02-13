@@ -10,7 +10,6 @@
 * [Chromium OS Developer Guide](https://chromium.googlesource.com/chromiumos/docs/+/master/developer_guide.md)
 * [CloudReady by neverware](https://www.neverware.com/)
 * [Chromium OS dev on Google Groups](https://groups.google.com/a/chromium.org/forum/#!forum/chromium-os-dev)
-* [Un-Official CloudReady Virtual Machine Image](http://go.neverware.com/freeVMWare)
 * [Youtube Playlist for Chromebooks](https://www.youtube.com/playlist?list=PL7s5DxOdh7PTi1TSJS_-ukfkL_25hpdM1)
 * [Auto Update policy for Google approved Chrome devices](https://support.google.com/chrome/a/answer/6220366?hl=en)
 * [Recovery images](https://cros.tech/)
@@ -19,4 +18,4 @@
 * [How to Get Updates on Your End-of-Life Chromebook](https://www.ifixit.com/News/30282/how-to-get-updates-on-your-end-of-life-chromebook)
 * [Developer Information for Chrome OS Devices](http://www.chromium.org/chromium-os/developer-information-for-chrome-os-devices)
 * [Comprehensive list of Chrome OS recovery images](https://dl.google.com/dl/edgedl/chromeos/recovery/recovery.conf)
-* [ChromeOS recovery images](https://cros-updates-serving.appspot.com/)
+* [Serving Builds Chrome OS](https://chromiumdash.appspot.com/serving-builds?deviceCategory=Chrome%20OS)
