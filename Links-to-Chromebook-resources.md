@@ -7,7 +7,7 @@
 * [Chrome OS Flex by Google](https://chromeenterprise.google/os/chromeosflex)
 * [Chromium OS](https://www.chromium.org/chromium-os)
 * [Chromium OS by ArnoldTheBat](https://arnoldthebat.co.uk/wordpress/chromium-os/)
-* [Chromium OS Developer Guide](https://chromium.googlesource.com/chromiumos/docs/+/master/developer_guide.md)
+* [Chromium OS Developer Guide](https://www.chromium.org/chromium-os/developer-library/guides/development/developer-guide/)
 * [CloudReady by neverware](https://www.neverware.com/)
 * [Chromium OS dev on Google Groups](https://groups.google.com/a/chromium.org/forum/#!forum/chromium-os-dev)
 * [Youtube Playlist for Chromebooks](https://www.youtube.com/playlist?list=PL7s5DxOdh7PTi1TSJS_-ukfkL_25hpdM1)
